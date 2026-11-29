@@ -44,6 +44,6 @@ export function teamLadder(players, { alts = 2 } = {}) {
     for (const p of inBand.slice(0, 1 + alts)) used.add(p.playerId);
     return { ...band, pick, alts: inBand.slice(1, 1 + alts), size: inBand.length };
   });
-  const honorable = rows.map((r) => r.p).filter((p) => !used.has(p.playerId) && p.market != null).sort(valueSort)[0] || null;
+  const honorable = rows.map((r) => r.p).filter((p) => !used.has(p.playerId)).sort(valueSort)[0] || null; // 2026-11-29: no book prices -> HM = highest chance left
   return { bands, honorable, count: rows.length };
 }

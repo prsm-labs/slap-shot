@@ -37,9 +37,10 @@ const SHOW = 40;
 const PROMO_COLS = [
   ["payout", "Proj. bonus bets", "Projected Ice Breaker payout (bonus bets) if he breaks the ice — pool ÷ people who picked him; hover for the 80% range"],
   ["promoEv", "Promo EV", "Expected bonus bets = our Icebreaker % × projected payout"],
-  ["marketP", "Market ice %", "DraftKings' view: first-goal price with the vig off × his game's share of the first goal"],
-  ["fgBest", "1st goal odds", "Best first goal scorer price (the $5 qualifying bet)"],
-  ["betEv", "$5 bet EV", "Expected profit of the $5 first goal bet itself at that price, with our First Goal %"],
+  // 2026-11-29 (user): sportsbook prices / edges hidden app-wide: DraftKings market / first-goal price / $5 bet EV columns removed
+  // ["marketP", "Market ice %", "DraftKings' view: first-goal price with the vig off × his game's share of the first goal"],
+  // ["fgBest", "1st goal odds", "Best first goal scorer price (the $5 qualifying bet)"],
+  // ["betEv", "$5 bet EV", "Expected profit of the $5 first goal bet itself at that price, with our First Goal %"],
 ];
 const money = (v) => (v == null ? "—" : `$${Math.round(v).toLocaleString()}`);
 const am = (a) => (a == null ? "—" : a > 0 ? `+${a}` : String(a));
@@ -62,7 +63,7 @@ export default function IcebreakerView({ players, slate, goals, position, soft =
   const promoHere = promo.on && group && group === pGroup;
   const [pool, setPool] = useState(null); // viewer edits; null = the promo's / model default
   const [entrants, setEntrants] = useState(PAYOUT.entrants);
-  const [xMode, setXMode] = useState("market");
+  const [xMode, setXMode] = useState("model"); // 2026-11-29 (user): sportsbook prices / edges hidden app-wide
   // players picked on the graph / in the table (several at once); onlySel = table shows just them
   const [selectedIds, setSelectedIds] = useState([]);
   const [onlySel, setOnlySel] = useState(false);
@@ -162,7 +163,7 @@ export default function IcebreakerView({ players, slate, goals, position, soft =
       {promoHere && mode === "graph" && (
         <>
           <div style={{ display: "flex", gap: 10, flexWrap: "wrap", alignItems: "center", marginBottom: 8 }} className="mono">
-            <div className="pill-row">
+            <div className="pill-row" style={{ display: "none" }}>
               <button className={`pill-btn ${xMode === "market" ? "active" : ""}`} onClick={() => setXMode("market")}>Across: DK odds</button>
               <button className={`pill-btn ${xMode === "model" ? "active" : ""}`} onClick={() => setXMode("model")}>Across: our model</button>
             </div>
@@ -282,9 +283,8 @@ export default function IcebreakerView({ players, slate, goals, position, soft =
                   <>
                     <td style={{ fontWeight: 700 }} title={p.payout != null ? `80% range ${money(p.payLo)} – ${money(p.payHi)} · ~${(p.pickShare * 100).toFixed(2)}% of entrants on him` : ""}>{money(p.payout)}</td>
                     <td style={{ color: p.promoEv != null && p.promoEv >= 25 ? "var(--gold-text)" : undefined }}>{money(p.promoEv)}</td>
-                    <td>{p.marketP != null ? pct(p.marketP, 2) : "—"}</td>
-                    <td title={p.fgBook || ""}>{am(p.fgBest)}{p.fgBook ? <span className="mono" style={{ fontSize: 9, ...muted }}> {p.fgBook}</span> : null}</td>
-                    <td>{p.betEv != null ? `${p.betEv >= 0 ? "+" : "-"}$${Math.abs(p.betEv).toFixed(2)}` : "—"}</td>
+                      {false && <td title={p.fgBook || ""}>{am(p.fgBest)}{p.fgBook ? <span className="mono" style={{ fontSize: 9, ...muted }}> {p.fgBook}</span> : null}</td>}
+                    {false && <td>{p.betEv != null ? `${p.betEv >= 0 ? "+" : "-"}$${Math.abs(p.betEv).toFixed(2)}` : "—"}</td>}
                   </>
                 )}
               </tr>

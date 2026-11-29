@@ -34,8 +34,8 @@ const GOLD = "#d4af37";
 // the chips use the skater's live record when he's still on the slate.
 function fromRecord(r, byId, boost) {
   const legs = r.legs.map((l) => ({
-    prop: l.prop, chance: l.chancePct / 100, book: l.book,
-    p: byId.get(l.playerId) || { playerId: l.playerId, name: l.name, team: l.team, position: l.position, opponentTeam: l.opp, isHome: l.isHome, effectiveGrade: l.grade ? { letter: l.grade } : null, edge: l.edge },
+    prop: l.prop, chance: l.chancePct / 100, book: null, // 2026-11-29 (user): sportsbook prices / edges hidden app-wide
+    p: byId.get(l.playerId) || { playerId: l.playerId, name: l.name, team: l.team, position: l.position, opponentTeam: l.opp, isHome: l.isHome, effectiveGrade: l.grade ? { letter: l.grade } : null, edge: null },
   }));
   const chance = r.chancePct / 100;
   let parlay = null;
@@ -58,7 +58,7 @@ function BlindSpots({ list }) {
     <div style={{ marginTop: 16, border: "1px dashed var(--border)", borderRadius: 12, padding: 12 }}>
       <div className="section-title" style={{ fontSize: 14, marginBottom: 4 }}>👀 Notable tonight, not in a pair ({list.length})</div>
       <div className="mono" style={{ fontSize: 10, ...muted, marginBottom: 8 }}>
-        A/A+ grades, 🔥 due, 🍎 points due, 🚀 Breakout Watch, value vs book, or a B+ grade vs a soft defense that didn't make the {MAX_PAIRS}
+        A/A+ grades, 🔥 due, 🍎 points due, 🚀 Breakout Watch, or a B+ grade vs a soft defense that didn't make the {MAX_PAIRS}
         (each player is in at most one Balanced pair). Try another mode, or build your own from these.
       </div>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 300px), 1fr))", gap: 6 }}>
@@ -158,7 +158,7 @@ function LegDetails({ leg, h2h, defRank }) {
         {p.lineupStatus === "dressed" ? "✅ official lineup" : "not official yet"}
         {p.startingLineup === true ? " · ▶ starting" : ""}
       </Row>
-      {prop === "goal" && <Row k="Books">{p.book ? <AllBookLinks book={p.book} /> : "no sportsbook price"}</Row>}
+      {false && prop === "goal" && <Row k="Books">{p.book ? <AllBookLinks book={p.book} /> : "no sportsbook price"}</Row>}
     </div>
   );
 }
@@ -186,7 +186,7 @@ function Leg({ leg, h2h, details, defRank }) {
           {g?.letter && <Chip strong={g.letter.startsWith("A")} title={`H2H (context only, not in the chance): ${g.text}`}>H2H {g.letter}{g.small ? "*" : ""}</Chip>}
           {prop === "goal" && p.dueHeat && <Chip strong title="🔥 Due + heating up (already in the goal chance)">🔥 due</Chip>}
           {prop === "point" && p.pointHeat && <Chip strong title="🍎 Points due (already in the point chance)">🍎 due</Chip>}
-          {prop === "goal" && p.edge != null && <Chip strong={p.edge >= 3} title={`Our goal % minus the best book's implied %`}>edge {p.edge > 0 ? "+" : ""}{p.edge.toFixed(1)}</Chip>}
+          {false && prop === "goal" && p.edge != null && <Chip strong={p.edge >= 3} title={`Our goal % minus the best book's implied %`}>edge {p.edge > 0 ? "+" : ""}{p.edge.toFixed(1)}</Chip>}
         </div>
         {details && <div style={{ marginTop: 6 }}><LegDetails leg={leg} h2h={h2h} defRank={defRank} /></div>}
       </div>
@@ -202,12 +202,12 @@ function Leg({ leg, h2h, details, defRank }) {
 function PriceLine({ pr, boost }) {
   const goalGoal = pr.legs.every((l) => l.prop === "goal");
   if (!goalGoal) {
-    return <div className="mono" style={{ fontSize: 10, ...muted }}>No sportsbook prices are pulled for points or shots, so this pair is ranked on the model's chance only.</div>;
+    return <div className="mono" style={{ fontSize: 10, ...muted }}>Ranked on the model's chance.</div>;
   }
   if (pr.sameGame) {
     return <div className="mono" style={{ fontSize: 10, ...muted }}>Same-game parlay: books set their own SGP price. Ours says fair is {fmtAmerican(pr.fair)}; worth it only if the book pays more.</div>;
   }
-  if (!pr.parlay) return <div className="mono" style={{ fontSize: 10, ...muted }}>No single book has both legs priced yet. Fair price {fmtAmerican(pr.fair)}.</div>;
+  return <div className="mono" style={{ fontSize: 10, ...muted }}>Fair price {fmtAmerican(pr.fair)} (our chance as a price, no vig).</div>; // 2026-11-29 (user): sportsbook prices / edges hidden app-wide
   const { parlay } = pr;
   const [a, b] = parlay.legs;
   return (
@@ -262,7 +262,7 @@ function StarBadge({ pr }) {
 // "Bet this pair at FD ↗": both legs on one slip where the book's link takes several selections; the legs' own
 // links (tap a leg's price) are the fallback.
 function PairBet({ pr }) {
-  const bk = pr.parlay?.book;
+  const bk = null; // 2026-11-29 (user): sportsbook prices / edges hidden app-wide
   const link = bk ? pairBetUrl(pr.legs.map((l) => l.book), bk) : null;
   if (!link) return null;
   return (
@@ -498,9 +498,9 @@ export default function PairsTab() {
       <div className="mono" style={{ fontSize: 10, ...muted, marginTop: 14, lineHeight: 1.6 }}>
         How it's calculated: each leg is the model's own chance (goal and point % with matchup, form and calibration; 3+ SOG from the grade model).
         Both-hit chance = leg × leg × a correlation measured on four seasons: different games 1.00, teammates 1.12 for goal + point or point + point
-        (one can assist the other) and 0.99 for two goals, opponents 0.96–0.98. Book parlay price = the two decimal prices multiplied at the same book
-        (e.g. +380 and +200 → 4.80 × 3.00 = 14.40 → +1340); a profit boost multiplies the profit part. Sportsbook prices exist only for anytime goals, so
-        point and shot pairs carry no odds and are ranked on chance alone. Only "Value vs book" ranks by price. H2H and the 🔥 / soft-D tags are shown as context;
+        (one can assist the other) and 0.99 for two goals, opponents 0.96–0.98.
+        Pairs are ranked on our chance; no sportsbook
+        prices are shown. H2H and the 🔥 / soft-D tags are shown as context;
         H2H is not part of any chance. Max {MAX_PAIRS} pairs; a player appears in at most 1 Balanced pair (2 in other modes).
         Levels: 🛡️ Safe (both hit 25%+), ⚖️ Mid-range (10-25%), 🌠 Long shot (3-10%) — the same legs and correlations, so a long-shot pair is
         priced as honestly as a safe one (Track Record grades every chance band); mid-range and long shots lead with ✨ teammates whose legs rise together.

@@ -38,18 +38,7 @@ const LISTS = [
     chance: (r) => r.proj.modelSog3Pct ?? r.proj.plus3SogPct, hit: (a) => a.sog >= 3, stat: (a) => `${a.sog} SOG`, shown: (r) => `${r.proj.sogPg} SOG/GP`,
     note: "Ranked by season SOG per game (as on the page) and graded on 3+ shots on goal; expected = our 3+ SOG chance.",
   },
-  {
-    key: "value", label: "📖 We Rate Higher Than the Book", short: "scored", since: "2026-10-13", priced: true,
-    pick: (rs) => rs.filter((r) => edgeOf(r) != null && edgeOf(r) >= VALUE_EDGE && r.proj.bookBest != null).sort((a, b) => edgeOf(b) - edgeOf(a)),
-    chance: (r) => r.proj.anytimeGoalPct, hit: (a) => a.g >= 1, stat: (a) => `${a.g} G`, shown: (r) => `+${edgeOf(r).toFixed(1)} · ${fmtAmerican(r.proj.bookBest)}`,
-    note: "Anytime goal, our chance at least 3 points above the best sportsbook price (the old 💰 Best Value list). Units = 1 unit on each at that best price. Odds started 10/13.",
-  },
-  {
-    key: "over", label: "📖 Book Rates Higher Than Us", short: "scored", since: "2026-10-13", priced: true,
-    pick: (rs) => rs.filter((r) => edgeOf(r) != null && edgeOf(r) < 0 && r.proj.bookBest != null).sort((a, b) => edgeOf(a) - edgeOf(b)),
-    chance: (r) => r.proj.anytimeGoalPct, hit: (a) => a.g >= 1, stat: (a) => `${a.g} G`, shown: (r) => `${edgeOf(r).toFixed(1)} · ${fmtAmerican(r.proj.bookBest)}`,
-    note: "The book priced them shorter than our chance (the old 📉 Overvalued / fade list). Units = 1 unit backing each at the best price; a fade would have worked only if they scored LESS than the book said.",
-  },
+  // 2026-11-29 (user): sportsbook prices / edges hidden app-wide: the two "vs the book" lists removed
 ];
 
 function Tile({ label, value, sub }) {

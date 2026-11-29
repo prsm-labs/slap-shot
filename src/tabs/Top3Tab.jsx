@@ -84,7 +84,7 @@ function Top3Card({ pick, flipped, onFlip, poolById }) {
                 <Pill color={c} title="Opponent's expected goals allowed per game, ranked softest first">#{p.softRank} soft D</Pill>
                 {p.sogL5 != null && <Pill color={c} title="Shots on goal per game: last 5 / season">SOG {p.sogL5} / {p.sogPg}</Pill>}
                 {p.xgTrend != null && <Pill color={c} title="Expected goals per game, last 5 vs usual">xG {p.xgTrend}x</Pill>}
-                {full?.book && (
+                {false && full?.book && ( /* 2026-11-29 (user): sportsbook prices / edges hidden app-wide */
                   <Pill color={c} title={`${edgeText(full)}
 ${booksText(full.book)}`}>
                     Book {fmtAmerican(full.book.best)} · <span style={{ color: edgeColor(full.edge) }}>{fmtEdge(full.edge)}</span> vs book · mkt {full.market}%

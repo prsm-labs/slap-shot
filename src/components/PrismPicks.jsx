@@ -32,7 +32,7 @@ export default function PrismPicks({ players, date }) {
   const [showBook, setShowBook] = useState(false);
   const [open, setOpen] = useState(false);
   const [level, setLevel] = useState("safe");
-  useEffect(() => { load("/data/prism_picks.json", setData); load("/data/prop_odds.json", setOdds); }, []);
+  useEffect(() => { load("/data/prism_picks.json", setData); }, []); // 2026-11-29 (user): sportsbook prices / edges hidden app-wide (no book lines)
   if (!data?.knots) return null;
   const pastNight = date ? data.nights.find((n) => n.date === date) || { date, picks: [] } : null;
   if (pastNight) return <PastNight night={pastNight} />;
@@ -58,7 +58,7 @@ export default function PrismPicks({ players, date }) {
         </div>
         {/* 2026-10-22 (user): collapsed by default -- tap to expand */}
         <button type="button" className="prism-toggle" aria-expanded={open} onClick={() => setOpen((v) => !v)}>{open ? '▴ Hide' : `▾ Show${safe.length + mid.length + long.length ? ` ${safe.length + mid.length + long.length} picks` : ''}`}</button>
-        {picks.length > 0 && (
+        {false && picks.length > 0 && (
           <button type="button" className={`prism-book-btn ${booksOk ? "" : "off"}`} disabled={!booksOk} onClick={() => setShowBook((v) => !v)}
             title={booksOk ? "Sportsbook lines for these props — context only, never an input" : "No fresh sportsbook lines for tonight (odds feed not pulling, or lines not posted yet)"}>
             {booksOk ? (showBook ? "Hide book lines" : "📖 Show book lines") : "📖 Book lines unavailable"}

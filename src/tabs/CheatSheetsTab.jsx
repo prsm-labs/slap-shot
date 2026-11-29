@@ -283,7 +283,7 @@ ${booksText(p.book)}`} style={{ textAlign: "right", display: "inline-block" }}>
         <LongshotCard picks={longshot.picks} data={longshot.data} meta={meta} limit={5} />
         <ListCard title="⚡ Shots on Goal Candidates" sub="Top 5 by shots on goal per game" items={shotCandidates} prop="sog3"
           renderRow={(p) => `${p.ShotsOnGoalPerGame}/gm`} onClick={openSkaterSlide} statusOf={statusOf} oppGoalieOf={oppGoalieOf} meta={meta} />
-        {priced.length > 0 && (
+        {false && priced.length > 0 && ( /* 2026-11-29 (user): sportsbook prices / edges hidden app-wide */
           <>
             <ListCard title="📖 We Rate Higher Than the Book" sub="Anytime goal, our chance most above the best price. Context, not value: this group has scored nearer the book's number (we said 25.5%, book 20.6%, 18.9% scored). mkt = market check" items={bestValue}
               renderRow={edgeRow} onClick={openSkaterSlide} statusOf={statusOf} oppGoalieOf={oppGoalieOf} meta={meta} />

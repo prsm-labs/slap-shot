@@ -200,8 +200,8 @@ export default function LampLabTab() {
                 <th title={OPP_DEF_NOTE} className={sortKey === "oppD" ? "sorted" : ""} onClick={() => toggleSort("oppD")}>Opp D{sortKey === "oppD" ? (sortDir === "desc" ? " ↓" : " ↑") : ""}</th>
                 <th className={`tc-prim ${sortKey === "anytimeGoalPct" ? "sorted" : ""}`} onClick={() => toggleSort("anytimeGoalPct")}>Anytime Goal %{sortKey === "anytimeGoalPct" ? (sortDir === "desc" ? " ↓" : " ↑") : ""}</th>
                 <th className="tc-more" title="His last 7 games against this line (green = hit it), oldest to newest. Sort by 2+ Goals % to switch.">L7 · {strip.label}</th>
-                <th title="Best anytime-goal price across US sportsbooks (hover a price for each book)" className={`tc-more ${sortKey === "bookBest" ? "sorted" : ""}`} onClick={() => toggleSort("bookBest")}>Book Odds{sortKey === "bookBest" ? (sortDir === "desc" ? " ↓" : " ↑") : ""}</th>
-                <th title="Our goal % minus the chance the best book price implies (vig included). Positive = we rate him higher than the book" className={`tc-more ${sortKey === "edge" ? "sorted" : ""}`} onClick={() => toggleSort("edge")}>Edge{sortKey === "edge" ? (sortDir === "desc" ? " ↓" : " ↑") : ""}</th>
+                {/* 2026-11-29 (user): sportsbook prices / edges hidden app-wide */}{false && <th title="Best anytime-goal price across US sportsbooks (hover a price for each book)" className={`tc-more ${sortKey === "bookBest" ? "sorted" : ""}`} onClick={() => toggleSort("bookBest")}>Book Odds</th>}
+                {false && <th title="Our goal % minus the chance the best book price implies (vig included). Positive = we rate him higher than the book" className={`tc-more ${sortKey === "edge" ? "sorted" : ""}`} onClick={() => toggleSort("edge")}>Edge</th>}
                 <th title="Chance of 2+ goals tonight: model goal chance (top scorers bent down — they get a second goal less often than a simple Poisson says) + opponent's expected goals allowed" className={`tc-more ${sortKey === "multiGoalPct" ? "sorted" : ""}`} onClick={() => toggleSort("multiGoalPct")}>2+ Goals %{sortKey === "multiGoalPct" ? (sortDir === "desc" ? " ↓" : " ↑") : ""}</th>
                 <th className={`tc-more ${sortKey === "slapScore" ? "sorted" : ""}`} onClick={() => toggleSort("slapScore")}>Slap Score{sortKey === "slapScore" ? (sortDir === "desc" ? " ↓" : " ↑") : ""}</th>
                 <th className={`tc-more ${sortKey === "tier" ? "sorted" : ""}`} onClick={() => toggleSort("tier")}>Tier{sortKey === "tier" ? (sortDir === "desc" ? " ↓" : " ↑") : ""}</th>
@@ -237,10 +237,6 @@ export default function LampLabTab() {
                   <OppDefCell p={p} meta={live?.meta} />
                   <td>{p.anytimeGoalPct}%</td>
                   <td className="tc-more"><HitStrip recent={recentOf(p)} stat={strip.stat} line={strip.line} /></td>
-                  <td className="mono tc-more" title={booksText(p.book)} style={{ whiteSpace: "nowrap" }}>
-                    {p.book ? <BestPriceLink book={p.book} /> : "—"}
-                  </td>
-                  <td className="mono tc-more" title={p.book ? edgeText(p) : undefined} style={{ color: edgeColor(p.edge) }}>{fmtEdge(p.edge)}</td>
                   <td className="tc-more">{p.multiGoalPct != null ? `${p.multiGoalPct}%` : "—"}</td>
                   <td className="tc-more">{p.slapScore}</td>
                   <td className="tc-more">{p.tier}</td>

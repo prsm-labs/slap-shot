@@ -129,7 +129,7 @@ function SkaterStats({ p }) {
           {pointHeatText(p.pointHeat)}
         </div>
       )}
-      {p.book && (
+      {false && p.book && ( /* 2026-11-29 (user): sportsbook prices / edges hidden app-wide */
         <StatRow
           label="Sportsbook anytime goal (best price)"
           value={<span title={`${booksText(p.book)}
@@ -147,7 +147,7 @@ ${MARKET_NOTE}`}>{fmtAmerican(p.book.best)} {p.book.bestBook} · {p.book.bestImp
           </span>
         }
       />
-      {p.book?.links && (
+      {false && p.book?.links && (
         <StatRow
           label={<>Bet anytime goal <StatePicker /></>}
           value={<span className="mono" style={{ fontSize: 11 }}><AllBookLinks book={p.book} /></span>}

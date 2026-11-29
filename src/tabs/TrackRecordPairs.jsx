@@ -167,7 +167,7 @@ export default function TrackRecordPairs() {
         <Tile label="Pairs hit / expected" value={`${s.hits} / ${s.exp.toFixed(1)}`} sub={`${s.n} pairs graded${s.voids ? ` · ${s.voids} void` : ""}`} />
         <Tile label="Hit rate" value={pctS(s.hits, s.n)} sub={`the pairs said ${s.n ? Math.round((s.exp / s.n) * 100) : 0}% on average`} />
         <Tile label="Hits vs expected" value={s.exp ? `${(s.hits / s.exp).toFixed(2)}x` : "—"} sub={s.exp ? `±${(1.96 / Math.sqrt(s.exp)).toFixed(2)} (95%, rough)` : ""} />
-        <Tile label="Priced pairs (units)" value={s.priced ? `${s.units >= 0 ? "+" : ""}${s.units.toFixed(1)}u` : "—"} sub={s.priced ? `${s.priced} with a book parlay price · ROI ${Math.round((s.units / s.priced) * 100)}%` : "goal + goal pairs with odds only"} />
+        {false && <Tile label="Priced pairs (units)" value={s.priced ? `${s.units >= 0 ? "+" : ""}${s.units.toFixed(1)}u` : "—"} sub={s.priced ? `${s.priced} with a book parlay price · ROI ${Math.round((s.units / s.priced) * 100)}%` : "goal + goal pairs with odds only"} />} {/* 2026-11-29 (user): sportsbook prices / edges hidden app-wide */}
         <Tile label="▲🔁 Soft D + H2H A/A+ legs" value={`${shLegHits} / ${shLegExp.toFixed(1)}`}
           sub={`${shLegs.size} legs hit vs expected (${ratio(shLegHits, shLegExp)}) · pairs with both: ${shBoth.hits} / ${shBoth.exp.toFixed(1)} · 1+ leg hit in ${shAny.hits} of ${shAny.n} (exp ${shAny.exp.toFixed(1)}, ${ratio(shAny.hits, shAny.exp)})`} />
         <Tile label="One leg void" value={decided.filter((r) => r.oneLegVoid).length} sub="settled on the other leg" />
@@ -201,7 +201,7 @@ export default function TrackRecordPairs() {
       <div className="table-wrap">
         <table className="data-table">
           <thead>
-            <tr><th>Pair</th><th>Date</th><th>Mode · #</th><th>Section</th><th>Both hit</th><th>Result</th><th>Price</th><th>Units</th></tr>
+            <tr><th>Pair</th><th>Date</th><th>Mode · #</th><th>Section</th><th>Both hit</th><th>Result</th><th>Fair</th></tr>
           </thead>
           <tbody>
             {shown.slice(0, 400).map((r) => (
@@ -223,8 +223,7 @@ export default function TrackRecordPairs() {
                 <td className="mono" style={{ color: r.result === "hit" ? "var(--accent2)" : undefined, fontWeight: r.result === "hit" ? 700 : 400 }}>
                   {r.result === "hit" ? "✅ Hit" : r.result === "miss" ? "✗ Miss" : "Void"}{r.oneLegVoid && r.result !== "void" ? " (1 leg void)" : ""}
                 </td>
-                <td className="mono" style={{ fontSize: 10 }}>{r.parlay ? `${fmtAmerican(r.parlay.american)} ${r.parlay.book}` : propCombo(r) === "goal+goal" ? `fair ${fmtAmerican(r.fair)}` : "—"}</td>
-                <td className="mono">{r.units == null ? "—" : `${r.units >= 0 ? "+" : ""}${r.units.toFixed(2)}`}</td>
+                <td className="mono" style={{ fontSize: 10 }}>{propCombo(r) === "goal+goal" && r.fair != null ? fmtAmerican(r.fair) : "—"}</td>
               </tr>
             ))}
           </tbody>

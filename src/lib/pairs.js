@@ -51,7 +51,8 @@ export const PROPS = {
 
 export const MODES = [
   { key: "balanced", label: "⚖️ Balanced", blurb: "Strongest goal pairs by the model, best value goal pairs, teammate stacks, point and SOG pairs" },
-  { key: "value", label: "💰 Value vs book", blurb: "Goal + goal pairs, different games, ranked by expected return at the best book, using the market check chance (half ours, half the book)" },
+  // 2026-11-29 (user): sportsbook prices / edges hidden app-wide: 💰 Value vs book mode removed
+  // { key: "value", label: "💰 Value vs book", blurb: "Goal + goal pairs, different games, ranked by expected return at the best book, using the market check chance (half ours, half the book)" },
   { key: "safest", label: "🛡️ Safest", blurb: "Highest chance both legs hit, any prop" },
   { key: "due", label: "🔥 Due & heating", blurb: "At least one leg is 🔥 Due + heating up, 🍎 Points due or on Breakout Watch" },
   { key: "soft", label: "▲ Soft matchups", blurb: "Both legs face one of tonight's softest defenses (top third by xGA allowed), any prop" },

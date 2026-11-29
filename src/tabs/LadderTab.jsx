@@ -37,10 +37,8 @@ function PickLine({ p, statusOf, alt }) {
         </div>
         <div className="mono" style={{ fontSize: 10 }}>
           <b>{p.anytimeGoalPct}%</b>{" "}
-          <span title={p.book ? booksText(p.book) : "No sportsbook price yet — band uses our fair price"}>
-            {price?.priced ? <BestPriceLink book={p.book} /> : <span style={muted}>fair {fmtAmerican(price?.am)}</span>}
-          </span>
-          {p.market != null && <span style={muted} title={MARKET_NOTE}> · mkt {p.market}%</span>}
+          {/* 2026-11-29 (user): sportsbook prices / edges hidden app-wide: our own fair price only */}
+          <span style={muted} title="Our chance as a price (no vig)">fair {fmtAmerican(price?.am)}</span>
         </div>
       </div>
       {!alt && <GradeBadge grade={p.effectiveGrade} />}
@@ -86,7 +84,7 @@ function TeamSide({ team, players, goalieInfo, statusOf }) {
         </div>
       ))}
       <div style={{ display: "grid", gridTemplateColumns: "54px 1fr", gap: 6, padding: "5px 0", borderTop: "1px solid var(--border)" }}>
-        <div className="mono" title="Highest market check on the team not already shown above" style={{ fontSize: 9, fontWeight: 700, ...muted, paddingTop: 6 }}>HM</div>
+        <div className="mono" title="Highest goal % on the team not already shown above" style={{ fontSize: 9, fontWeight: 700, ...muted, paddingTop: 6 }}>HM</div>
         <div>{ladder.honorable ? <PickLine p={ladder.honorable} statusOf={statusOf} /> : <span className="mono" style={{ fontSize: 10, ...muted }}>—</span>}</div>
       </div>
     </div>
@@ -130,11 +128,9 @@ export default function LadderTab() {
   return (
     <div>
       <div className="note">
-        🪜 <b>Game Ladder</b> — each team's anytime-goal picks from favorite to super-deep longshot, banded by the best sportsbook
-        price ({LADDER_BANDS.map((b) => `${b.short} ${b.title.replace("Best price ", "")}`).join(" · ")}). Inside a band the pick has the
-        highest market check (mkt: half our goal %, half the book's, vig out — where we and the book disagreed, the book was closer),
-        with the next two below it. HM = highest market check left on the team. No price
-        yet = banded by our fair price. Goalie and defense lines are context: tonight's goal % already includes the opponent's
+        🪜 <b>Game Ladder</b> — each team's anytime-goal picks from favorite to super-deep longshot, banded by our own fair price
+        ({LADDER_BANDS.map((b) => `${b.short} ${b.title.replace("Best price ", "")}`).join(" · ")}). Inside a band the pick has the
+        highest goal %, with the next two below it. HM = highest goal % left on the team. Goalie and defense lines are context: tonight's goal % already includes the opponent's
         defense; goalie save % / GSAx and defense-vs-position added nothing in our backtests.
       </div>
       <PositionFilter />

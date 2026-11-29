@@ -123,7 +123,7 @@ async function checkPool() {
   if (raw && data._meta.generated === raw._meta.generated) return;
   const newSlate = !raw || data._meta.slateDate !== raw._meta.slateDate;
   raw = data;
-  odds = await fetchOdds(data._meta.slateDate);
+  odds = null; // 2026-11-29 (user): sportsbook prices / edges hidden app-wide; build_odds.py still pulls anytime-goal prices for internal tracking
   teamRatings = (await fetchTeamRatings()) || null;
   goalieRatings = teamRatings?.goalies || null;
   if (newSlate) {
@@ -240,7 +240,7 @@ const getJson = (url) => fetch(url, { cache: "no-cache" }).then((r) => (r.ok ? r
 // That night's own book price from the snapshot (2026-10-26): before this, a skater also on tonight's slate showed
 // tonight's price / edge on a past night (tonight's row is spread in first).
 function pastBook(p) {
-  if (p.bookBest == null) return { book: null, edge: null, market: null };
+  if (p.bookBest == null || true) return { book: null, edge: null, market: null }; // 2026-11-29 (user): sportsbook prices / edges hidden app-wide (frozen nights too)
   const book = { best: p.bookBest, bestBook: p.bookBestBook ?? null, bestImplied: p.bookImplied, medianImplied: p.bookMedianImplied ?? null, books: {} };
   const edge = p.anytimeGoalPct != null && p.bookImplied != null ? Math.round((p.anytimeGoalPct - p.bookImplied) * 10) / 10 : null;
   return { book, edge, market: marketPct(p.anytimeGoalPct, book) };

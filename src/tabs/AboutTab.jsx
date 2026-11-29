@@ -30,7 +30,7 @@ export default function AboutTab() {
               around the skater's own median or a point, only on lines he hit in 55% or fewer of his last 20 games, where the model
               gives him 55% to 75% (one per player, 2 per game, up to 5). Backtest 2023-24 to 2025-26: 1,279 of 1,992 hit (64%, the
               model said 64%); this season from the locked snapshots: shown on the card. The big number is the track record at that
-              chance. 📖 Book lines (The Odds API) sit behind a button, context only, and grey out when none were pulled.</li>
+              chance. No sportsbook prices are shown.</li>
           </ul>
         </div>
       </div>
