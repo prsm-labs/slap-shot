@@ -1,13 +1,328 @@
 {
  "_meta": {
-  "generated": "2026-11-30 12:05",
+  "generated": "2026-11-30 17:35",
   "since": "2026-09-01",
   "season": 20262027,
-  "count": 150,
-  "up": 68,
+  "count": 152,
+  "up": 72,
   "source": "ESPN NHL transactions (recalls / assignments), NHL rosters + player landing (AHL / NHL lines). build_callups.py"
  },
  "players": [
+  {
+   "playerId": 8475752,
+   "name": "Tyler Pitlick",
+   "team": "MIN",
+   "position": "C",
+   "shoots": "R",
+   "birthDate": "1991-11-01",
+   "sweater": 19,
+   "draft": {
+    "year": 2010,
+    "teamAbbrev": "EDM",
+    "round": 2,
+    "overallPick": 31
+   },
+   "recalledOn": "2026-11-30",
+   "from": "Iowa",
+   "fromLeague": "AHL",
+   "timesRecalled": 4,
+   "status": "up",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-10-07",
+     "type": "up",
+     "club": "Iowa"
+    },
+    {
+     "date": "2026-10-09",
+     "type": "down",
+     "club": "Iowa"
+    },
+    {
+     "date": "2026-10-12",
+     "type": "up",
+     "club": "Iowa"
+    },
+    {
+     "date": "2026-11-19",
+     "type": "up",
+     "club": "Iowa"
+    },
+    {
+     "date": "2026-11-20",
+     "type": "down",
+     "club": "Iowa"
+    },
+    {
+     "date": "2026-11-30",
+     "type": "up",
+     "club": "Iowa"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 10,
+     "goals": 2,
+     "assists": 6,
+     "points": 8,
+     "plusMinus": 6,
+     "pim": 6,
+     "team": "Iowa Wild"
+    },
+    "last": {
+     "gamesPlayed": 20,
+     "goals": 10,
+     "assists": 5,
+     "points": 15,
+     "plusMinus": -6,
+     "pim": 0,
+     "team": "Iowa Wild"
+    }
+   },
+   "nhl": {
+    "season": {
+     "gamesPlayed": 12,
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 4,
+     "shots": 11,
+     "team": "Minnesota Wild"
+    },
+    "last": {
+     "gamesPlayed": 32,
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "plusMinus": -4,
+     "pim": 24,
+     "shots": 26,
+     "team": "Minnesota Wild"
+    },
+    "careerGp": 464,
+    "careerG": 58,
+    "careerP": 111
+   }
+  },
+  {
+   "playerId": 8475718,
+   "name": "Justin Holl",
+   "team": "WSH",
+   "position": "D",
+   "shoots": "R",
+   "birthDate": "1992-01-30",
+   "sweater": 4,
+   "draft": {
+    "year": 2010,
+    "teamAbbrev": "CHI",
+    "round": 2,
+    "overallPick": 54
+   },
+   "recalledOn": "2026-11-30",
+   "from": "Hershey",
+   "fromLeague": "AHL",
+   "timesRecalled": 3,
+   "status": "up",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-10-12",
+     "type": "up",
+     "club": "Hershey"
+    },
+    {
+     "date": "2026-10-18",
+     "type": "down",
+     "club": "Hershey"
+    },
+    {
+     "date": "2026-11-09",
+     "type": "up",
+     "club": "Hershey"
+    },
+    {
+     "date": "2026-11-27",
+     "type": "down",
+     "club": "Hershey"
+    },
+    {
+     "date": "2026-11-30",
+     "type": "up",
+     "club": "Hershey"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 11,
+     "goals": 0,
+     "assists": 4,
+     "points": 4,
+     "plusMinus": 0,
+     "pim": 2,
+     "team": "Hershey Bears"
+    },
+    "last": {
+     "gamesPlayed": 41,
+     "goals": 2,
+     "assists": 12,
+     "points": 14,
+     "plusMinus": 19,
+     "pim": 10,
+     "team": "Grand Rapids Griffins"
+    }
+   },
+   "nhl": {
+    "season": {
+     "gamesPlayed": 4,
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "plusMinus": 0,
+     "pim": 0,
+     "shots": 2,
+     "team": "Washington Capitals"
+    },
+    "last": {
+     "gamesPlayed": 9,
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "plusMinus": 5,
+     "pim": 6,
+     "shots": 7,
+     "team": "St. Louis Blues"
+    },
+    "careerGp": 409,
+    "careerG": 16,
+    "careerP": 99
+   }
+  },
+  {
+   "playerId": 8483467,
+   "name": "Kirill Kudryavtsev",
+   "team": "VAN",
+   "position": "D",
+   "shoots": "L",
+   "birthDate": "2004-02-05",
+   "sweater": 59,
+   "draft": {
+    "year": 2022,
+    "teamAbbrev": "VAN",
+    "round": 7,
+    "overallPick": 208
+   },
+   "recalledOn": "2026-11-30",
+   "from": "Abbotsford",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "up",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-09-24",
+     "type": "down",
+     "club": "Abbotsford"
+    },
+    {
+     "date": "2026-11-30",
+     "type": "up",
+     "club": "Abbotsford"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 17,
+     "goals": 0,
+     "assists": 11,
+     "points": 11,
+     "plusMinus": 3,
+     "pim": 12,
+     "team": "Abbotsford Canucks"
+    },
+    "last": {
+     "gamesPlayed": 44,
+     "goals": 2,
+     "assists": 18,
+     "points": 20,
+     "plusMinus": -15,
+     "pim": 4,
+     "team": "Abbotsford Canucks"
+    }
+   },
+   "nhl": {
+    "season": null,
+    "last": {
+     "gamesPlayed": 3,
+     "goals": 0,
+     "assists": 2,
+     "points": 2,
+     "plusMinus": 2,
+     "pim": 0,
+     "shots": 4,
+     "team": "Vancouver Canucks"
+    },
+    "careerGp": 5,
+    "careerG": 0,
+    "careerP": 2
+   }
+  },
+  {
+   "playerId": 8482213,
+   "name": "Riley Duran",
+   "team": "BOS",
+   "position": "C",
+   "shoots": "R",
+   "birthDate": "2002-01-25",
+   "sweater": 62,
+   "draft": {
+    "year": 2020,
+    "teamAbbrev": "BOS",
+    "round": 6,
+    "overallPick": 182
+   },
+   "recalledOn": "2026-11-30",
+   "from": "Providence",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "up",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-11-30",
+     "type": "up",
+     "club": "Providence"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 22,
+     "goals": 4,
+     "assists": 13,
+     "points": 17,
+     "plusMinus": 10,
+     "pim": 10,
+     "team": "Providence Bruins"
+    },
+    "last": {
+     "gamesPlayed": 72,
+     "goals": 7,
+     "assists": 12,
+     "points": 19,
+     "plusMinus": 19,
+     "pim": 22,
+     "team": "Providence Bruins"
+    }
+   },
+   "nhl": {
+    "season": null,
+    "last": null,
+    "careerGp": 2,
+    "careerG": 0,
+    "careerP": 0
+   }
+  },
   {
    "playerId": 8481529,
    "name": "Trent Miner",
@@ -554,9 +869,9 @@
      "otLosses": 0,
      "shutouts": 0,
      "goalsAgainst": 17,
-     "shotsAgainst": 138,
+     "shotsAgainst": 139,
      "team": "Winnipeg Jets / Washington Capitals",
-     "savePct": 0.877,
+     "savePct": 0.878,
      "gaa": 2.3
     },
     "last": {
@@ -2597,99 +2912,6 @@
    }
   },
   {
-   "playerId": 8475752,
-   "name": "Tyler Pitlick",
-   "team": "MIN",
-   "position": "C",
-   "shoots": "R",
-   "birthDate": "1991-11-01",
-   "sweater": 19,
-   "draft": {
-    "year": 2010,
-    "teamAbbrev": "EDM",
-    "round": 2,
-    "overallPick": 31
-   },
-   "recalledOn": "2026-11-19",
-   "from": "Iowa",
-   "fromLeague": "AHL",
-   "timesRecalled": 3,
-   "status": "down",
-   "sentDownOn": "2026-11-20",
-   "events": [
-    {
-     "date": "2026-10-07",
-     "type": "up",
-     "club": "Iowa"
-    },
-    {
-     "date": "2026-10-09",
-     "type": "down",
-     "club": "Iowa"
-    },
-    {
-     "date": "2026-10-12",
-     "type": "up",
-     "club": "Iowa"
-    },
-    {
-     "date": "2026-11-19",
-     "type": "up",
-     "club": "Iowa"
-    },
-    {
-     "date": "2026-11-20",
-     "type": "down",
-     "club": "Iowa"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 10,
-     "goals": 2,
-     "assists": 6,
-     "points": 8,
-     "plusMinus": 6,
-     "pim": 6,
-     "team": "Iowa Wild"
-    },
-    "last": {
-     "gamesPlayed": 20,
-     "goals": 10,
-     "assists": 5,
-     "points": 15,
-     "plusMinus": -6,
-     "pim": 0,
-     "team": "Iowa Wild"
-    }
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 12,
-     "goals": 0,
-     "assists": 0,
-     "points": 0,
-     "plusMinus": 0,
-     "pim": 4,
-     "shots": 11,
-     "team": "Minnesota Wild"
-    },
-    "last": {
-     "gamesPlayed": 32,
-     "goals": 2,
-     "assists": 0,
-     "points": 2,
-     "plusMinus": -4,
-     "pim": 24,
-     "shots": 26,
-     "team": "Minnesota Wild"
-    },
-    "careerGp": 464,
-    "careerG": 58,
-    "careerP": 111
-   }
-  },
-  {
    "playerId": 8484859,
    "name": "Stian Solberg",
    "team": "ANA",
@@ -3739,94 +3961,6 @@
     "careerGp": 9,
     "careerG": 2,
     "careerP": 3
-   }
-  },
-  {
-   "playerId": 8475718,
-   "name": "Justin Holl",
-   "team": "WSH",
-   "position": "D",
-   "shoots": "R",
-   "birthDate": "1992-01-30",
-   "sweater": 4,
-   "draft": {
-    "year": 2010,
-    "teamAbbrev": "CHI",
-    "round": 2,
-    "overallPick": 54
-   },
-   "recalledOn": "2026-11-09",
-   "from": "Hershey",
-   "fromLeague": "AHL",
-   "timesRecalled": 2,
-   "status": "down",
-   "sentDownOn": "2026-11-27",
-   "events": [
-    {
-     "date": "2026-10-12",
-     "type": "up",
-     "club": "Hershey"
-    },
-    {
-     "date": "2026-10-18",
-     "type": "down",
-     "club": "Hershey"
-    },
-    {
-     "date": "2026-11-09",
-     "type": "up",
-     "club": "Hershey"
-    },
-    {
-     "date": "2026-11-27",
-     "type": "down",
-     "club": "Hershey"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 11,
-     "goals": 0,
-     "assists": 4,
-     "points": 4,
-     "plusMinus": 0,
-     "pim": 2,
-     "team": "Hershey Bears"
-    },
-    "last": {
-     "gamesPlayed": 41,
-     "goals": 2,
-     "assists": 12,
-     "points": 14,
-     "plusMinus": 19,
-     "pim": 10,
-     "team": "Grand Rapids Griffins"
-    }
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 4,
-     "goals": 2,
-     "assists": 0,
-     "points": 2,
-     "plusMinus": 0,
-     "pim": 0,
-     "shots": 2,
-     "team": "Washington Capitals"
-    },
-    "last": {
-     "gamesPlayed": 9,
-     "goals": 1,
-     "assists": 1,
-     "points": 2,
-     "plusMinus": 5,
-     "pim": 6,
-     "shots": 7,
-     "team": "St. Louis Blues"
-    },
-    "careerGp": 409,
-    "careerG": 16,
-    "careerP": 99
    }
   },
   {
