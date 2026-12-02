@@ -1,0 +1,61 @@
+{
+ "_meta": {
+  "slateDate": "2026-12-02",
+  "lockedAt": "2026-12-02T22:35:49.822Z",
+  "poolGenerated": "2026-12-02 17:32",
+  "eligible": 120,
+  "confirmed": 82,
+  "lineupsLoaded": true,
+  "note": "Locked Top 3 (src/lib/top3.js). Never recomputed after this file is written."
+ },
+ "picks": [
+  {
+   "tier": "chalk",
+   "fallback": false,
+   "why": "Top 1% of tonight's slate by the grade model (49.3% to score), facing MTL (#1 softest defense of 6 tonight, 3.4 expected goals allowed a game). Matchup-adjusted chance 36.3%.",
+   "playerId": 8476453,
+   "name": "Nikita Kucherov",
+   "team": "TBL",
+   "opp": "MTL",
+   "position": "R",
+   "isHome": false,
+   "opponentGoalie": "Jacob Fowler",
+   "opponentGoalieId": 8484170,
+   "goalieGrade": "A+",
+   "grade": "A+",
+   "lineupStatus": "dressed",
+   "modelGoalPct": 49.3,
+   "adjGoalPct": 36.3,
+   "oppXga": 3.4,
+   "softRank": 1,
+   "sogL5": 2,
+   "sogPg": 3
+  },
+  {
+   "tier": "mid",
+   "fallback": true,
+   "why": "No mid-tier skater cleared tonight's bar (soft matchup + shots trending up), so this is the best remaining mid-tier chance: 30.4% vs PIT (#2 softest defense of 6 tonight, 3.3 expected goals allowed a game).",
+   "playerId": 8483516,
+   "name": "Jimmy Snuggerud",
+   "team": "STL",
+   "opp": "PIT",
+   "position": "R",
+   "isHome": true,
+   "opponentGoalie": "Arturs Silovs",
+   "opponentGoalieId": 8481668,
+   "goalieGrade": "C",
+   "grade": "A",
+   "lineupStatus": "dressed",
+   "modelGoalPct": 27.1,
+   "adjGoalPct": 30.4,
+   "oppXga": 3.3,
+   "softRank": 2,
+   "sogL5": 2.2,
+   "sogPg": 2.4
+  },
+  {
+   "tier": "breakout",
+   "player": null
+  }
+ ]
+}
