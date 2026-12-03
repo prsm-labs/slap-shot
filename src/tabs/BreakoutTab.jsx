@@ -52,8 +52,8 @@ export default function BreakoutTab() {
         Backtested on 2025-26, that group scored 20-29% more often than the model expected (points 11% more), in both halves of
         the season. Head-to-head history is shown for context only — it didn't predict anything in the same test.
         <span style={{ display: "block", marginTop: 4 }}>
-          🔥 DUE = also no goal in 2+ games and not a top-25% scorer. Over 4 seasons that group scored 6-13% above the model (a
-          plain goal drought alone: 0%), so their goal chance gets x1.06 (2 games) / x1.10 (3+).
+          The old 🔥 DUE tag (no goal in 2+ games, not a top-25% scorer) was retired 12/3: retested on 2022-26 and live this
+          season it scored at or below its chance, so it no longer appears or changes a goal chance.
         </span>
       </div>
       <PositionFilter />
@@ -68,7 +68,7 @@ export default function BreakoutTab() {
               <tr>
                 {th("name", "Skater")}
                 <th>Opp goalie</th>
-                {th("modelGoal", "Model goal %", "Chance to score tonight: grade model + matchup, incl. the 🔥 Due boost")}
+                {th("modelGoal", "Model goal %", "Chance to score tonight: grade model + matchup")}
                 {th("multiGoalPct", "2+ Goals %", "Chance of 2+ goals tonight: model goal chance (top scorers bent down — they get a second goal less often than a simple Poisson says) + opponent's expected goals allowed")}
                 {th("sogPg", "SOG/GP", "Shots on goal per game, last season + this season")}
                 {th("sog60", "SOG/60", "Shots on goal per 60 minutes of ice time")}

@@ -57,5 +57,5 @@ export function pointHeatMap(players) {
 
 export function pointHeatText(d) {
   if (!d) return "";
-  return `🍎 Points due: no point in ${d.drought >= 7 ? "7+" : d.drought} games, but the team's expected goals with this skater on the ice ran ${d.oxgL5.toFixed(2)}/game over the last 5 (${d.trend.toFixed(1)}x the season ${d.oxgSeason.toFixed(2)}) — point chance x${d.mult.toFixed(2)} (backtested 4 seasons, outside the top 25%)`;
+  return `🍎 Point chances rising: no point in ${d.drought >= 7 ? "7+" : d.drought} games, but the team's expected goals with this skater on the ice ran ${d.oxgL5.toFixed(2)}/game over the last 5 (${d.trend.toFixed(1)}x the season ${d.oxgSeason.toFixed(2)}) — point chance x${d.mult.toFixed(2)} (backtested 4 seasons, outside the top 25%)`;
 }

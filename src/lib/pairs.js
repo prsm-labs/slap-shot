@@ -20,6 +20,7 @@ export const PAIR_CORR = {
   team: { gg: 1.0, gp: 1.12, pp: 1.12 },
 };
 import { breakoutBoard } from "./breakout.js";
+import { RETIRED as DUE_RETIRED } from "./dueHeat.js";
 import { marketPct } from "./market.js";
 
 // Levels (2026-10-23, user: mid-range + long-shot pairs, data-backed): All = the board as before (every band; the default),
@@ -54,7 +55,7 @@ export const MODES = [
   // 2026-11-29 (user): sportsbook prices / edges hidden app-wide: 💰 Value vs book mode removed
   // { key: "value", label: "💰 Value vs book", blurb: "Goal + goal pairs, different games, ranked by expected return at the best book, using the market check chance (half ours, half the book)" },
   { key: "safest", label: "🛡️ Safest", blurb: "Highest chance both legs hit, any prop" },
-  { key: "due", label: "🔥 Due & heating", blurb: "At least one leg is 🔥 Due + heating up, 🍎 Points due or on Breakout Watch" },
+  { key: "due", label: "🔥 Heating up", blurb: "At least one leg is 🍎 Point chances rising or on Breakout Watch" },
   { key: "soft", label: "▲ Soft matchups", blurb: "Both legs face one of tonight's softest defenses (top third by xGA allowed), any prop" },
   { key: "stacks", label: "🔗 Same game", blurb: "Both legs in one game — teammates (assist link) or opponents" },
 ];
@@ -233,7 +234,7 @@ function pickPairs({ goal, point, sog, live, mode, boost, prop, band = { min: 0,
   const sogPairs = allPairs(sog, (a, b) => relation(a, b) === "diff", boost).sort(byChance);
   // 🔥 Due / 🍎 Points due / 🚀 Breakout Watch legs (their boosts are already in the chances), paired with any leg.
   const hot = hotIds(live);
-  const isHot = (l) => (l.prop === "goal" && (l.p.dueHeat || hot.breakout.has(l.p.playerId))) || (l.prop === "point" && l.p.pointHeat);
+  const isHot = (l) => (l.prop === "goal" && ((l.p.dueHeat && !DUE_RETIRED) || hot.breakout.has(l.p.playerId))) || (l.prop === "point" && l.p.pointHeat);
   const duePairs = allPairs([...goal, ...point], (a, b) => isHot(a) || isHot(b), boost).sort(byChance);
   const isSoft = (l) => l.p.oppSoftPct != null && l.p.oppSoftPct >= SOFT_D;
   const softPairs = allPairs([...goal, ...point, ...sog].filter(isSoft), () => true, boost).sort(byChance);
@@ -250,7 +251,7 @@ function pickPairs({ goal, point, sog, live, mode, boost, prop, band = { min: 0,
     const any = [...allPairs([...goal, ...point], () => true, boost), ...sogPairs].sort(byChance);
     return tag(take(any, MAX_PAIRS, state), "🛡️ Safest");
   }
-  if (mode === "due") return tag(take(duePairs, MAX_PAIRS, state), "🔥 Due / heating");
+  if (mode === "due") return tag(take(duePairs, MAX_PAIRS, state), "🔥 Heating up");
   if (mode === "soft") return tag(take(softPairs, MAX_PAIRS, state), "▲ Soft matchup");
   if (mode === "stacks") {
     const t = tag(take(teamStacks, 6, state), "🔗 Teammates");
@@ -264,7 +265,7 @@ function pickPairs({ goal, point, sog, live, mode, boost, prop, band = { min: 0,
     ...tag(take(goalPairs, 2, state), "🚨 Goals"),
     ...tag(take(valuePairs, 2, state), "💰 Value"),
     ...tag(take(softPairs, 2, state), "▲ Soft matchup"),
-    ...tag(take(duePairs, 2, state), "🔥 Due / heating"),
+    ...tag(take(duePairs, 2, state), "🔥 Heating up"),
     ...tag(take(teamStacks, 1, state), "🔗 Teammates"),
   ];
   // last slot: the best 3+ SOG pair, so every prop type is on the board (a point pair if no SOG pair is left)
@@ -292,8 +293,8 @@ export function notInPairs(players, pairs, { includeStarted = false } = {}) {
     const g = p.effectiveGrade?.letter || "";
     const why = [];
     if (g.startsWith("A")) why.push(`${g} grade`);
-    if (p.dueHeat) why.push("🔥 due");
-    if (p.pointHeat) why.push("🍎 points due");
+    if (p.dueHeat && !DUE_RETIRED) why.push("🔥 due");
+    if (p.pointHeat) why.push("🍎 point chances rising");
     if (hot.breakout.has(p.playerId)) why.push("🚀 breakout");
     if (p.oppSoftPct >= SOFT_D && /^[AB]/.test(g)) why.push("▲ soft D");
     if (!why.length) continue;

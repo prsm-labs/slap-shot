@@ -12,6 +12,12 @@
 // measured lift: x1.06 at 2 games without a goal, x1.10 at 3+.
 import { xgTrendMap } from "./breakout.js";
 
+// RETIRED 2026-12-03 (user: flagged skaters with no goal in 7-30 games / all season weren't really 'due'). Retest on
+// 2022-26 MoneyPuck logs vs a baseline that includes recent xG: flagged group 0.98x (0.94-1.02 by season); every tighter
+// version (xG L5 >= .15 / .20 / .25, goals a game >= .10 / .15 / .20, drought <= 10, any scorer) 0.92-0.99x, none above
+// 1.0 every season. Live 2026-27 frozen nights: 360 flagged scored 11.9% vs 13.4% before the boost (14.7% shown).
+// The 10/13 lift was recent xG form, now in the chance (120-min form term). No badge, no boost; helpers kept.
+export const RETIRED = true;
 export const DUE = { minDrought: 2, trend: 1.3, soft: 0.67, notTop: 0.75, mult: { 2: 1.06, 3: 1.10 } };
 
 // Games in a row without a goal, most recent first (from the last7 game log; 7 = at least 7).
@@ -33,7 +39,7 @@ function pctRank(rows, get) {
 export function dueHeatMap(players) {
   const rows = players.filter((p) => p.opponentTeamxGA60 != null && (p.games_played || 0) > 0);
   const out = new Map();
-  if (!rows.length) return out;
+  if (RETIRED || !rows.length) return out;
   const trends = xgTrendMap(rows);
   const soft = pctRank(rows, (p) => p.opponentTeamxGA60);
   const scorer = pctRank(rows, (p) => trends.get(p.playerId)?.xgSeason ?? 0);

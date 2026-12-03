@@ -6,7 +6,7 @@ import { useH2HGrades } from "../lib/h2h.js";
 import { BOOK_NAMES, fmtAmerican, pairBetUrl } from "../lib/bookOdds.js";
 import { AllBookLinks, BestPriceLink, BetAnchor, StatePicker } from "../components/BetLink.jsx";
 import { fmtToi } from "../lib/toi.js";
-import { dueHeatText } from "../lib/dueHeat.js";
+import { dueHeatText, RETIRED as DUE_RETIRED } from "../lib/dueHeat.js";
 import { pointHeatText } from "../lib/pointHeat.js";
 import { openSkaterSlide } from "../slideouts.js";
 import MatchupFilter from "../components/MatchupFilter.jsx";
@@ -58,7 +58,7 @@ function BlindSpots({ list }) {
     <div style={{ marginTop: 16, border: "1px dashed var(--border)", borderRadius: 12, padding: 12 }}>
       <div className="section-title" style={{ fontSize: 14, marginBottom: 4 }}>👀 Notable tonight, not in a pair ({list.length})</div>
       <div className="mono" style={{ fontSize: 10, ...muted, marginBottom: 8 }}>
-        A/A+ grades, 🔥 due, 🍎 points due, 🚀 Breakout Watch, or a B+ grade vs a soft defense that didn't make the {MAX_PAIRS}
+        A/A+ grades, 🍎 point chances rising, 🚀 Breakout Watch, or a B+ grade vs a soft defense that didn't make the {MAX_PAIRS}
         (each player is in at most one Balanced pair). Try another mode, or build your own from these.
       </div>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 300px), 1fr))", gap: 6 }}>
@@ -151,7 +151,7 @@ function LegDetails({ leg, h2h, defRank }) {
       </Row>
       {prop === "goal" && p.multiGoalPct != null && <Row k="2+ goals">{p.multiGoalPct}%</Row>}
       {prop === "point" && p.multiPoint2Pct != null && <Row k="2+ / 3+ pts">{p.multiPoint2Pct}% / {p.multiPoint3Pct}%</Row>}
-      {prop === "goal" && p.dueHeat && <Row k="🔥 Due">{dueHeatText(p.dueHeat)}</Row>}
+      {prop === "goal" && p.dueHeat && !DUE_RETIRED && <Row k="🔥 Due">{dueHeatText(p.dueHeat)}</Row>}
       {prop === "point" && p.pointHeat && <Row k="🍎 Due">{pointHeatText(p.pointHeat)}</Row>}
       <Row k="H2H" title="Context only — tested as no edge over 4 seasons">{h?.text || "no history vs tonight's opponent"}</Row>
       <Row k="Lineup">
@@ -184,8 +184,8 @@ function Leg({ leg, h2h, details, defRank }) {
           {p.oppSoftPct >= 0.67 && <Chip strong title="Opponent in the softest third of tonight's defenses (xGA allowed)">▲ soft D</Chip>}
           {p.oppSoftPct != null && p.oppSoftPct < 0.33 && <Chip title="Opponent in the stingiest third of tonight's defenses">▼ tough D</Chip>}
           {g?.letter && <Chip strong={g.letter.startsWith("A")} title={`H2H (context only, not in the chance): ${g.text}`}>H2H {g.letter}{g.small ? "*" : ""}</Chip>}
-          {prop === "goal" && p.dueHeat && <Chip strong title="🔥 Due + heating up (already in the goal chance)">🔥 due</Chip>}
-          {prop === "point" && p.pointHeat && <Chip strong title="🍎 Points due (already in the point chance)">🍎 due</Chip>}
+          {prop === "goal" && p.dueHeat && !DUE_RETIRED && <Chip strong title="🔥 Due + heating up (already in the goal chance)">🔥 due</Chip>}
+          {prop === "point" && p.pointHeat && <Chip strong title="🍎 Point chances rising (already in the point chance)">🍎 rising</Chip>}
           {false && prop === "goal" && p.edge != null && <Chip strong={p.edge >= 3} title={`Our goal % minus the best book's implied %`}>edge {p.edge > 0 ? "+" : ""}{p.edge.toFixed(1)}</Chip>}
         </div>
         {details && <div style={{ marginTop: 6 }}><LegDetails leg={leg} h2h={h2h} defRank={defRank} /></div>}
@@ -235,7 +235,7 @@ function whyLine(pr, defRank) {
   const soft = pr.legs.filter((l) => l.p.oppSoftPct >= 0.67).length;
   if (soft === 2) out.push("both vs soft defenses");
   else if (soft === 1) out.push(`${pr.legs.find((l) => l.p.oppSoftPct >= 0.67).p.name.split(" ").pop()} vs a soft defense`);
-  const hot = pr.legs.filter((l) => (l.prop === "goal" && l.p.dueHeat) || (l.prop === "point" && l.p.pointHeat));
+  const hot = pr.legs.filter((l) => (l.prop === "goal" && l.p.dueHeat && !DUE_RETIRED) || (l.prop === "point" && l.p.pointHeat));
   if (hot.length) out.push(`${hot.map((l) => l.p.name.split(" ").pop()).join(" & ")} due + heating`);
   if (pr.rel === "team" && pr.corr > 1) out.push("teammates — a goal by one is often a point for the other");
   if (pr.legs.every((l) => l.p.lineupStatus === "dressed")) out.push("both in official lineups");

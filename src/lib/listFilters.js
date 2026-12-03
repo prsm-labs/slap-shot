@@ -154,8 +154,7 @@ export function buildGroups(ctx = {}) {
       { v: "signal", label: signal === "point" ? "★ Point Signal" : "★ Goal Signal", title: signal === "point" ? "Tonight's top 8 point chances (hits what the % says; a shortcut, not an extra edge)" : "Tonight's top 8 goal chances (hits what the % says; a shortcut, not an extra edge)" },
       { v: "soft", label: "▲ Softer third tonight", title: "Opponent in tonight's softest third by expected goals allowed — the matchup factor that tested real" },
       { v: "breakout", label: "🚀 Breakout Watch", title: "Rising expected goals into a soft defense, outside the model's top 15%" },
-      { v: "due", label: "🔥 Due + heating up", title: "No goal in 2+ games, expected goals last 5 at 1.3x+ the season rate, soft defense tonight, not a top-25% scorer — scored 6-13% above the model over 4 seasons" },
-      { v: "pointDue", label: "🍎 Points due", title: "No point in 2+ games while his on-ice expected goals ran 1.2x+ the season rate, outside tonight's top 25% point chances" },
+      { v: "pointDue", label: "🍎 Point chances rising", title: "No point in 2+ games while his on-ice expected goals ran 1.2x+ the season rate, outside tonight's top 25% point chances" },
       // 2026-11-29 (user): sportsbook prices / edges hidden app-wide: "📖 Above book" tag removed
       /* { v: "value", label: "📖 Above book", title: "Our goal % at least 3 points above the chance the best sportsbook price implies. Context, not value: this group has scored nearer the book's number (9/29-10/24: we said 25.5%, book 20.6%, 18.9% scored)" }, */
       { v: "confirmed", label: "✅ In official lineup", title: "Only skaters in tonight's posted lineup (around warmups)" },

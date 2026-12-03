@@ -1,10 +1,11 @@
-import { dueHeatText } from "../lib/dueHeat.js";
+import { dueHeatText, RETIRED } from "../lib/dueHeat.js";
 import { STREAK } from "../lib/edges.js";
 import { assistShare } from "../lib/calibration.js";
 
 // 🔥 DUE tag (lib/dueHeat.js): no goal in 2+ games, expected goals rising, soft defense tonight, not a top scorer.
 export default function DueTag({ due }) {
-  if (!due) return null;
+  // retired 2026-12-03 (lib/dueHeat.js) -- past-night snapshots still carry the old field, so never draw it
+  if (!due || RETIRED) return null;
   return (
     <span className="mono" title={dueHeatText(due)}
       style={{ fontSize: 9, padding: "1px 5px", borderRadius: 4, border: "1px solid var(--accent)", color: "var(--accent2)", marginLeft: 4, whiteSpace: "nowrap" }}>
