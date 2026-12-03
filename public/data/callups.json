@@ -1,13 +1,350 @@
 {
  "_meta": {
-  "generated": "2026-12-03 12:06",
+  "generated": "2026-12-03 17:35",
   "since": "2026-09-01",
   "season": 20262027,
   "count": 156,
-  "up": 70,
+  "up": 71,
   "source": "ESPN NHL transactions (recalls / assignments), NHL rosters + player landing (AHL / NHL lines). build_callups.py"
  },
  "players": [
+  {
+   "playerId": 8484880,
+   "name": "Tomas Lavoie",
+   "team": "UTA",
+   "position": "D",
+   "shoots": "R",
+   "birthDate": "2006-03-31",
+   "sweater": 75,
+   "draft": {
+    "year": 2024,
+    "teamAbbrev": "UTA",
+    "round": 3,
+    "overallPick": 89
+   },
+   "recalledOn": "2026-12-03",
+   "from": "Tucson",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "down",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-12-03",
+     "type": "up",
+     "club": "Tucson"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 22,
+     "goals": 3,
+     "assists": 3,
+     "points": 6,
+     "plusMinus": 3,
+     "pim": 21,
+     "team": "Tucson Roadrunners"
+    },
+    "last": null
+   },
+   "nhl": {
+    "season": null,
+    "last": null,
+    "careerGp": 0,
+    "careerG": null,
+    "careerP": null
+   }
+  },
+  {
+   "playerId": 8482125,
+   "name": "Alexander Holtz",
+   "team": "VGK",
+   "position": "R",
+   "shoots": "R",
+   "birthDate": "2002-01-23",
+   "sweater": 10,
+   "draft": {
+    "year": 2020,
+    "teamAbbrev": "NJD",
+    "round": 1,
+    "overallPick": 7
+   },
+   "recalledOn": "2026-12-03",
+   "from": "Henderson",
+   "fromLeague": "AHL",
+   "timesRecalled": 2,
+   "status": "up",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-10-21",
+     "type": "up",
+     "club": "Henderson"
+    },
+    {
+     "date": "2026-10-26",
+     "type": "down",
+     "club": "Henderson"
+    },
+    {
+     "date": "2026-12-03",
+     "type": "up",
+     "club": "Henderson"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 18,
+     "goals": 9,
+     "assists": 11,
+     "points": 20,
+     "plusMinus": 3,
+     "pim": 8,
+     "team": "Henderson Silver Knights"
+    },
+    "last": {
+     "gamesPlayed": 13,
+     "goals": 2,
+     "assists": 7,
+     "points": 9,
+     "plusMinus": 1,
+     "pim": 2,
+     "team": "Henderson Silver Knights"
+    }
+   },
+   "nhl": {
+    "season": {
+     "gamesPlayed": 2,
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "plusMinus": -1,
+     "pim": 0,
+     "shots": 6,
+     "team": "Vegas Golden Knights"
+    },
+    "last": {
+     "gamesPlayed": 28,
+     "goals": 3,
+     "assists": 6,
+     "points": 9,
+     "plusMinus": -1,
+     "pim": 10,
+     "shots": 30,
+     "team": "Vegas Golden Knights"
+    },
+    "careerGp": 193,
+    "careerG": 26,
+    "careerP": 56
+   }
+  },
+  {
+   "playerId": 8483787,
+   "name": "Cole Knuble",
+   "team": "PHI",
+   "position": "R",
+   "shoots": "R",
+   "birthDate": "2004-07-01",
+   "sweater": 54,
+   "draft": {
+    "year": 2023,
+    "teamAbbrev": "PHI",
+    "round": 4,
+    "overallPick": 103
+   },
+   "recalledOn": "2026-12-03",
+   "from": "Lehigh Valley",
+   "fromLeague": "AHL",
+   "timesRecalled": 2,
+   "status": "up",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-09-25",
+     "type": "down",
+     "club": "Lehigh Valley"
+    },
+    {
+     "date": "2026-10-19",
+     "type": "up",
+     "club": "Lehigh Valley"
+    },
+    {
+     "date": "2026-12-02",
+     "type": "down",
+     "club": "Lehigh Valley"
+    },
+    {
+     "date": "2026-12-03",
+     "type": "up",
+     "club": "Lehigh Valley"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 7,
+     "goals": 1,
+     "assists": 3,
+     "points": 4,
+     "plusMinus": -3,
+     "pim": 4,
+     "team": "Lehigh Valley Phantoms"
+    },
+    "last": {
+     "gamesPlayed": 7,
+     "goals": 1,
+     "assists": 2,
+     "points": 3,
+     "plusMinus": 0,
+     "pim": 0,
+     "team": "Lehigh Valley Phantoms"
+    }
+   },
+   "nhl": {
+    "season": {
+     "gamesPlayed": 16,
+     "goals": 5,
+     "assists": 1,
+     "points": 6,
+     "plusMinus": -8,
+     "pim": 2,
+     "shots": 24,
+     "team": "Philadelphia Flyers"
+    },
+    "last": null,
+    "careerGp": 16,
+    "careerG": 5,
+    "careerP": 6
+   }
+  },
+  {
+   "playerId": 8477320,
+   "name": "Anton Blidh",
+   "team": "NYR",
+   "position": "L",
+   "shoots": "L",
+   "birthDate": "1995-03-14",
+   "sweater": 25,
+   "draft": {
+    "year": 2013,
+    "teamAbbrev": "BOS",
+    "round": 6,
+    "overallPick": 180
+   },
+   "recalledOn": "2026-12-03",
+   "from": "Hartford",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "up",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-12-03",
+     "type": "up",
+     "club": "Hartford"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 22,
+     "goals": 6,
+     "assists": 6,
+     "points": 12,
+     "plusMinus": -3,
+     "pim": 18,
+     "team": "Hartford Wolf Pack"
+    },
+    "last": {
+     "gamesPlayed": 64,
+     "goals": 8,
+     "assists": 8,
+     "points": 16,
+     "plusMinus": -19,
+     "pim": 56,
+     "team": "Hartford Wolf Pack"
+    }
+   },
+   "nhl": {
+    "season": null,
+    "last": {
+     "gamesPlayed": 4,
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "plusMinus": 1,
+     "pim": 0,
+     "shots": 4,
+     "team": "New York Rangers"
+    },
+    "careerGp": 89,
+    "careerG": 4,
+    "careerP": 13
+   }
+  },
+  {
+   "playerId": 8483930,
+   "name": "Ivan Ivan",
+   "team": "BOS",
+   "position": "C",
+   "shoots": "L",
+   "birthDate": "2002-08-20",
+   "sweater": 49,
+   "draft": null,
+   "recalledOn": "2026-12-03",
+   "from": "Providence",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "up",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-09-25",
+     "type": "down",
+     "club": "Providence"
+    },
+    {
+     "date": "2026-12-03",
+     "type": "up",
+     "club": "Providence"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 21,
+     "goals": 6,
+     "assists": 10,
+     "points": 16,
+     "plusMinus": 10,
+     "pim": 6,
+     "team": "Providence Bruins"
+    },
+    "last": {
+     "gamesPlayed": 66,
+     "goals": 11,
+     "assists": 15,
+     "points": 26,
+     "plusMinus": 5,
+     "pim": 40,
+     "team": "Colorado Eagles"
+    }
+   },
+   "nhl": {
+    "season": null,
+    "last": {
+     "gamesPlayed": 9,
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "plusMinus": 1,
+     "pim": 2,
+     "shots": 4,
+     "team": "Colorado Avalanche"
+    },
+    "careerGp": 49,
+    "careerG": 5,
+    "careerP": 9
+   }
+  },
   {
    "playerId": 8483430,
    "name": "Ryan Chesley",
@@ -64,25 +401,11 @@
    }
   },
   {
-   "playerId": 8481720,
-   "name": "Nick Abruzzese",
    "team": "TBL",
-   "position": "C",
-   "shoots": "L",
-   "birthDate": "1999-06-04",
-   "sweater": 80,
-   "draft": {
-    "year": 2019,
-    "teamAbbrev": "TOR",
-    "round": 4,
-    "overallPick": 124
-   },
    "recalledOn": "2026-12-02",
    "from": "Syracuse",
    "fromLeague": "AHL",
    "timesRecalled": 1,
-   "status": "up",
-   "sentDownOn": null,
    "events": [
     {
      "date": "2026-12-02",
@@ -90,41 +413,20 @@
      "club": "Syracuse"
     }
    ],
+   "playerId": null,
+   "name": "Nicholas Abruzzese",
+   "position": "FS",
+   "noProfile": true,
+   "status": "up",
+   "sentDownOn": null,
    "ahl": {
-    "season": {
-     "gamesPlayed": 20,
-     "goals": 5,
-     "assists": 14,
-     "points": 19,
-     "plusMinus": 2,
-     "pim": 2,
-     "team": "Syracuse Crunch"
-    },
-    "last": {
-     "gamesPlayed": 56,
-     "goals": 15,
-     "assists": 36,
-     "points": 51,
-     "plusMinus": 11,
-     "pim": 8,
-     "team": "Syracuse Crunch"
-    }
+    "season": null,
+    "last": null
    },
    "nhl": {
-    "season": {
-     "gamesPlayed": 1,
-     "goals": 0,
-     "assists": 0,
-     "points": 0,
-     "plusMinus": 0,
-     "pim": 0,
-     "shots": 1,
-     "team": "Tampa Bay Lightning"
-    },
+    "season": null,
     "last": null,
-    "careerGp": 12,
-    "careerG": 1,
-    "careerP": 3
+    "careerGp": 0
    }
   },
   {
@@ -148,11 +450,6 @@
    "status": "up",
    "sentDownOn": null,
    "events": [
-    {
-     "date": "2026-10-09",
-     "type": "down",
-     "club": "Syracuse"
-    },
     {
      "date": "2026-11-04",
      "type": "down",
@@ -543,11 +840,6 @@
     {
      "date": "2026-10-07",
      "type": "up",
-     "club": "Iowa"
-    },
-    {
-     "date": "2026-10-09",
-     "type": "down",
      "club": "Iowa"
     },
     {
@@ -2790,6 +3082,77 @@
    }
   },
   {
+   "playerId": 8485010,
+   "name": "Gregor Biber",
+   "team": "UTA",
+   "position": "D",
+   "shoots": "L",
+   "birthDate": "2006-08-09",
+   "sweater": 94,
+   "draft": {
+    "year": 2024,
+    "teamAbbrev": "UTA",
+    "round": 4,
+    "overallPick": 98
+   },
+   "recalledOn": "2026-11-21",
+   "from": "Tucson",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "down",
+   "sentDownOn": "2026-12-03",
+   "events": [
+    {
+     "date": "2026-11-08",
+     "type": "down",
+     "club": "Tuscon"
+    },
+    {
+     "date": "2026-11-19",
+     "type": "down",
+     "club": "Tucson"
+    },
+    {
+     "date": "2026-11-21",
+     "type": "up",
+     "club": "Tucson"
+    },
+    {
+     "date": "2026-12-03",
+     "type": "down",
+     "club": "Tucson"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 14,
+     "goals": 1,
+     "assists": 3,
+     "points": 4,
+     "plusMinus": 3,
+     "pim": 10,
+     "team": "Tucson Roadrunners"
+    },
+    "last": null
+   },
+   "nhl": {
+    "season": {
+     "gamesPlayed": 4,
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "plusMinus": 1,
+     "pim": 0,
+     "shots": 4,
+     "team": "Utah Mammoth"
+    },
+    "last": null,
+    "careerGp": 4,
+    "careerG": 0,
+    "careerP": 1
+   }
+  },
+  {
    "playerId": 8484201,
    "name": "Nico Myatovic",
    "team": "ANA",
@@ -2960,72 +3323,6 @@
     "careerGp": 25,
     "careerG": 0,
     "careerP": null
-   }
-  },
-  {
-   "playerId": 8485010,
-   "name": "Gregor Biber",
-   "team": "UTA",
-   "position": "D",
-   "shoots": "L",
-   "birthDate": "2006-08-09",
-   "sweater": 94,
-   "draft": {
-    "year": 2024,
-    "teamAbbrev": "UTA",
-    "round": 4,
-    "overallPick": 98
-   },
-   "recalledOn": "2026-11-21",
-   "from": "Tucson",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "up",
-   "sentDownOn": null,
-   "events": [
-    {
-     "date": "2026-11-08",
-     "type": "down",
-     "club": "Tuscon"
-    },
-    {
-     "date": "2026-11-19",
-     "type": "down",
-     "club": "Tucson"
-    },
-    {
-     "date": "2026-11-21",
-     "type": "up",
-     "club": "Tucson"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 14,
-     "goals": 1,
-     "assists": 3,
-     "points": 4,
-     "plusMinus": 3,
-     "pim": 10,
-     "team": "Tucson Roadrunners"
-    },
-    "last": null
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 4,
-     "goals": 0,
-     "assists": 1,
-     "points": 1,
-     "plusMinus": 1,
-     "pim": 0,
-     "shots": 4,
-     "team": "Utah Mammoth"
-    },
-    "last": null,
-    "careerGp": 4,
-    "careerG": 0,
-    "careerP": 1
    }
   },
   {
@@ -7598,84 +7895,6 @@
    }
   },
   {
-   "playerId": 8482125,
-   "name": "Alexander Holtz",
-   "team": "VGK",
-   "position": "R",
-   "shoots": "R",
-   "birthDate": "2002-01-23",
-   "sweater": 10,
-   "draft": {
-    "year": 2020,
-    "teamAbbrev": "NJD",
-    "round": 1,
-    "overallPick": 7
-   },
-   "recalledOn": "2026-10-21",
-   "from": "Henderson",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "down",
-   "sentDownOn": "2026-10-26",
-   "events": [
-    {
-     "date": "2026-10-21",
-     "type": "up",
-     "club": "Henderson"
-    },
-    {
-     "date": "2026-10-26",
-     "type": "down",
-     "club": "Henderson"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 18,
-     "goals": 9,
-     "assists": 11,
-     "points": 20,
-     "plusMinus": 3,
-     "pim": 8,
-     "team": "Henderson Silver Knights"
-    },
-    "last": {
-     "gamesPlayed": 13,
-     "goals": 2,
-     "assists": 7,
-     "points": 9,
-     "plusMinus": 1,
-     "pim": 2,
-     "team": "Henderson Silver Knights"
-    }
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 2,
-     "goals": 0,
-     "assists": 1,
-     "points": 1,
-     "plusMinus": -1,
-     "pim": 0,
-     "shots": 6,
-     "team": "Vegas Golden Knights"
-    },
-    "last": {
-     "gamesPlayed": 28,
-     "goals": 3,
-     "assists": 6,
-     "points": 9,
-     "plusMinus": -1,
-     "pim": 10,
-     "shots": 30,
-     "team": "Vegas Golden Knights"
-    },
-    "careerGp": 193,
-    "careerG": 26,
-    "careerP": 56
-   }
-  },
-  {
    "playerId": 8480291,
    "name": "Skyler Brind'Amour",
    "team": "CAR",
@@ -7895,80 +8114,6 @@
     "careerGp": 1,
     "careerG": 0,
     "careerP": null
-   }
-  },
-  {
-   "playerId": 8483787,
-   "name": "Cole Knuble",
-   "team": "PHI",
-   "position": "R",
-   "shoots": "R",
-   "birthDate": "2004-07-01",
-   "sweater": 54,
-   "draft": {
-    "year": 2023,
-    "teamAbbrev": "PHI",
-    "round": 4,
-    "overallPick": 103
-   },
-   "recalledOn": "2026-10-19",
-   "from": "Lehigh Valley",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "down",
-   "sentDownOn": "2026-12-02",
-   "events": [
-    {
-     "date": "2026-09-25",
-     "type": "down",
-     "club": "Lehigh Valley"
-    },
-    {
-     "date": "2026-10-19",
-     "type": "up",
-     "club": "Lehigh Valley"
-    },
-    {
-     "date": "2026-12-02",
-     "type": "down",
-     "club": "Lehigh Valley"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 7,
-     "goals": 1,
-     "assists": 3,
-     "points": 4,
-     "plusMinus": -3,
-     "pim": 4,
-     "team": "Lehigh Valley Phantoms"
-    },
-    "last": {
-     "gamesPlayed": 7,
-     "goals": 1,
-     "assists": 2,
-     "points": 3,
-     "plusMinus": 0,
-     "pim": 0,
-     "team": "Lehigh Valley Phantoms"
-    }
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 16,
-     "goals": 5,
-     "assists": 1,
-     "points": 6,
-     "plusMinus": -8,
-     "pim": 2,
-     "shots": 24,
-     "team": "Philadelphia Flyers"
-    },
-    "last": null,
-    "careerGp": 16,
-    "careerG": 5,
-    "careerP": 6
    }
   },
   {
@@ -9808,196 +9953,6 @@
     "careerGp": 157,
     "careerG": 22,
     "careerP": 56
-   }
-  },
-  {
-   "playerId": 8483478,
-   "name": "Rieger Lorenz",
-   "team": "MIN",
-   "position": "L",
-   "shoots": "L",
-   "birthDate": "2004-03-30",
-   "sweater": 61,
-   "draft": {
-    "year": 2022,
-    "teamAbbrev": "MIN",
-    "round": 2,
-    "overallPick": 56
-   },
-   "recalledOn": "2026-10-09",
-   "from": "Iowa",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "down",
-   "sentDownOn": "2026-10-26",
-   "events": [
-    {
-     "date": "2026-09-24",
-     "type": "down",
-     "club": "Iowa"
-    },
-    {
-     "date": "2026-10-09",
-     "type": "up",
-     "club": "Iowa"
-    },
-    {
-     "date": "2026-10-26",
-     "type": "down",
-     "club": "Iowa"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 14,
-     "goals": 5,
-     "assists": 2,
-     "points": 7,
-     "plusMinus": -3,
-     "pim": 17,
-     "team": "Iowa Wild"
-    },
-    "last": {
-     "gamesPlayed": 3,
-     "goals": 0,
-     "assists": 0,
-     "points": 0,
-     "plusMinus": -4,
-     "pim": 4,
-     "team": "Iowa Wild"
-    }
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 6,
-     "goals": 0,
-     "assists": 1,
-     "points": 1,
-     "plusMinus": -3,
-     "pim": 15,
-     "shots": 2,
-     "team": "Minnesota Wild"
-    },
-    "last": null,
-    "careerGp": 6,
-    "careerG": 0,
-    "careerP": 1
-   }
-  },
-  {
-   "playerId": 8482641,
-   "name": "Matt Kiersted",
-   "team": "MIN",
-   "position": "D",
-   "shoots": "L",
-   "birthDate": "1998-04-14",
-   "sweater": 26,
-   "draft": null,
-   "recalledOn": "2026-10-09",
-   "from": "Iowa",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "up",
-   "sentDownOn": null,
-   "events": [
-    {
-     "date": "2026-10-09",
-     "type": "up",
-     "club": "Iowa"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 2,
-     "goals": 0,
-     "assists": 0,
-     "points": 0,
-     "plusMinus": 0,
-     "pim": 0,
-     "team": "Iowa Wild"
-    },
-    "last": {
-     "gamesPlayed": 49,
-     "goals": 4,
-     "assists": 8,
-     "points": 12,
-     "plusMinus": 2,
-     "pim": 38,
-     "team": "Iowa Wild"
-    }
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 21,
-     "goals": 0,
-     "assists": 2,
-     "points": 2,
-     "plusMinus": 15,
-     "pim": 4,
-     "shots": 20,
-     "team": "Minnesota Wild"
-    },
-    "last": {
-     "gamesPlayed": 6,
-     "goals": 0,
-     "assists": 1,
-     "points": 1,
-     "plusMinus": 0,
-     "pim": 0,
-     "shots": 4,
-     "team": "Minnesota Wild"
-    },
-    "careerGp": 66,
-    "careerG": 2,
-    "careerP": 10
-   }
-  },
-  {
-   "playerId": 8477425,
-   "name": "Miles Wood",
-   "team": "TOR",
-   "position": "L",
-   "shoots": "L",
-   "birthDate": "1995-09-13",
-   "sweater": 18,
-   "draft": {
-    "year": 2013,
-    "teamAbbrev": "NJD",
-    "round": 4,
-    "overallPick": 100
-   },
-   "recalledOn": "2026-10-09",
-   "from": "Toronto",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "up",
-   "sentDownOn": null,
-   "events": [
-    {
-     "date": "2026-10-09",
-     "type": "up",
-     "club": "Toronto"
-    }
-   ],
-   "ahl": {
-    "season": null,
-    "last": null
-   },
-   "nhl": {
-    "season": null,
-    "last": {
-     "gamesPlayed": 54,
-     "goals": 8,
-     "assists": 6,
-     "points": 14,
-     "plusMinus": -10,
-     "pim": 26,
-     "shots": 71,
-     "team": "Columbus Blue Jackets"
-    },
-    "careerGp": 567,
-    "careerG": 99,
-    "careerP": 196
    }
   },
   {
