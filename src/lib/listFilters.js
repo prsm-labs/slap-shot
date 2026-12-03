@@ -137,11 +137,17 @@ export function buildGroups(ctx = {}) {
         const v = [...(picks?.get(p.playerId)?.find || [])], pr = p.effectiveGrade?.probs || {};
         if ((pr.role || 0) >= Math.log(1.1)) v.push("moving");
         if ((pr.goalieZ || 0) <= -0.5) v.push("goalie");
+        // 2026-12-03 (user: in-your-face buttons for points / assists): soft spot = softest third of tonight's defenses (slate z) AND a
+        // starter in the weakest third (GSAx z); favorite = his team 60%+ to win (game model)
+        if ((pr.oppZ || 0) >= 0.43 && (pr.goalieZ || 0) <= -0.43) v.push("softspot");
+        if ((pr.teamWin ?? p.teamWin ?? 0) >= 0.6) v.push("fav");
         return v; },
       options: [{ v: "radar", label: "🔦 Under the radar", title: "Lines he rarely clears that the model likes tonight (Cheat Sheets list; graded nightly)" },
         { v: "multi", label: "🎯 Multi-point", title: "2+ points beyond his usual (graded nightly)" },
         { v: "moving", label: "📈 Moving up", title: "Ice time up 10%+ over his last 3 games — the strongest tested points / assists signal; already in the %" },
-        { v: "goalie", label: "🧤 Soft goalie", title: "Facing a starter clearly below average by goals saved above expected; already in the %" }] },
+        { v: "goalie", label: "🧤 Soft goalie", title: "Facing a starter clearly below average by goals saved above expected; already in the %" },
+        { v: "softspot", label: "🥅 Soft spot", title: "Soft defense AND a weak starting goalie tonight (both in tonight's worst third). For points / assists: top 3 a night by assist chance got an assist 68.6% this season (plain top 3: 63.9%). Both are already in the %; the pairing ran above it this season, not in 2022-26" },
+        { v: "fav", label: "⭐ Favorites", title: "His team is 60%+ to win tonight (game model). Since 12/3 the win chance is in the point / assist %; this season their top 3 a night got a point 81.8% / an assist 68.9%" }] },
     // 2026-11-17 style (user): playmaker / pure shooter by assist share of his points vs his position (lib/calibration.js assistShare)
     { key: "style", label: "Style", chip: "", type: "multi", get: (p) => (p.modelProbs?.aSpec ?? assistShare(p))?.kind || null,
       options: [{ v: "playmaker", label: "🅰️ Playmaker", title: "Assists are a big share of his points (top third of his position) -- his assist chance is nudged up above 30%" },

@@ -14,7 +14,7 @@ import fs from 'fs'
 import path from 'path'
 import { fileURLToPath } from 'url'
 import { runMany } from '../src/sim/nhlSim.js'
-import { gradeSlate } from '../src/lib/grades.js'
+import { gradeSlate, teamWinMap } from '../src/lib/grades.js'
 import { projectGame } from '../src/lib/gameModel.js'
 import { dressWeights } from '../src/lib/projections.js'
 import { estimatedToi, ppToiPerGame } from '../src/lib/toi.js'
@@ -41,7 +41,7 @@ const luGame = (away, home) => lineups?.games?.find((g) => g.away === away && g.
 
 // 2026-11-02 opposing-starter term in gradeSlate (lib/grades.js GOALIE_COEF) -- same goalie ratings the app reads
 const goalieRatings = fs.existsSync(path.join(DATA, 'team_ratings.json')) ? read(path.join(DATA, 'team_ratings.json')).goalies : null
-const grades = gradeSlate(pool.players, goalieRatings)
+const grades = gradeSlate(pool.players, goalieRatings, teamWinMap(ratings, slate))
 const dress = dressWeights(pool.players)
 const lam = (p) => -Math.log(1 - Math.min(0.97, Math.max(0.001, p)))
 // Poisson mean with P(X >= 3) = p

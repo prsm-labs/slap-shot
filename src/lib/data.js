@@ -4,7 +4,7 @@
 import { streakCheck } from "./edges.js";
 import { useSyncExternalStore } from "react";
 import { scorePlayerPool } from "../scoring.js";
-import { computeGoalieGrades, gradeSlate } from "./grades.js";
+import { computeGoalieGrades, gradeSlate, teamWinMap } from "./grades.js";
 import { applySlateScores } from "./slapScore.js";
 import { estimatedToi, ppToiPerGame } from "./toi.js";
 import { last120 } from "./last120.js";
@@ -59,7 +59,9 @@ function build() {
 
   const scored = scorePlayerPool(active);
   const goalieGrades = computeGoalieGrades(raw.goalies);
-  const grades = gradeSlate(scored, goalieRatings);
+  // 2026-12-03 team win chance feeds the point / assist chances (lib/grades.js TEAM_WIN_COEF); same map as p.teamWin below
+  const win = teamWinMap(teamRatings, meta.slate);
+  const grades = gradeSlate(scored, goalieRatings, win);
   const graded = scored.map((p) => {
     const goalieGrade = p.opponentGoalieId != null ? goalieGrades[p.opponentGoalieId] : null;
     // One grade per skater (lib/grades.js gradeSlate); baseGrade kept as an alias for older views.
@@ -76,12 +78,6 @@ function build() {
   });
   // Slap Score / tiers / goal % / point % from the grade model (lib/slapScore.js).
   // 2026-11-02 team win chance from the game model (same number as the Projections tab) for the 🏠 / 🧳 edge filters
-  const win = {};
-  if (teamRatings?._meta?.model) {
-    for (const g of meta.slate || []) {
-      try { const pg = projectGame(teamRatings, g); win[g.home] = pg.winHome; win[g.away] = pg.winAway; } catch { /* team missing from ratings */ }
-    }
-  }
   // 2026-11-03 🧊 Streak check (lib/edges.js): hot run into a defense that isn't soft -- a caution badge, nothing re-scored
   const players = withBookOdds(applySlateScores(graded)).map((p) => ({ ...p, ...(win[p.team] != null ? { teamWin: win[p.team] } : {}), streakCheck: streakCheck(p, meta) }));
   const goalies = raw.goalies.map((g) => ({ ...g, grade: goalieGrades[g.playerId] || null }));

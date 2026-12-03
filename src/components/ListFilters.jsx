@@ -11,8 +11,10 @@ const LOCKED_IN = [{ key: "locked", label: "🔒 Locked in", set: { grades: ["A+
   // 2026-11-12 (user: one-tap buttons that show those players in the table, not another card): the tested lists, one each
   { key: "radar", label: "🔦 Under the radar", set: { find: ["radar"] }, title: "Lines he rarely clears that the model likes tonight — beats the players' own rates (graded nightly; Cheat Sheets has the record)." },
   { key: "multi", label: "🎯 Multi-point", set: { find: ["multi"] }, title: "2+ points beyond what he usually does (graded nightly)." },
-  { key: "moving", label: "📈 Moving up", set: { find: ["moving"] }, title: "Ice time up 10%+ over his last 3 games — the strongest tested signal for points and assists. Already in the %; this shows who it lifts." },
-  { key: "goalie", label: "🧤 Soft goalie", set: { find: ["goalie"] }, title: "Facing a starter clearly below average (goals saved above expected). Tested every season for points; already in the %." },
+  // 2026-12-03 (user review): 📈 Moving up and 🧤 Soft goalie buttons retired (live this season they hit what the % says and their top 3 trailed
+  // the plain top 3; both stay as Tested lists in the panel); new buttons for points / assists:
+  { key: "softspot", label: "🥅 Soft spot", set: { find: ["softspot"] }, title: "Soft defense AND a weak starting goalie tonight. Best for assists / points: the top 3 a night by assist chance got an assist 68.6% this season vs 63.9% for the plain top 3. A shortcut: it ran above our % this season but not in 2022-26." },
+  { key: "fav", label: "⭐ Favorites", set: { find: ["fav"] }, title: "His team is 60%+ to win tonight. Since 12/3 the team win chance is part of every point / assist % (tested: favorites were getting more points and assists than we said). Top 3 a night this season: 81.8% got a point, 68.9% an assist." },
   // 2026-11-17 (user): style buttons -- assist share of his points vs his position
   { key: "playmaker", label: "🅰️ Playmakers", set: { style: ["playmaker"] }, title: "Assists are a big share of his points (top third of his position). Above a 30% assist chance his assist % is nudged up (tested every season)." },
   { key: "shooter", label: "🎯 Shooters", set: { style: ["shooter"] }, title: "Goals are a big share of his points (top third of his position). A label: his goal % is unchanged." }];

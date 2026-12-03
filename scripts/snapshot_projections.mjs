@@ -16,7 +16,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { scorePlayerPool } from "../src/scoring.js";
-import { computeGoalieGrades, gradeSlate } from "../src/lib/grades.js";
+import { computeGoalieGrades, gradeSlate, teamWinMap } from "../src/lib/grades.js";
 import { isGoalSignal, isPointSignal } from "../src/lib/signals.js";
 import { simOdds, firstGoalProbs } from "../src/lib/projections.js";
 import { applySlateScores } from "../src/lib/slapScore.js";
@@ -100,8 +100,9 @@ const goalieGrades = computeGoalieGrades(pool.goalies);
 const scoredRaw = scorePlayerPool(pool.players);
 // 2026-11-02 opposing-starter term in gradeSlate (lib/grades.js GOALIE_COEF) -- same goalie ratings the app reads
 const ratingsFile = path.join(root, "public/data/team_ratings.json");
-const goalieRatings = fs.existsSync(ratingsFile) ? JSON.parse(fs.readFileSync(ratingsFile, "utf8")).goalies : null;
-const grades = gradeSlate(scoredRaw, goalieRatings);
+const ratingsAll = fs.existsSync(ratingsFile) ? JSON.parse(fs.readFileSync(ratingsFile, "utf8")) : null;
+const goalieRatings = ratingsAll?.goalies || null;
+const grades = gradeSlate(scoredRaw, goalieRatings, teamWinMap(ratingsAll, pool._meta.slate));
 // Slap Score v2 (lib/slapScore.js): Slap Score, tier, gGOAL and goal / point % from the grade model,
 // exactly as the app shows them. The 3+ SOG % still comes from the shot sim (lib/projections.js).
 const scored = applySlateScores(scoredRaw.map((p) => {

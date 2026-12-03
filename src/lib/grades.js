@@ -105,9 +105,27 @@ export const MATCHUP_COEF = { goal: 0.114, assist: 0.117, point: 0.138, sog3: 0.
 // -74 / -1 / -50 / -23e-5 log loss (4 of 4), goal -27 / -1 / -15 / +1e-5; 3+ SOG ~0 (not used); assist not tested.
 export const GOALIE_COEF = { goal: -0.045, point: -0.065 };
 export const GOALIE_GSAX = { mean: 0.00292, sd: 0.00618 };
+// 2026-12-03 team win chance (user: best skaters for points / assists). Logit term per logit of his team's win chance from the game model
+// (lib/gameModel.js, same number as the Win model page), applied last to the shown point / assist chance. Live 2026-27 frozen nights vs the
+// chance the app showed (13,593 skater-games): fit on Oct, tested on Nov and back -- point -19 / -34e-5, assist -13 / -31e-5 log loss, coef
+// .12 / .12 both halves (favorites 60%+ got 41.3% points vs 39.2 shown, underdogs 30.3 vs 32.0). History 2022-26 (team offense, held out):
+// points 3 of 4, assists 3 of 4 (game environment 4 of 4). Goals +0.05 too small to use; 3+ SOG unstable.
+export const TEAM_WIN_COEF = { point: 0.12, assist: 0.12 };
+// team -> win chance for tonight's slate (meta.slate games; ratings = the whole team_ratings.json)
+export function teamWinMap(ratings, slate) {
+  const out = {};
+  if (!ratings?._meta?.model) return out;
+  let games = slate;
+  if (typeof games === "string") { try { games = JSON.parse(games.replace(/'/g, '"').replace(/None/g, "null")); } catch { games = []; } }
+  for (const g of games || []) {
+    try { const pg = projectGame(ratings, g); out[g.home] = pg.winHome; out[g.away] = pg.winAway; } catch { /* team missing from ratings */ }
+  }
+  return out;
+}
 // Since 2026-10-14 goal and point are then calibrated (top end was over-confident, middle under) and the point
 // chance uses last-120-minutes form — lib/calibration.js. uncal = with matchup, before calibration.
 // 3+ SOG calibrated too since 2026-10-14 (same top-end over-confidence; calibration.js header).
+import { projectGame } from "./gameModel.js";
 import { applyRole, assistShare, assistSpec, calibrateGoal, goalTop, calibratePoint, calibrateSog3, formRatios, roleTrend, slateRates } from "./calibration.js";
 
 const GRADE_BANDS = [[0.95, "A+"], [0.85, "A"], [0.65, "B"], [0.35, "C"], [0.15, "D"], [0, "F"]];
@@ -182,7 +200,7 @@ export function matchupText(m) {
 
 // Grade every skater in a slate. Returns Map playerId -> { letter, score (0-100 slate
 // percentile), probs, tooltip }.
-export function gradeSlate(players, goalies = null) {
+export function gradeSlate(players, goalies = null, teamWin = null) {
   const xs = players.map((p) => p.opponentTeamxGA60).filter((v) => v != null);
   const mean = xs.reduce((a, b) => a + b, 0) / Math.max(xs.length, 1);
   const sd = Math.sqrt(xs.reduce((a, b) => a + (b - mean) ** 2, 0) / Math.max(xs.length, 1)) || 1;
@@ -215,6 +233,13 @@ export function gradeSlate(players, goalies = null) {
     // 2026-11-17 assist specialty (calibration.js ASSIST_SPEC): playmakers up / pure shooters down above a 30% assist chance
     probs.aSpec = assistShare(p);
     probs.assist = assistSpec(probs.assist, probs.aSpec?.z);
+    // 2026-12-03 team win chance (TEAM_WIN_COEF above), last
+    const w = teamWin?.[p.team];
+    if (w != null && w > 0 && w < 1) {
+      probs.teamWin = w;
+      const lw = Math.log(w / (1 - w));
+      for (const [k, c] of Object.entries(TEAM_WIN_COEF)) if (probs[k] != null) probs[k] = 1 / (1 + Math.exp(-(Math.log(probs[k] / (1 - probs[k])) + c * lw)));
+    }
     return { id: p.playerId, probs };
   });
   const n = rows.length;
