@@ -1,0 +1,5988 @@
+{
+ "_meta": {
+  "slateDate": "2026-12-04",
+  "lockedAt": "2026-12-04T23:15:00.146Z",
+  "firstPuck": "2026-12-05T00:00:00Z",
+  "firstGame": "SJS@NYI",
+  "firstGameOfficial": true,
+  "late": false,
+  "backfilled": false,
+  "gamesLocked": [
+   "SJS@NYI",
+   "CHI@STL",
+   "BUF@VAN",
+   "SEA@ANA"
+  ],
+  "teamsOfficial": [
+   "SJS",
+   "NYI",
+   "CHI",
+   "STL"
+  ],
+  "lineupsLoaded": true,
+  "poolGenerated": "2026-12-04 17:31",
+  "oddsLoaded": true,
+  "note": "Locked Pairs (src/lib/pairs.js, every mode, no boost). Never recomputed after this file is written."
+ },
+ "modes": {
+  "balanced": [
+   {
+    "key": "8479420:goal|8484801:goal",
+    "section": "🚨 Goals",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 14.3,
+    "fair": 598,
+    "starRank": 1,
+    "star": 0.999,
+    "parlay": {
+     "book": "BR",
+     "legs": [
+      128,
+      148
+     ],
+     "american": 465,
+     "dec": 5.654
+    },
+    "evPct": -17.1,
+    "legs": [
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 38.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": {
+       "best": 128,
+       "bestBook": "BR",
+       "books": {
+        "DK": 120,
+        "MGM": 120,
+        "BR": 128,
+        "FD": 120,
+        "BOV": 119
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395054919%232392685422_13L42133Q1100066802Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51473-4874334-8177021&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410032?coupon={pickType}|4442975716|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630930102&selectionId=21604085"
+       }
+      },
+      "edge": -5.5
+     },
+     {
+      "playerId": 8484801,
+      "name": "Macklin Celebrini",
+      "team": "SJS",
+      "opp": "NYI",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 37.3,
+      "grade": "A+",
+      "lineupStatus": "dressed",
+      "softD": false,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 148,
+       "bestBook": "BR",
+       "books": {
+        "DK": 130,
+        "MGM": 115,
+        "BR": 148,
+        "FD": 140,
+        "BOV": 137
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055825%232392690280_13L42133Q11248174323Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51469-4873291-8174805&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410040?coupon={pickType}|4442964221|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630934619&selectionId=70664823"
+       }
+      },
+      "edge": -3
+     }
+    ]
+   },
+   {
+    "key": "8477500:goal|8483445:goal",
+    "section": "🚨 Goals",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 12.6,
+    "fair": 694,
+    "starRank": 3,
+    "star": 0.957,
+    "parlay": {
+     "book": "MGM",
+     "legs": [
+      -115,
+      150
+     ],
+     "american": 367,
+     "dec": 4.674
+    },
+    "evPct": -28.6,
+    "legs": [
+     {
+      "playerId": 8483445,
+      "name": "Cutter Gauthier",
+      "team": "ANA",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 36.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "C",
+      "book": {
+       "best": -115,
+       "bestBook": "MGM",
+       "books": {
+        "DK": -120,
+        "MGM": -115,
+        "BR": -118,
+        "FD": -115,
+        "BOV": -118
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055525%232392689209_13L42133Q1-312822071Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51472-4875255-8178945&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410024?coupon={pickType}|4442972496|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630949526&selectionId=44992509"
+       }
+      },
+      "edge": -17.1
+     },
+     {
+      "playerId": 8477500,
+      "name": "Bo Horvat",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 34.6,
+      "grade": "A+",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": {
+       "best": 150,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 140,
+        "MGM": 150,
+        "BR": 115,
+        "FD": 125,
+        "BOV": 130
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055825%232392687757_13L42133Q1-1655556603Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51469-4873290-8174803&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410040?coupon={pickType}|4442964217|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630934619&selectionId=12496305"
+       }
+      },
+      "edge": -5.4
+     }
+    ]
+   },
+   {
+    "key": "8478445:goal|8480802:goal",
+    "section": "💰 Value",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 6.4,
+    "fair": 1469,
+    "starRank": null,
+    "star": 0.61,
+    "parlay": {
+     "book": "MGM",
+     "legs": [
+      240,
+      550
+     ],
+     "american": 2110,
+     "dec": 22.1
+    },
+    "evPct": 11.4,
+    "legs": [
+     {
+      "playerId": 8478445,
+      "name": "Mathew Barzal",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 30.5,
+      "grade": "A+",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 240,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 225,
+        "MGM": 240,
+        "BR": 215,
+        "FD": 210,
+        "BOV": 210
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055825%232392687088_13L42133Q11265473560Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51469-4873309-8174841&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410040?coupon={pickType}|4442961202|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630934619&selectionId=18568085"
+       }
+      },
+      "edge": 1.1
+     },
+     {
+      "playerId": 8480802,
+      "name": "Ryan McLeod",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 20.9,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": {
+       "best": 550,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 475,
+        "MGM": 550,
+        "BR": 510,
+        "FD": 500,
+        "BOV": 450
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395054919%232392685429_13L42133Q11269765395Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51473-4874323-8176997&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410032?coupon={pickType}|4442984160|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630930102&selectionId=41316049"
+       }
+      },
+      "edge": 5.5
+     }
+    ]
+   },
+   {
+    "key": "8475722:goal|8482665:goal",
+    "section": "💰 Value",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 7.7,
+    "fair": 1204,
+    "starRank": null,
+    "star": 0.754,
+    "parlay": {
+     "book": "BR",
+     "legs": [
+      270,
+      335
+     ],
+     "american": 1510,
+     "dec": 16.095
+    },
+    "evPct": 2.9,
+    "legs": [
+     {
+      "playerId": 8482665,
+      "name": "Matty Beniers",
+      "team": "SEA",
+      "opp": "ANA",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 29.6,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "A+",
+      "book": {
+       "best": 270,
+       "bestBook": "BR",
+       "books": {
+        "DK": 200,
+        "MGM": 250,
+        "BR": 270,
+        "FD": 240,
+        "BOV": 215
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055525%232392690291_13L42133Q169261715Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51472-4875075-8178581&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410024?coupon={pickType}|4442972504|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630949526&selectionId=44183325"
+       }
+      },
+      "edge": 2.6
+     },
+     {
+      "playerId": 8475722,
+      "name": "Jason Zucker",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 25.9,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 335,
+       "bestBook": "BR",
+       "books": {
+        "DK": 330,
+        "MGM": 300,
+        "BR": 335,
+        "FD": 320,
+        "BOV": 305
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395054919%232392685421_13L42133Q1914997118Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51473-4874318-8176991&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410032?coupon={pickType}|4442984288|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630930102&selectionId=12452427"
+       }
+      },
+      "edge": 2.9
+     }
+    ]
+   },
+   {
+    "key": "8480839:point|8482097:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 49.9,
+    "fair": 100,
+    "starRank": 2,
+    "star": 0.995,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480839,
+      "name": "Rasmus Dahlin",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8482097,
+      "name": "Jack Quinn",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 65.5,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8483468:point|8484145:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 39.7,
+    "fair": 152,
+    "starRank": null,
+    "star": 0.926,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484145,
+      "name": "Zach Benson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 64.1,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8483468,
+      "name": "Jiri Kulich",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 55.3,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480064:goal|8482659:point",
+    "section": "🔥 Heating up",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 14.9,
+    "fair": 570,
+    "starRank": null,
+    "star": 0.663,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480064,
+      "name": "Josh Norris",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 24.5,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 300,
+       "bestBook": "BR",
+       "books": {
+        "DK": 285,
+        "MGM": 275,
+        "BR": 300,
+        "FD": 290,
+        "BOV": 275
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395054919%232392685424_13L42133Q1-1623903123Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51473-4874329-8177011&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410032?coupon={pickType}|4442975748|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630930102&selectionId=37515912"
+       }
+      },
+      "edge": -0.5
+     },
+     {
+      "playerId": 8482659,
+      "name": "Josh Doan",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 54.4,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8481601:goal|8485366:point",
+    "section": "🔥 Heating up",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 14.1,
+    "fair": 609,
+    "starRank": null,
+    "star": 0.687,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8481601,
+      "name": "Simon Holmstrom",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 21.3,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 260,
+       "bestBook": "DK",
+       "books": {
+        "DK": 260,
+        "MGM": 210,
+        "BR": 255,
+        "FD": 260,
+        "BOV": 255
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055825%232392688276_13L42133Q1355564601Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51469-4873288-8174799&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410040?coupon={pickType}|4442961150|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630934619&selectionId=50617731"
+       }
+      },
+      "edge": -6.5
+     },
+     {
+      "playerId": 8485366,
+      "name": "Matthew Schaefer",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 59.1,
+      "grade": "A",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8475798:point|8484762:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 40,
+    "fair": 150,
+    "starRank": null,
+    "star": 0.933,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8475798,
+      "name": "Mikael Granlund",
+      "team": "ANA",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 60.7,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8484762,
+      "name": "Beckett Sennecke",
+      "team": "ANA",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 58.8,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8478498:sog3|8483516:sog3",
+    "section": "🏒 Shots",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 18.8,
+    "fair": 431,
+    "starRank": null,
+    "star": 0.89,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8483516,
+      "name": "Jimmy Snuggerud",
+      "team": "STL",
+      "opp": "CHI",
+      "isHome": true,
+      "position": "R",
+      "prop": "sog3",
+      "chancePct": 44.2,
+      "grade": "A",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8478498,
+      "name": "Jake DeBrusk",
+      "team": "VAN",
+      "opp": "BUF",
+      "isHome": true,
+      "position": "L",
+      "prop": "sog3",
+      "chancePct": 42.6,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "safest": [
+   {
+    "key": "8479420:point|8480839:point",
+    "section": "🛡️ Safest",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 55.7,
+    "fair": -126,
+    "starRank": 1,
+    "star": 1,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 73.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480839,
+      "name": "Rasmus Dahlin",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8479420:point|8482097:point",
+    "section": "🛡️ Safest",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 53.6,
+    "fair": -116,
+    "starRank": 2,
+    "star": 0.999,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 73.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8482097,
+      "name": "Jack Quinn",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 65.5,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480839:point|8482097:point",
+    "section": "🛡️ Safest",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 49.9,
+    "fair": 100,
+    "starRank": 3,
+    "star": 0.995,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480839,
+      "name": "Rasmus Dahlin",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8482097,
+      "name": "Jack Quinn",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 65.5,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "due": [
+   {
+    "key": "8479420:point|8484145:goal",
+    "section": "🔥 Heating up",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 24.7,
+    "fair": 304,
+    "starRank": 1,
+    "star": 0.99,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484145,
+      "name": "Zach Benson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 30.2,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": {
+       "best": 215,
+       "bestBook": "DK",
+       "books": {
+        "DK": 215,
+        "MGM": 210,
+        "BR": 185,
+        "FD": 170,
+        "BOV": 183
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395054919%232393052395_13L42133Q11569241179Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51473-4874341-8177037&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410032?coupon={pickType}|4443186194|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630930102&selectionId=57479035"
+       }
+      },
+      "edge": -1.5
+     },
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 73.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480839:point|8484145:goal",
+    "section": "🔥 Heating up",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 23,
+    "fair": 335,
+    "starRank": 2,
+    "star": 0.98,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484145,
+      "name": "Zach Benson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 30.2,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": {
+       "best": 215,
+       "bestBook": "DK",
+       "books": {
+        "DK": 215,
+        "MGM": 210,
+        "BR": 185,
+        "FD": 170,
+        "BOV": 183
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395054919%232393052395_13L42133Q11569241179Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51473-4874341-8177037&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410032?coupon={pickType}|4443186194|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630930102&selectionId=57479035"
+       }
+      },
+      "edge": -1.5
+     },
+     {
+      "playerId": 8480839,
+      "name": "Rasmus Dahlin",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8479420:point|8483468:goal",
+    "section": "🔥 Heating up",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 22.5,
+    "fair": 344,
+    "starRank": 3,
+    "star": 0.974,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8483468,
+      "name": "Jiri Kulich",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 27.5,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": {
+       "best": 280,
+       "bestBook": "FD",
+       "books": {
+        "DK": 275,
+        "MGM": 250,
+        "BR": 245,
+        "FD": 280,
+        "BOV": 265
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395054919%232392685431_13L42133Q1818968678Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51473-4874345-8177043&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410032?coupon={pickType}|4442978287|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630930102&selectionId=46470971"
+       }
+      },
+      "edge": 1.2
+     },
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 73.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "soft": [
+   {
+    "key": "8479420:point|8480839:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 55.7,
+    "fair": -126,
+    "starRank": 1,
+    "star": 1,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 73.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480839,
+      "name": "Rasmus Dahlin",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8479420:point|8482097:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 53.6,
+    "fair": -116,
+    "starRank": 2,
+    "star": 0.999,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 73.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8482097,
+      "name": "Jack Quinn",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 65.5,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480839:point|8482097:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 49.9,
+    "fair": 100,
+    "starRank": 3,
+    "star": 0.995,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480839,
+      "name": "Rasmus Dahlin",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8482097,
+      "name": "Jack Quinn",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 65.5,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "stacks": [
+   {
+    "key": "8479420:point|8480839:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 55.7,
+    "fair": -126,
+    "starRank": null,
+    "star": 1,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 73.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480839,
+      "name": "Rasmus Dahlin",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8479420:point|8482097:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 53.6,
+    "fair": -116,
+    "starRank": null,
+    "star": 0.999,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 73.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8482097,
+      "name": "Jack Quinn",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 65.5,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480839:point|8482097:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 49.9,
+    "fair": 100,
+    "starRank": null,
+    "star": 0.995,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480839,
+      "name": "Rasmus Dahlin",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8482097,
+      "name": "Jack Quinn",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 65.5,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8477500:point|8478445:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 43.7,
+    "fair": 129,
+    "starRank": 1,
+    "star": 1.076,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8477500,
+      "name": "Bo Horvat",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 63.6,
+      "grade": "A+",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8478445,
+      "name": "Mathew Barzal",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 61.4,
+      "grade": "A+",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8477505:point|8484801:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 42.7,
+    "fair": 134,
+    "starRank": 2,
+    "star": 1.068,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484801,
+      "name": "Macklin Celebrini",
+      "team": "SJS",
+      "opp": "NYI",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 72.9,
+      "grade": "A+",
+      "lineupStatus": "dressed",
+      "softD": false,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8477505,
+      "name": "Alexander Wennberg",
+      "team": "SJS",
+      "opp": "NYI",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 52.3,
+      "grade": "A",
+      "lineupStatus": "dressed",
+      "softD": false,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8477500:point|8485366:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 42.1,
+    "fair": 138,
+    "starRank": 3,
+    "star": 1.065,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8477500,
+      "name": "Bo Horvat",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 63.6,
+      "grade": "A+",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8485366,
+      "name": "Matthew Schaefer",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 59.1,
+      "grade": "A",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "balanced:goal": [
+   {
+    "key": "8479420:goal|8484801:goal",
+    "section": "🚨 Goals",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 14.3,
+    "fair": 598,
+    "starRank": 1,
+    "star": 0.999,
+    "parlay": {
+     "book": "BR",
+     "legs": [
+      128,
+      148
+     ],
+     "american": 465,
+     "dec": 5.654
+    },
+    "evPct": -17.1,
+    "legs": [
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 38.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": {
+       "best": 128,
+       "bestBook": "BR",
+       "books": {
+        "DK": 120,
+        "MGM": 120,
+        "BR": 128,
+        "FD": 120,
+        "BOV": 119
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395054919%232392685422_13L42133Q1100066802Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51473-4874334-8177021&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410032?coupon={pickType}|4442975716|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630930102&selectionId=21604085"
+       }
+      },
+      "edge": -5.5
+     },
+     {
+      "playerId": 8484801,
+      "name": "Macklin Celebrini",
+      "team": "SJS",
+      "opp": "NYI",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 37.3,
+      "grade": "A+",
+      "lineupStatus": "dressed",
+      "softD": false,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 148,
+       "bestBook": "BR",
+       "books": {
+        "DK": 130,
+        "MGM": 115,
+        "BR": 148,
+        "FD": 140,
+        "BOV": 137
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055825%232392690280_13L42133Q11248174323Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51469-4873291-8174805&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410040?coupon={pickType}|4442964221|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630934619&selectionId=70664823"
+       }
+      },
+      "edge": -3
+     }
+    ]
+   },
+   {
+    "key": "8477500:goal|8483445:goal",
+    "section": "🚨 Goals",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 12.6,
+    "fair": 694,
+    "starRank": 2,
+    "star": 0.957,
+    "parlay": {
+     "book": "MGM",
+     "legs": [
+      -115,
+      150
+     ],
+     "american": 367,
+     "dec": 4.674
+    },
+    "evPct": -28.6,
+    "legs": [
+     {
+      "playerId": 8483445,
+      "name": "Cutter Gauthier",
+      "team": "ANA",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 36.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "C",
+      "book": {
+       "best": -115,
+       "bestBook": "MGM",
+       "books": {
+        "DK": -120,
+        "MGM": -115,
+        "BR": -118,
+        "FD": -115,
+        "BOV": -118
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055525%232392689209_13L42133Q1-312822071Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51472-4875255-8178945&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410024?coupon={pickType}|4442972496|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630949526&selectionId=44992509"
+       }
+      },
+      "edge": -17.1
+     },
+     {
+      "playerId": 8477500,
+      "name": "Bo Horvat",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 34.6,
+      "grade": "A+",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": {
+       "best": 150,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 140,
+        "MGM": 150,
+        "BR": 115,
+        "FD": 125,
+        "BOV": 130
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055825%232392687757_13L42133Q1-1655556603Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51469-4873290-8174803&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410040?coupon={pickType}|4442964217|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630934619&selectionId=12496305"
+       }
+      },
+      "edge": -5.4
+     }
+    ]
+   },
+   {
+    "key": "8475798:goal|8482097:goal",
+    "section": "🚨 Goals",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 10.6,
+    "fair": 845,
+    "starRank": 3,
+    "star": 0.935,
+    "parlay": {
+     "book": "MGM",
+     "legs": [
+      175,
+      240
+     ],
+     "american": 835,
+     "dec": 9.35
+    },
+    "evPct": -9.7,
+    "legs": [
+     {
+      "playerId": 8482097,
+      "name": "Jack Quinn",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 34.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 175,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 165,
+        "MGM": 175,
+        "BR": 165,
+        "FD": 160,
+        "BOV": 159
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395054919%232392685432_13L42133Q1-880335985Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51473-4874325-8176999&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410032?coupon={pickType}|4442984260|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630930102&selectionId=36305293"
+       }
+      },
+      "edge": -1.8
+     },
+     {
+      "playerId": 8475798,
+      "name": "Mikael Granlund",
+      "team": "ANA",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 30.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "F",
+      "book": {
+       "best": 250,
+       "bestBook": "BR",
+       "books": {
+        "DK": 225,
+        "MGM": 240,
+        "BR": 250,
+        "FD": 230,
+        "BOV": 225
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055525%232392687261_13L42133Q1442103846Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51472-4875062-8178559&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410024?coupon={pickType}|4442972492|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630949526&selectionId=11133520"
+       }
+      },
+      "edge": 2
+     }
+    ]
+   }
+  ],
+  "balanced:point": [
+   {
+    "key": "8479420:point|8480839:point",
+    "section": "🍎 Points",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 55.7,
+    "fair": -126,
+    "starRank": 3,
+    "star": 1,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 73.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480839,
+      "name": "Rasmus Dahlin",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8482097:point|8484801:point",
+    "section": "🍎 Points",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 47.7,
+    "fair": 109,
+    "starRank": 2,
+    "star": 1.041,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484801,
+      "name": "Macklin Celebrini",
+      "team": "SJS",
+      "opp": "NYI",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 72.9,
+      "grade": "A+",
+      "lineupStatus": "dressed",
+      "softD": false,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8482097,
+      "name": "Jack Quinn",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 65.5,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8477500:point|8478445:point",
+    "section": "🍎 Points",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 43.7,
+    "fair": 129,
+    "starRank": 1,
+    "star": 1.076,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8477500,
+      "name": "Bo Horvat",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 63.6,
+      "grade": "A+",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8478445,
+      "name": "Mathew Barzal",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 61.4,
+      "grade": "A+",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "balanced:sog3": [
+   {
+    "key": "8483445:sog3|8484801:sog3",
+    "section": "🏒 Shots",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 43.4,
+    "fair": 130,
+    "starRank": 1,
+    "star": 1.05,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8483445,
+      "name": "Cutter Gauthier",
+      "team": "ANA",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "L",
+      "prop": "sog3",
+      "chancePct": 66.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8484801,
+      "name": "Macklin Celebrini",
+      "team": "SJS",
+      "opp": "NYI",
+      "isHome": false,
+      "position": "C",
+      "prop": "sog3",
+      "chancePct": 65.5,
+      "grade": "A+",
+      "lineupStatus": "dressed",
+      "softD": false,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8477500:sog3|8479420:sog3",
+    "section": "🏒 Shots",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 35.1,
+    "fair": 185,
+    "starRank": 2,
+    "star": 1.04,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "sog3",
+      "chancePct": 63.3,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8477500,
+      "name": "Bo Horvat",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "sog3",
+      "chancePct": 55.4,
+      "grade": "A+",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8482097:sog3|8484762:sog3",
+    "section": "🏒 Shots",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 25.9,
+    "fair": 286,
+    "starRank": 3,
+    "star": 0.951,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8482097,
+      "name": "Jack Quinn",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "R",
+      "prop": "sog3",
+      "chancePct": 55.7,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8484762,
+      "name": "Beckett Sennecke",
+      "team": "ANA",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "R",
+      "prop": "sog3",
+      "chancePct": 46.5,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "safe:balanced": [
+   {
+    "key": "8479420:point|8480839:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 55.7,
+    "fair": -126,
+    "starRank": 3,
+    "star": 1,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 73.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480839,
+      "name": "Rasmus Dahlin",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8482097:point|8484145:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 47,
+    "fair": 113,
+    "starRank": null,
+    "star": 0.99,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8482097,
+      "name": "Jack Quinn",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 65.5,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8484145,
+      "name": "Zach Benson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 64.1,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8477500:point|8478445:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 43.7,
+    "fair": 129,
+    "starRank": 1,
+    "star": 1.076,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8477500,
+      "name": "Bo Horvat",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 63.6,
+      "grade": "A+",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8478445,
+      "name": "Mathew Barzal",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 61.4,
+      "grade": "A+",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8483445:sog3|8484801:sog3",
+    "section": "🏒 Shots",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 43.4,
+    "fair": 130,
+    "starRank": 2,
+    "star": 1.05,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8483445,
+      "name": "Cutter Gauthier",
+      "team": "ANA",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "L",
+      "prop": "sog3",
+      "chancePct": 66.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8484801,
+      "name": "Macklin Celebrini",
+      "team": "SJS",
+      "opp": "NYI",
+      "isHome": false,
+      "position": "C",
+      "prop": "sog3",
+      "chancePct": 65.5,
+      "grade": "A+",
+      "lineupStatus": "dressed",
+      "softD": false,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "safe:safest": [
+   {
+    "key": "8479420:point|8480839:point",
+    "section": "🛡️ Safest",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 55.7,
+    "fair": -126,
+    "starRank": 1,
+    "star": 1,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 73.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480839,
+      "name": "Rasmus Dahlin",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8479420:point|8482097:point",
+    "section": "🛡️ Safest",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 53.6,
+    "fair": -116,
+    "starRank": 2,
+    "star": 0.999,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 73.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8482097,
+      "name": "Jack Quinn",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 65.5,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480839:point|8482097:point",
+    "section": "🛡️ Safest",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 49.9,
+    "fair": 100,
+    "starRank": 3,
+    "star": 0.995,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480839,
+      "name": "Rasmus Dahlin",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8482097,
+      "name": "Jack Quinn",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 65.5,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "safe:due": [],
+  "safe:soft": [
+   {
+    "key": "8479420:point|8480839:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 55.7,
+    "fair": -126,
+    "starRank": 1,
+    "star": 1,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 73.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480839,
+      "name": "Rasmus Dahlin",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8479420:point|8482097:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 53.6,
+    "fair": -116,
+    "starRank": 2,
+    "star": 0.999,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 73.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8482097,
+      "name": "Jack Quinn",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 65.5,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480839:point|8482097:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 49.9,
+    "fair": 100,
+    "starRank": 3,
+    "star": 0.995,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480839,
+      "name": "Rasmus Dahlin",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8482097,
+      "name": "Jack Quinn",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 65.5,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "safe:stacks": [
+   {
+    "key": "8479420:point|8480839:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 55.7,
+    "fair": -126,
+    "starRank": null,
+    "star": 1,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 73.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480839,
+      "name": "Rasmus Dahlin",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8479420:point|8482097:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 53.6,
+    "fair": -116,
+    "starRank": null,
+    "star": 0.999,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 73.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8482097,
+      "name": "Jack Quinn",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 65.5,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480839:point|8482097:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 49.9,
+    "fair": 100,
+    "starRank": null,
+    "star": 0.995,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480839,
+      "name": "Rasmus Dahlin",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8482097,
+      "name": "Jack Quinn",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 65.5,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8477500:point|8478445:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 43.7,
+    "fair": 129,
+    "starRank": 1,
+    "star": 1.076,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8477500,
+      "name": "Bo Horvat",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 63.6,
+      "grade": "A+",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8478445,
+      "name": "Mathew Barzal",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 61.4,
+      "grade": "A+",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8477505:point|8484801:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 42.7,
+    "fair": 134,
+    "starRank": 2,
+    "star": 1.068,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484801,
+      "name": "Macklin Celebrini",
+      "team": "SJS",
+      "opp": "NYI",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 72.9,
+      "grade": "A+",
+      "lineupStatus": "dressed",
+      "softD": false,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8477505,
+      "name": "Alexander Wennberg",
+      "team": "SJS",
+      "opp": "NYI",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 52.3,
+      "grade": "A",
+      "lineupStatus": "dressed",
+      "softD": false,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8477500:point|8485366:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 42.1,
+    "fair": 138,
+    "starRank": 3,
+    "star": 1.065,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8477500,
+      "name": "Bo Horvat",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 63.6,
+      "grade": "A+",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8485366,
+      "name": "Matthew Schaefer",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 59.1,
+      "grade": "A",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "mid:balanced": [
+   {
+    "key": "8482097:goal|8484145:point",
+    "section": "✨ Stars align: teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 24.8,
+    "fair": 303,
+    "starRank": 2,
+    "star": 0.992,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8482097,
+      "name": "Jack Quinn",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 34.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 175,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 165,
+        "MGM": 175,
+        "BR": 165,
+        "FD": 160,
+        "BOV": 159
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395054919%232392685432_13L42133Q1-880335985Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51473-4874325-8176999&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410032?coupon={pickType}|4442984260|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630930102&selectionId=36305293"
+       }
+      },
+      "edge": -1.8
+     },
+     {
+      "playerId": 8484145,
+      "name": "Zach Benson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 64.1,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8475798:point|8483445:goal",
+    "section": "✨ Stars align: teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 24.7,
+    "fair": 304,
+    "starRank": 3,
+    "star": 0.991,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8483445,
+      "name": "Cutter Gauthier",
+      "team": "ANA",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 36.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "C",
+      "book": {
+       "best": -115,
+       "bestBook": "MGM",
+       "books": {
+        "DK": -120,
+        "MGM": -115,
+        "BR": -118,
+        "FD": -115,
+        "BOV": -118
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055525%232392689209_13L42133Q1-312822071Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51472-4875255-8178945&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410024?coupon={pickType}|4442972496|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630949526&selectionId=44992509"
+       }
+      },
+      "edge": -17.1
+     },
+     {
+      "playerId": 8475798,
+      "name": "Mikael Granlund",
+      "team": "ANA",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 60.7,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8479420:goal|8484801:goal",
+    "section": "🚨 Goals",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 14.3,
+    "fair": 598,
+    "starRank": 1,
+    "star": 0.999,
+    "parlay": {
+     "book": "BR",
+     "legs": [
+      128,
+      148
+     ],
+     "american": 465,
+     "dec": 5.654
+    },
+    "evPct": -17.1,
+    "legs": [
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 38.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": {
+       "best": 128,
+       "bestBook": "BR",
+       "books": {
+        "DK": 120,
+        "MGM": 120,
+        "BR": 128,
+        "FD": 120,
+        "BOV": 119
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395054919%232392685422_13L42133Q1100066802Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51473-4874334-8177021&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410032?coupon={pickType}|4442975716|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630930102&selectionId=21604085"
+       }
+      },
+      "edge": -5.5
+     },
+     {
+      "playerId": 8484801,
+      "name": "Macklin Celebrini",
+      "team": "SJS",
+      "opp": "NYI",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 37.3,
+      "grade": "A+",
+      "lineupStatus": "dressed",
+      "softD": false,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 148,
+       "bestBook": "BR",
+       "books": {
+        "DK": 130,
+        "MGM": 115,
+        "BR": 148,
+        "FD": 140,
+        "BOV": 137
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055825%232392690280_13L42133Q11248174323Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51469-4873291-8174805&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410040?coupon={pickType}|4442964221|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630934619&selectionId=70664823"
+       }
+      },
+      "edge": -3
+     }
+    ]
+   },
+   {
+    "key": "8477500:goal|8484762:goal",
+    "section": "🚨 Goals",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 10.6,
+    "fair": 845,
+    "starRank": null,
+    "star": 0.939,
+    "parlay": {
+     "book": "MGM",
+     "legs": [
+      150,
+      160
+     ],
+     "american": 550,
+     "dec": 6.5
+    },
+    "evPct": -25,
+    "legs": [
+     {
+      "playerId": 8477500,
+      "name": "Bo Horvat",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 34.6,
+      "grade": "A+",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": {
+       "best": 150,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 140,
+        "MGM": 150,
+        "BR": 115,
+        "FD": 125,
+        "BOV": 130
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055825%232392687757_13L42133Q1-1655556603Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51469-4873290-8174803&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410040?coupon={pickType}|4442964217|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630934619&selectionId=12496305"
+       }
+      },
+      "edge": -5.4
+     },
+     {
+      "playerId": 8484762,
+      "name": "Beckett Sennecke",
+      "team": "ANA",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 30.6,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "F",
+      "book": {
+       "best": 170,
+       "bestBook": "FD",
+       "books": {
+        "DK": 135,
+        "MGM": 160,
+        "BR": 165,
+        "FD": 170,
+        "BOV": 154
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055525%232392689393_13L42133Q1-426961209Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51472-4875056-8178545&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410024?coupon={pickType}|4443004254|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630949526&selectionId=70260728"
+       }
+      },
+      "edge": -6.4
+     }
+    ]
+   },
+   {
+    "key": "8480023:point|8481711:point",
+    "section": "▲ Soft matchup",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 24.9,
+    "fair": 302,
+    "starRank": null,
+    "star": 0.413,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480023,
+      "name": "Robert Thomas",
+      "team": "STL",
+      "opp": "CHI",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 57,
+      "grade": "A",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8481711,
+      "name": "Matias Maccelli",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 43.6,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480802:point|8482671:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 24.7,
+    "fair": 305,
+    "starRank": null,
+    "star": 0.299,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480802,
+      "name": "Ryan McLeod",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 48.5,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8482671,
+      "name": "Owen Power",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 45.4,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480839:point|8483468:goal",
+    "section": "🔥 Heating up",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 20.9,
+    "fair": 377,
+    "starRank": null,
+    "star": 0.949,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8483468,
+      "name": "Jiri Kulich",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 27.5,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": {
+       "best": 280,
+       "bestBook": "FD",
+       "books": {
+        "DK": 275,
+        "MGM": 250,
+        "BR": 245,
+        "FD": 280,
+        "BOV": 265
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395054919%232392685431_13L42133Q1818968678Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51473-4874345-8177043&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410032?coupon={pickType}|4442978287|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630930102&selectionId=46470971"
+       }
+      },
+      "edge": 1.2
+     },
+     {
+      "playerId": 8480839,
+      "name": "Rasmus Dahlin",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8478445:point|8480064:goal",
+    "section": "🔥 Heating up",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 15,
+    "fair": 565,
+    "starRank": null,
+    "star": 0.724,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480064,
+      "name": "Josh Norris",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 24.5,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 300,
+       "bestBook": "BR",
+       "books": {
+        "DK": 285,
+        "MGM": 275,
+        "BR": 300,
+        "FD": 290,
+        "BOV": 275
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395054919%232392685424_13L42133Q1-1623903123Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51473-4874329-8177011&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410032?coupon={pickType}|4442975748|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630930102&selectionId=37515912"
+       }
+      },
+      "edge": -0.5
+     },
+     {
+      "playerId": 8478445,
+      "name": "Mathew Barzal",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 61.4,
+      "grade": "A+",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8474586:point|8476905:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 24.7,
+    "fair": 305,
+    "starRank": null,
+    "star": 0.3,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8474586,
+      "name": "Jordan Eberle",
+      "team": "SEA",
+      "opp": "ANA",
+      "isHome": false,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 49.3,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8476905,
+      "name": "Chandler Stephenson",
+      "team": "SEA",
+      "opp": "ANA",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 44.7,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8483516:sog3|8485366:sog3",
+    "section": "🏒 Shots",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 20,
+    "fair": 400,
+    "starRank": null,
+    "star": 0.981,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8485366,
+      "name": "Matthew Schaefer",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "D",
+      "prop": "sog3",
+      "chancePct": 45.2,
+      "grade": "A",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8483516,
+      "name": "Jimmy Snuggerud",
+      "team": "STL",
+      "opp": "CHI",
+      "isHome": true,
+      "position": "R",
+      "prop": "sog3",
+      "chancePct": 44.2,
+      "grade": "A",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "mid:safest": [
+   {
+    "key": "8478444:point|8480802:point",
+    "section": "🛡️ Safest",
+    "rel": "opp",
+    "corr": 0.97,
+    "chancePct": 24.9,
+    "fair": 301,
+    "starRank": 2,
+    "star": 0.318,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478444,
+      "name": "Brock Boeser",
+      "team": "VAN",
+      "opp": "BUF",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 53,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480802,
+      "name": "Ryan McLeod",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 48.5,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8478498:point|8482665:point",
+    "section": "🛡️ Safest",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 24.9,
+    "fair": 301,
+    "starRank": 3,
+    "star": 0.317,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8482665,
+      "name": "Matty Beniers",
+      "team": "SEA",
+      "opp": "ANA",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 55.5,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "A+",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8478498,
+      "name": "Jake DeBrusk",
+      "team": "VAN",
+      "opp": "BUF",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 44.9,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8478407:point|8483516:point",
+    "section": "🛡️ Safest",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 24.9,
+    "fair": 301,
+    "starRank": 1,
+    "star": 0.366,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8483516,
+      "name": "Jimmy Snuggerud",
+      "team": "STL",
+      "opp": "CHI",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 56.1,
+      "grade": "A",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8478407,
+      "name": "Vince Dunn",
+      "team": "SEA",
+      "opp": "ANA",
+      "isHome": false,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 44.4,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "A+",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "mid:due": [
+   {
+    "key": "8479420:point|8484145:goal",
+    "section": "🔥 Heating up",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 24.7,
+    "fair": 304,
+    "starRank": 1,
+    "star": 0.99,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484145,
+      "name": "Zach Benson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 30.2,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": {
+       "best": 215,
+       "bestBook": "DK",
+       "books": {
+        "DK": 215,
+        "MGM": 210,
+        "BR": 185,
+        "FD": 170,
+        "BOV": 183
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395054919%232393052395_13L42133Q11569241179Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51473-4874341-8177037&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410032?coupon={pickType}|4443186194|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630930102&selectionId=57479035"
+       }
+      },
+      "edge": -1.5
+     },
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 73.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480839:point|8484145:goal",
+    "section": "🔥 Heating up",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 23,
+    "fair": 335,
+    "starRank": 2,
+    "star": 0.98,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484145,
+      "name": "Zach Benson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 30.2,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": {
+       "best": 215,
+       "bestBook": "DK",
+       "books": {
+        "DK": 215,
+        "MGM": 210,
+        "BR": 185,
+        "FD": 170,
+        "BOV": 183
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395054919%232393052395_13L42133Q11569241179Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51473-4874341-8177037&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410032?coupon={pickType}|4443186194|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630930102&selectionId=57479035"
+       }
+      },
+      "edge": -1.5
+     },
+     {
+      "playerId": 8480839,
+      "name": "Rasmus Dahlin",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8479420:point|8483468:goal",
+    "section": "🔥 Heating up",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 22.5,
+    "fair": 344,
+    "starRank": 3,
+    "star": 0.974,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8483468,
+      "name": "Jiri Kulich",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 27.5,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": {
+       "best": 280,
+       "bestBook": "FD",
+       "books": {
+        "DK": 275,
+        "MGM": 250,
+        "BR": 245,
+        "FD": 280,
+        "BOV": 265
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395054919%232392685431_13L42133Q1818968678Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51473-4874345-8177043&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410032?coupon={pickType}|4442978287|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630930102&selectionId=46470971"
+       }
+      },
+      "edge": 1.2
+     },
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 73.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "mid:soft": [
+   {
+    "key": "8480023:point|8481711:point",
+    "section": "▲ Soft matchup",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 24.9,
+    "fair": 302,
+    "starRank": 2,
+    "star": 0.413,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480023,
+      "name": "Robert Thomas",
+      "team": "STL",
+      "opp": "CHI",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 57,
+      "grade": "A",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8481711,
+      "name": "Matias Maccelli",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 43.6,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8482097:goal|8484145:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 24.8,
+    "fair": 303,
+    "starRank": 1,
+    "star": 0.992,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8482097,
+      "name": "Jack Quinn",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 34.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 175,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 165,
+        "MGM": 175,
+        "BR": 165,
+        "FD": 160,
+        "BOV": 159
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395054919%232392685432_13L42133Q1-880335985Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51473-4874325-8176999&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410032?coupon={pickType}|4442984260|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630930102&selectionId=36305293"
+       }
+      },
+      "edge": -1.8
+     },
+     {
+      "playerId": 8484145,
+      "name": "Zach Benson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 64.1,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8475170:point|8480023:point",
+    "section": "▲ Soft matchup",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 24.7,
+    "fair": 304,
+    "starRank": 3,
+    "star": 0.404,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480023,
+      "name": "Robert Thomas",
+      "team": "STL",
+      "opp": "CHI",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 57,
+      "grade": "A",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8475170,
+      "name": "Brayden Schenn",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 43.4,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "mid:stacks": [
+   {
+    "key": "8482097:goal|8484145:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 24.8,
+    "fair": 303,
+    "starRank": 1,
+    "star": 0.992,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8482097,
+      "name": "Jack Quinn",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 34.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 175,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 165,
+        "MGM": 175,
+        "BR": 165,
+        "FD": 160,
+        "BOV": 159
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395054919%232392685432_13L42133Q1-880335985Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51473-4874325-8176999&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410032?coupon={pickType}|4442984260|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630930102&selectionId=36305293"
+       }
+      },
+      "edge": -1.8
+     },
+     {
+      "playerId": 8484145,
+      "name": "Zach Benson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 64.1,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8475798:point|8483445:goal",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 24.7,
+    "fair": 304,
+    "starRank": 2,
+    "star": 0.991,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8483445,
+      "name": "Cutter Gauthier",
+      "team": "ANA",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 36.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "C",
+      "book": {
+       "best": -115,
+       "bestBook": "MGM",
+       "books": {
+        "DK": -120,
+        "MGM": -115,
+        "BR": -118,
+        "FD": -115,
+        "BOV": -118
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055525%232392689209_13L42133Q1-312822071Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51472-4875255-8178945&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410024?coupon={pickType}|4442972496|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630949526&selectionId=44992509"
+       }
+      },
+      "edge": -17.1
+     },
+     {
+      "playerId": 8475798,
+      "name": "Mikael Granlund",
+      "team": "ANA",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 60.7,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8479420:point|8484145:goal",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 24.7,
+    "fair": 304,
+    "starRank": 3,
+    "star": 0.99,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484145,
+      "name": "Zach Benson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 30.2,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": {
+       "best": 215,
+       "bestBook": "DK",
+       "books": {
+        "DK": 215,
+        "MGM": 210,
+        "BR": 185,
+        "FD": 170,
+        "BOV": 183
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395054919%232393052395_13L42133Q11569241179Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51473-4874341-8177037&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410032?coupon={pickType}|4443186194|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630930102&selectionId=57479035"
+       }
+      },
+      "edge": -1.5
+     },
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 73.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8474586:point|8476905:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 24.7,
+    "fair": 305,
+    "starRank": null,
+    "star": 0.3,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8474586,
+      "name": "Jordan Eberle",
+      "team": "SEA",
+      "opp": "ANA",
+      "isHome": false,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 49.3,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8476905,
+      "name": "Chandler Stephenson",
+      "team": "SEA",
+      "opp": "ANA",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 44.7,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480802:point|8482671:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 24.7,
+    "fair": 305,
+    "starRank": null,
+    "star": 0.299,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480802,
+      "name": "Ryan McLeod",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 48.5,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8482671,
+      "name": "Owen Power",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 45.4,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8474586:point|8478407:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 24.5,
+    "fair": 308,
+    "starRank": null,
+    "star": 0.29,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8474586,
+      "name": "Jordan Eberle",
+      "team": "SEA",
+      "opp": "ANA",
+      "isHome": false,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 49.3,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8478407,
+      "name": "Vince Dunn",
+      "team": "SEA",
+      "opp": "ANA",
+      "isHome": false,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 44.4,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "A+",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "long:balanced": [
+   {
+    "key": "8481711:point|8482476:goal",
+    "section": "✨ Stars align: teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 10,
+    "fair": 904,
+    "starRank": null,
+    "star": 0.206,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8482476,
+      "name": "Emil Heineman",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 20.4,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 390,
+       "bestBook": "FD",
+       "books": {
+        "DK": 350,
+        "MGM": 333,
+        "BR": 370,
+        "FD": 390,
+        "BOV": 345
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055825%232392688885_13L42133Q1-984146515Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51469-4873305-8174835&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410040?coupon={pickType}|4442964207|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630934619&selectionId=64198103"
+       }
+      },
+      "edge": 0
+     },
+     {
+      "playerId": 8481711,
+      "name": "Matias Maccelli",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 43.6,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8476905:goal|8478407:point",
+    "section": "✨ Stars align: teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 9.7,
+    "fair": 926,
+    "starRank": null,
+    "star": 0.084,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8476905,
+      "name": "Chandler Stephenson",
+      "team": "SEA",
+      "opp": "ANA",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 19.6,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 450,
+       "bestBook": "DK",
+       "books": {
+        "DK": 450,
+        "MGM": 425,
+        "BR": 370,
+        "FD": 360,
+        "BOV": 375
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055525%232392690026_13L42133Q1-1119747278Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51472-4874949-8178333&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410024?coupon={pickType}|4443004216|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630949526&selectionId=18545153"
+       }
+      },
+      "edge": 1.4
+     },
+     {
+      "playerId": 8478407,
+      "name": "Vince Dunn",
+      "team": "SEA",
+      "opp": "ANA",
+      "isHome": false,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 44.4,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "A+",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8474586:goal|8479420:goal",
+    "section": "🚨 Goals",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 10,
+    "fair": 902,
+    "starRank": null,
+    "star": 0.864,
+    "parlay": {
+     "book": "MGM",
+     "legs": [
+      120,
+      230
+     ],
+     "american": 626,
+     "dec": 7.26
+    },
+    "evPct": -23.1,
+    "legs": [
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 38.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": {
+       "best": 128,
+       "bestBook": "BR",
+       "books": {
+        "DK": 120,
+        "MGM": 120,
+        "BR": 128,
+        "FD": 120,
+        "BOV": 119
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395054919%232392685422_13L42133Q1100066802Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51473-4874334-8177021&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410032?coupon={pickType}|4442975716|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630930102&selectionId=21604085"
+       }
+      },
+      "edge": -5.5
+     },
+     {
+      "playerId": 8474586,
+      "name": "Jordan Eberle",
+      "team": "SEA",
+      "opp": "ANA",
+      "isHome": false,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 26,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 230,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 190,
+        "MGM": 230,
+        "BR": 215,
+        "FD": 195,
+        "BOV": 188
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055525%232392689620_13L42133Q1-770851690Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51472-4875022-8178475&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410024?coupon={pickType}|4442992855|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630949526&selectionId=12553089"
+       }
+      },
+      "edge": -4.3
+     }
+    ]
+   },
+   {
+    "key": "8482077:goal|8483445:goal",
+    "section": "🚨 Goals",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 10,
+    "fair": 903,
+    "starRank": 2,
+    "star": 0.883,
+    "parlay": {
+     "book": "MGM",
+     "legs": [
+      -115,
+      175
+     ],
+     "american": 414,
+     "dec": 5.141
+    },
+    "evPct": -33.1,
+    "legs": [
+     {
+      "playerId": 8483445,
+      "name": "Cutter Gauthier",
+      "team": "ANA",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 36.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "C",
+      "book": {
+       "best": -115,
+       "bestBook": "MGM",
+       "books": {
+        "DK": -120,
+        "MGM": -115,
+        "BR": -118,
+        "FD": -115,
+        "BOV": -118
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055525%232392689209_13L42133Q1-312822071Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51472-4875255-8178945&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410024?coupon={pickType}|4442972496|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630949526&selectionId=44992509"
+       }
+      },
+      "edge": -17.1
+     },
+     {
+      "playerId": 8482077,
+      "name": "Dylan Holloway",
+      "team": "STL",
+      "opp": "CHI",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 27.4,
+      "grade": "A",
+      "lineupStatus": "dressed",
+      "softD": false,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 175,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 170,
+        "MGM": 175,
+        "BR": 163,
+        "FD": 175,
+        "BOV": 170
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395054277%232392683593_13L42133Q1-1226235327Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51471-4873805-8175924&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410038?coupon={pickType}|4442944506|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630940315&selectionId=45710965"
+       }
+      },
+      "edge": -9
+     }
+    ]
+   },
+   {
+    "key": "8478445:goal|8480802:goal",
+    "section": "💰 Value",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 6.4,
+    "fair": 1469,
+    "starRank": null,
+    "star": 0.61,
+    "parlay": {
+     "book": "MGM",
+     "legs": [
+      240,
+      550
+     ],
+     "american": 2110,
+     "dec": 22.1
+    },
+    "evPct": 11.4,
+    "legs": [
+     {
+      "playerId": 8478445,
+      "name": "Mathew Barzal",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 30.5,
+      "grade": "A+",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 240,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 225,
+        "MGM": 240,
+        "BR": 215,
+        "FD": 210,
+        "BOV": 210
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055825%232392687088_13L42133Q11265473560Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51469-4873309-8174841&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410040?coupon={pickType}|4442961202|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630934619&selectionId=18568085"
+       }
+      },
+      "edge": 1.1
+     },
+     {
+      "playerId": 8480802,
+      "name": "Ryan McLeod",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 20.9,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": {
+       "best": 550,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 475,
+        "MGM": 550,
+        "BR": 510,
+        "FD": 500,
+        "BOV": 450
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395054919%232392685429_13L42133Q11269765395Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51473-4874323-8176997&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410032?coupon={pickType}|4442984160|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630930102&selectionId=41316049"
+       }
+      },
+      "edge": 5.5
+     }
+    ]
+   },
+   {
+    "key": "8475722:goal|8482665:goal",
+    "section": "💰 Value",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 7.7,
+    "fair": 1204,
+    "starRank": null,
+    "star": 0.754,
+    "parlay": {
+     "book": "BR",
+     "legs": [
+      270,
+      335
+     ],
+     "american": 1510,
+     "dec": 16.095
+    },
+    "evPct": 2.9,
+    "legs": [
+     {
+      "playerId": 8482665,
+      "name": "Matty Beniers",
+      "team": "SEA",
+      "opp": "ANA",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 29.6,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "A+",
+      "book": {
+       "best": 270,
+       "bestBook": "BR",
+       "books": {
+        "DK": 200,
+        "MGM": 250,
+        "BR": 270,
+        "FD": 240,
+        "BOV": 215
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055525%232392690291_13L42133Q169261715Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51472-4875075-8178581&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410024?coupon={pickType}|4442972504|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630949526&selectionId=44183325"
+       }
+      },
+      "edge": 2.6
+     },
+     {
+      "playerId": 8475722,
+      "name": "Jason Zucker",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 25.9,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 335,
+       "bestBook": "BR",
+       "books": {
+        "DK": 330,
+        "MGM": 300,
+        "BR": 335,
+        "FD": 320,
+        "BOV": 305
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395054919%232392685421_13L42133Q1914997118Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51473-4874318-8176991&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410032?coupon={pickType}|4442984288|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630930102&selectionId=12452427"
+       }
+      },
+      "edge": 2.9
+     }
+    ]
+   },
+   {
+    "key": "8481598:point|8481601:goal",
+    "section": "▲ Soft matchup",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 9.9,
+    "fair": 910,
+    "starRank": null,
+    "star": 0.198,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8481601,
+      "name": "Simon Holmstrom",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 21.3,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 260,
+       "bestBook": "DK",
+       "books": {
+        "DK": 260,
+        "MGM": 210,
+        "BR": 255,
+        "FD": 260,
+        "BOV": 255
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055825%232392688276_13L42133Q1355564601Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51469-4873288-8174799&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410040?coupon={pickType}|4442961150|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630934619&selectionId=50617731"
+       }
+      },
+      "edge": -6.5
+     },
+     {
+      "playerId": 8481598,
+      "name": "Philip Broberg",
+      "team": "STL",
+      "opp": "CHI",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 46.5,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8475170:point|8482745:goal",
+    "section": "▲ Soft matchup",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 9.9,
+    "fair": 911,
+    "starRank": null,
+    "star": 0.197,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8482745,
+      "name": "Mason McTavish",
+      "team": "STL",
+      "opp": "CHI",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 22.8,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": {
+       "best": 200,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 195,
+        "MGM": 200,
+        "BR": 180,
+        "FD": 160,
+        "BOV": 172
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395054277%232392683595_13L42133Q12063370331Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51471-4873803-8175920&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410038?coupon={pickType}|4442941681|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630940315&selectionId=40258483"
+       }
+      },
+      "edge": -10.5
+     },
+     {
+      "playerId": 8475170,
+      "name": "Brayden Schenn",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 43.4,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8477500:goal|8483468:goal",
+    "section": "🔥 Heating up",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 9.5,
+    "fair": 951,
+    "starRank": 1,
+    "star": 0.916,
+    "parlay": {
+     "book": "DK",
+     "legs": [
+      140,
+      275
+     ],
+     "american": 800,
+     "dec": 9
+    },
+    "evPct": -16.8,
+    "legs": [
+     {
+      "playerId": 8477500,
+      "name": "Bo Horvat",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 34.6,
+      "grade": "A+",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": {
+       "best": 150,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 140,
+        "MGM": 150,
+        "BR": 115,
+        "FD": 125,
+        "BOV": 130
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055825%232392687757_13L42133Q1-1655556603Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51469-4873290-8174803&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410040?coupon={pickType}|4442964217|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630934619&selectionId=12496305"
+       }
+      },
+      "edge": -5.4
+     },
+     {
+      "playerId": 8483468,
+      "name": "Jiri Kulich",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 27.5,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": {
+       "best": 280,
+       "bestBook": "FD",
+       "books": {
+        "DK": 275,
+        "MGM": 250,
+        "BR": 245,
+        "FD": 280,
+        "BOV": 265
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395054919%232392685431_13L42133Q1818968678Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51473-4874345-8177043&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410032?coupon={pickType}|4442978287|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630930102&selectionId=46470971"
+       }
+      },
+      "edge": 1.2
+     }
+    ]
+   },
+   {
+    "key": "8475798:goal|8484145:goal",
+    "section": "🔥 Heating up",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 9.2,
+    "fair": 982,
+    "starRank": 3,
+    "star": 0.867,
+    "parlay": {
+     "book": "MGM",
+     "legs": [
+      240,
+      210
+     ],
+     "american": 954,
+     "dec": 10.54
+    },
+    "evPct": -11.1,
+    "legs": [
+     {
+      "playerId": 8475798,
+      "name": "Mikael Granlund",
+      "team": "ANA",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 30.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "F",
+      "book": {
+       "best": 250,
+       "bestBook": "BR",
+       "books": {
+        "DK": 225,
+        "MGM": 240,
+        "BR": 250,
+        "FD": 230,
+        "BOV": 225
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055525%232392687261_13L42133Q1442103846Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51472-4875062-8178559&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410024?coupon={pickType}|4442972492|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630949526&selectionId=11133520"
+       }
+      },
+      "edge": 2
+     },
+     {
+      "playerId": 8484145,
+      "name": "Zach Benson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 30.2,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": {
+       "best": 215,
+       "bestBook": "DK",
+       "books": {
+        "DK": 215,
+        "MGM": 210,
+        "BR": 185,
+        "FD": 170,
+        "BOV": 183
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395054919%232393052395_13L42133Q11569241179Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51473-4874341-8177037&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410032?coupon={pickType}|4443186194|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630930102&selectionId=57479035"
+       }
+      },
+      "edge": -1.5
+     }
+    ]
+   },
+   {
+    "key": "8477986:sog3|8480807:sog3",
+    "section": "🏒 Shots",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 10,
+    "fair": 905,
+    "starRank": null,
+    "star": 0.301,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8477986,
+      "name": "Brandon Montour",
+      "team": "SEA",
+      "opp": "ANA",
+      "isHome": false,
+      "position": "D",
+      "prop": "sog3",
+      "chancePct": 38.6,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480807,
+      "name": "Mattias Samuelsson",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "D",
+      "prop": "sog3",
+      "chancePct": 25.8,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "long:safest": [
+   {
+    "key": "8477505:sog3|8482665:sog3",
+    "section": "🛡️ Safest",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 10,
+    "fair": 900,
+    "starRank": 1,
+    "star": 0.358,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8482665,
+      "name": "Matty Beniers",
+      "team": "SEA",
+      "opp": "ANA",
+      "isHome": false,
+      "position": "C",
+      "prop": "sog3",
+      "chancePct": 42,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "A+",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8477505,
+      "name": "Alexander Wennberg",
+      "team": "SJS",
+      "opp": "NYI",
+      "isHome": false,
+      "position": "C",
+      "prop": "sog3",
+      "chancePct": 23.8,
+      "grade": "A",
+      "lineupStatus": "dressed",
+      "softD": false,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8474586:sog3|8475722:sog3",
+    "section": "🛡️ Safest",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 10,
+    "fair": 900,
+    "starRank": 2,
+    "star": 0.306,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8474586,
+      "name": "Jordan Eberle",
+      "team": "SEA",
+      "opp": "ANA",
+      "isHome": false,
+      "position": "R",
+      "prop": "sog3",
+      "chancePct": 34.3,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8475722,
+      "name": "Jason Zucker",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "L",
+      "prop": "sog3",
+      "chancePct": 29.2,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8477505:goal|8478407:point",
+    "section": "🛡️ Safest",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 10,
+    "fair": 901,
+    "starRank": 3,
+    "star": 0.16,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8477505,
+      "name": "Alexander Wennberg",
+      "team": "SJS",
+      "opp": "NYI",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 22.5,
+      "grade": "A",
+      "lineupStatus": "dressed",
+      "softD": false,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 335,
+       "bestBook": "BR",
+       "books": {
+        "BR": 335,
+        "BOV": 325
+       },
+       "links": {
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410040?coupon={pickType}|4442964171|{wagerAmount}"
+       }
+      },
+      "edge": -0.5
+     },
+     {
+      "playerId": 8478407,
+      "name": "Vince Dunn",
+      "team": "SEA",
+      "opp": "ANA",
+      "isHome": false,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 44.4,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "A+",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "long:due": [
+   {
+    "key": "8478873:point|8481601:goal",
+    "section": "🔥 Heating up",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 9.9,
+    "fair": 905,
+    "starRank": 3,
+    "star": 0.154,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8481601,
+      "name": "Simon Holmstrom",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 21.3,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 260,
+       "bestBook": "DK",
+       "books": {
+        "DK": 260,
+        "MGM": 210,
+        "BR": 255,
+        "FD": 260,
+        "BOV": 255
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055825%232392688276_13L42133Q1355564601Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51469-4873288-8174799&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410040?coupon={pickType}|4442961150|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630934619&selectionId=50617731"
+       }
+      },
+      "edge": -6.5
+     },
+     {
+      "playerId": 8478873,
+      "name": "Troy Terry",
+      "team": "ANA",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 46.7,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8481598:point|8481601:goal",
+    "section": "🔥 Heating up",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 9.9,
+    "fair": 910,
+    "starRank": 2,
+    "star": 0.198,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8481601,
+      "name": "Simon Holmstrom",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 21.3,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 260,
+       "bestBook": "DK",
+       "books": {
+        "DK": 260,
+        "MGM": 210,
+        "BR": 255,
+        "FD": 260,
+        "BOV": 255
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055825%232392688276_13L42133Q1355564601Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51469-4873288-8174799&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410040?coupon={pickType}|4442961150|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630934619&selectionId=50617731"
+       }
+      },
+      "edge": -6.5
+     },
+     {
+      "playerId": 8481598,
+      "name": "Philip Broberg",
+      "team": "STL",
+      "opp": "CHI",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 46.5,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8477500:goal|8483468:goal",
+    "section": "🔥 Heating up",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 9.5,
+    "fair": 951,
+    "starRank": 1,
+    "star": 0.916,
+    "parlay": {
+     "book": "DK",
+     "legs": [
+      140,
+      275
+     ],
+     "american": 800,
+     "dec": 9
+    },
+    "evPct": -16.8,
+    "legs": [
+     {
+      "playerId": 8477500,
+      "name": "Bo Horvat",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 34.6,
+      "grade": "A+",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": {
+       "best": 150,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 140,
+        "MGM": 150,
+        "BR": 115,
+        "FD": 125,
+        "BOV": 130
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055825%232392687757_13L42133Q1-1655556603Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51469-4873290-8174803&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410040?coupon={pickType}|4442964217|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630934619&selectionId=12496305"
+       }
+      },
+      "edge": -5.4
+     },
+     {
+      "playerId": 8483468,
+      "name": "Jiri Kulich",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 27.5,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": {
+       "best": 280,
+       "bestBook": "FD",
+       "books": {
+        "DK": 275,
+        "MGM": 250,
+        "BR": 245,
+        "FD": 280,
+        "BOV": 265
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395054919%232392685431_13L42133Q1818968678Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51473-4874345-8177043&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410032?coupon={pickType}|4442978287|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630930102&selectionId=46470971"
+       }
+      },
+      "edge": 1.2
+     }
+    ]
+   }
+  ],
+  "long:soft": [
+   {
+    "key": "8480064:point|8481711:goal",
+    "section": "▲ Soft matchup",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 10,
+    "fair": 902,
+    "starRank": 3,
+    "star": 0.158,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8481711,
+      "name": "Matias Maccelli",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 19.8,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": {
+       "best": 340,
+       "bestBook": "DK",
+       "books": {
+        "DK": 340,
+        "MGM": 280,
+        "BR": 335,
+        "FD": 330,
+        "BOV": 325
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055825%232392688232_13L42133Q1-1567920245Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51469-4873307-8174837&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410040?coupon={pickType}|4442935683|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630934619&selectionId=43221908"
+       }
+      },
+      "edge": -2.9
+     },
+     {
+      "playerId": 8480064,
+      "name": "Josh Norris",
+      "team": "BUF",
+      "opp": "VAN",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 50.4,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8478445:sog3|8481598:sog3",
+    "section": "▲ Soft matchup",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 10,
+    "fair": 902,
+    "starRank": 1,
+    "star": 0.404,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478445,
+      "name": "Mathew Barzal",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "sog3",
+      "chancePct": 40.1,
+      "grade": "A+",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8481598,
+      "name": "Philip Broberg",
+      "team": "STL",
+      "opp": "CHI",
+      "isHome": true,
+      "position": "D",
+      "prop": "sog3",
+      "chancePct": 24.9,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8481711:point|8482476:goal",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 10,
+    "fair": 904,
+    "starRank": 2,
+    "star": 0.206,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8482476,
+      "name": "Emil Heineman",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 20.4,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 390,
+       "bestBook": "FD",
+       "books": {
+        "DK": 350,
+        "MGM": 333,
+        "BR": 370,
+        "FD": 390,
+        "BOV": 345
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055825%232392688885_13L42133Q1-984146515Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51469-4873305-8174835&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410040?coupon={pickType}|4442964207|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630934619&selectionId=64198103"
+       }
+      },
+      "edge": 0
+     },
+     {
+      "playerId": 8481711,
+      "name": "Matias Maccelli",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 43.6,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "long:stacks": [
+   {
+    "key": "8481711:point|8482476:goal",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 10,
+    "fair": 904,
+    "starRank": 1,
+    "star": 0.206,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8482476,
+      "name": "Emil Heineman",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 20.4,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 390,
+       "bestBook": "FD",
+       "books": {
+        "DK": 350,
+        "MGM": 333,
+        "BR": 370,
+        "FD": 390,
+        "BOV": 345
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055825%232392688885_13L42133Q1-984146515Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51469-4873305-8174835&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410040?coupon={pickType}|4442964207|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630934619&selectionId=64198103"
+       }
+      },
+      "edge": 0
+     },
+     {
+      "playerId": 8481711,
+      "name": "Matias Maccelli",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 43.6,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8475170:point|8482476:goal",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 9.9,
+    "fair": 908,
+    "starRank": 2,
+    "star": 0.201,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8482476,
+      "name": "Emil Heineman",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 20.4,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 390,
+       "bestBook": "FD",
+       "books": {
+        "DK": 350,
+        "MGM": 333,
+        "BR": 370,
+        "FD": 390,
+        "BOV": 345
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055825%232392688885_13L42133Q1-984146515Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51469-4873305-8174835&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410040?coupon={pickType}|4442964207|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630934619&selectionId=64198103"
+       }
+      },
+      "edge": 0
+     },
+     {
+      "playerId": 8475170,
+      "name": "Brayden Schenn",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 43.4,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8475170:goal|8481711:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 9.9,
+    "fair": 909,
+    "starRank": 3,
+    "star": 0.2,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8475170,
+      "name": "Brayden Schenn",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 20.3,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": {
+       "best": 240,
+       "bestBook": "BR",
+       "books": {
+        "DK": 225,
+        "MGM": 230,
+        "BR": 240,
+        "FD": 240,
+        "BOV": 230
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055825%232392687441_13L42133Q1-1692933975Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51469-4873296-8174815&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410040?coupon={pickType}|4442935677|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630934619&selectionId=3969602"
+       }
+      },
+      "edge": -9.1
+     },
+     {
+      "playerId": 8481711,
+      "name": "Matias Maccelli",
+      "team": "NYI",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 43.6,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8476905:goal|8478407:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 9.7,
+    "fair": 926,
+    "starRank": null,
+    "star": 0.084,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8476905,
+      "name": "Chandler Stephenson",
+      "team": "SEA",
+      "opp": "ANA",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 19.6,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 450,
+       "bestBook": "DK",
+       "books": {
+        "DK": 450,
+        "MGM": 425,
+        "BR": 370,
+        "FD": 360,
+        "BOV": 375
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055525%232392690026_13L42133Q1-1119747278Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51472-4874949-8178333&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410024?coupon={pickType}|4443004216|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630949526&selectionId=18545153"
+       }
+      },
+      "edge": 1.4
+     },
+     {
+      "playerId": 8478407,
+      "name": "Vince Dunn",
+      "team": "SEA",
+      "opp": "ANA",
+      "isHome": false,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 44.4,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "A+",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8476905:goal|8477986:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 9.5,
+    "fair": 947,
+    "starRank": null,
+    "star": 0.061,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8476905,
+      "name": "Chandler Stephenson",
+      "team": "SEA",
+      "opp": "ANA",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 19.6,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 450,
+       "bestBook": "DK",
+       "books": {
+        "DK": 450,
+        "MGM": 425,
+        "BR": 370,
+        "FD": 360,
+        "BOV": 375
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395055525%232392690026_13L42133Q1-1119747278Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:51472-4874949-8178333&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410024?coupon={pickType}|4443004216|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630949526&selectionId=18545153"
+       }
+      },
+      "edge": 1.4
+     },
+     {
+      "playerId": 8477986,
+      "name": "Brandon Montour",
+      "team": "SEA",
+      "opp": "ANA",
+      "isHome": false,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 43.5,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ]
+ }
+}
