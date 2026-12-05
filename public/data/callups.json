@@ -1,10 +1,10 @@
 {
  "_meta": {
-  "generated": "2026-12-05 12:04",
+  "generated": "2026-12-05 17:35",
   "since": "2026-09-01",
   "season": 20262027,
-  "count": 161,
-  "up": 71,
+  "count": 165,
+  "up": 75,
   "source": "ESPN NHL transactions (recalls / assignments), NHL rosters + player landing (AHL / NHL lines). build_callups.py"
  },
  "players": [
@@ -1138,7 +1138,7 @@
    "recalledOn": "2026-11-30",
    "from": "Iowa",
    "fromLeague": "AHL",
-   "timesRecalled": 4,
+   "timesRecalled": 3,
    "status": "up",
    "sentDownOn": null,
    "events": [
@@ -1150,11 +1150,6 @@
     {
      "date": "2026-10-09",
      "type": "down",
-     "club": "Iowa"
-    },
-    {
-     "date": "2026-10-12",
-     "type": "up",
      "club": "Iowa"
     },
     {
@@ -1236,15 +1231,10 @@
    "recalledOn": "2026-11-30",
    "from": "Hershey Bears of the American Hockey League",
    "fromLeague": "AHL",
-   "timesRecalled": 3,
+   "timesRecalled": 2,
    "status": "down",
    "sentDownOn": null,
    "events": [
-    {
-     "date": "2026-10-12",
-     "type": "up",
-     "club": "Hershey"
-    },
     {
      "date": "2026-10-18",
      "type": "down",
@@ -1408,7 +1398,7 @@
    "from": "Providence",
    "fromLeague": "AHL",
    "timesRecalled": 1,
-   "status": "up",
+   "status": "down",
    "sentDownOn": null,
    "events": [
     {
@@ -1452,6 +1442,308 @@
     "careerGp": 3,
     "careerG": 0,
     "careerP": 0
+   }
+  },
+  {
+   "playerId": 8482663,
+   "name": "Dylan Duke",
+   "team": "TBL",
+   "position": "L",
+   "shoots": "L",
+   "birthDate": "2003-03-04",
+   "sweater": 53,
+   "draft": {
+    "year": 2021,
+    "teamAbbrev": "TBL",
+    "round": 4,
+    "overallPick": 126
+   },
+   "recalledOn": "2026-11-29",
+   "from": "Syracuse",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "up",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-11-29",
+     "type": "up",
+     "club": "Syracuse"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 20,
+     "goals": 3,
+     "assists": 8,
+     "points": 11,
+     "plusMinus": -5,
+     "pim": 38,
+     "team": "Syracuse Crunch"
+    },
+    "last": {
+     "gamesPlayed": 72,
+     "goals": 32,
+     "assists": 27,
+     "points": 59,
+     "plusMinus": -6,
+     "pim": 42,
+     "team": "Syracuse Crunch"
+    }
+   },
+   "nhl": {
+    "season": null,
+    "last": {
+     "gamesPlayed": 1,
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": -1,
+     "pim": 0,
+     "shots": 1,
+     "team": "Tampa Bay Lightning"
+    },
+    "careerGp": 3,
+    "careerG": 1,
+    "careerP": 1
+   }
+  },
+  {
+   "playerId": 8481592,
+   "name": "Jakob Pelletier",
+   "team": "TBL",
+   "position": "L",
+   "shoots": "L",
+   "birthDate": "2001-03-07",
+   "sweater": 22,
+   "draft": {
+    "year": 2019,
+    "teamAbbrev": "CGY",
+    "round": 1,
+    "overallPick": 26
+   },
+   "recalledOn": "2026-11-29",
+   "from": "Syracuse",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "up",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-11-29",
+     "type": "up",
+     "club": "Syracuse"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 13,
+     "goals": 9,
+     "assists": 5,
+     "points": 14,
+     "plusMinus": 3,
+     "pim": 22,
+     "team": "Syracuse Crunch"
+    },
+    "last": {
+     "gamesPlayed": 63,
+     "goals": 28,
+     "assists": 49,
+     "points": 77,
+     "plusMinus": 25,
+     "pim": 19,
+     "team": "Syracuse Crunch"
+    }
+   },
+   "nhl": {
+    "season": null,
+    "last": {
+     "gamesPlayed": 5,
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": -1,
+     "pim": 0,
+     "shots": 4,
+     "team": "Tampa Bay Lightning"
+    },
+    "careerGp": 91,
+    "careerG": 11,
+    "careerP": 29
+   }
+  },
+  {
+   "playerId": 8484996,
+   "name": "Ilya Nabokov",
+   "team": "COL",
+   "position": "G",
+   "shoots": "L",
+   "birthDate": "2003-03-27",
+   "sweater": 30,
+   "draft": {
+    "year": 2024,
+    "teamAbbrev": "COL",
+    "round": 2,
+    "overallPick": 38
+   },
+   "recalledOn": "2026-11-29",
+   "from": "Colorado",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "up",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-11-29",
+     "type": "up",
+     "club": "Colorado"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 14,
+     "wins": 6,
+     "losses": 6,
+     "otLosses": 2,
+     "shutouts": 1,
+     "goalsAgainst": 36,
+     "shotsAgainst": 444,
+     "team": "Colorado Eagles",
+     "savePct": 0.919,
+     "gaa": 2.54
+    },
+    "last": null
+   },
+   "nhl": {
+    "season": null,
+    "last": null,
+    "careerGp": 0,
+    "careerG": null,
+    "careerP": null
+   }
+  },
+  {
+   "playerId": 8482759,
+   "name": "Viljami Marjala",
+   "team": "EDM",
+   "position": "L",
+   "shoots": "L",
+   "birthDate": "2003-01-29",
+   "sweater": 57,
+   "draft": {
+    "year": 2021,
+    "teamAbbrev": "BUF",
+    "round": 5,
+    "overallPick": 159
+   },
+   "recalledOn": "2026-11-29",
+   "from": "Bakersfield",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "up",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-09-25",
+     "type": "down",
+     "club": "Bakersfield"
+    },
+    {
+     "date": "2026-11-29",
+     "type": "up",
+     "club": "Bakersfield"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 21,
+     "goals": 2,
+     "assists": 16,
+     "points": 18,
+     "plusMinus": -3,
+     "pim": 16,
+     "team": "Bakersfield Condors"
+    },
+    "last": {
+     "gamesPlayed": 72,
+     "goals": 17,
+     "assists": 43,
+     "points": 60,
+     "plusMinus": -8,
+     "pim": 22,
+     "team": "Bakersfield Condors"
+    }
+   },
+   "nhl": {
+    "season": null,
+    "last": null,
+    "careerGp": 0,
+    "careerG": null,
+    "careerP": null
+   }
+  },
+  {
+   "playerId": 8478452,
+   "name": "Caleb Jones",
+   "team": "BUF",
+   "position": "D",
+   "shoots": "L",
+   "birthDate": "1997-06-06",
+   "sweater": 82,
+   "draft": {
+    "year": 2015,
+    "teamAbbrev": "EDM",
+    "round": 4,
+    "overallPick": 117
+   },
+   "recalledOn": "2026-11-29",
+   "from": "Rochester",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "up",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-11-29",
+     "type": "up",
+     "club": "Rochester"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 22,
+     "goals": 4,
+     "assists": 12,
+     "points": 16,
+     "plusMinus": 8,
+     "pim": 6,
+     "team": "Wilkes-Barre/Scranton Penguins / Rochester Americans"
+    },
+    "last": {
+     "gamesPlayed": 1,
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 0,
+     "team": "Wilkes-Barre/Scranton Penguins"
+    }
+   },
+   "nhl": {
+    "season": null,
+    "last": {
+     "gamesPlayed": 7,
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "plusMinus": 1,
+     "pim": 0,
+     "shots": 5,
+     "team": "Pittsburgh Penguins"
+    },
+    "careerGp": 255,
+    "careerG": 14,
+    "careerP": 56
    }
   },
   {
@@ -1518,86 +1810,6 @@
     "careerGp": 304,
     "careerG": 6,
     "careerP": 51
-   }
-  },
-  {
-   "playerId": 8481529,
-   "name": "Trent Miner",
-   "team": "COL",
-   "position": "G",
-   "shoots": "L",
-   "birthDate": "2001-02-05",
-   "sweater": 50,
-   "draft": {
-    "year": 2019,
-    "teamAbbrev": "COL",
-    "round": 7,
-    "overallPick": 202
-   },
-   "recalledOn": "2026-11-28",
-   "from": "Colorado",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "down",
-   "sentDownOn": "2026-11-29",
-   "events": [
-    {
-     "date": "2026-11-28",
-     "type": "up",
-     "club": "Colorado"
-    },
-    {
-     "date": "2026-11-29",
-     "type": "down",
-     "club": "Colorado"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 8,
-     "wins": 2,
-     "losses": 5,
-     "otLosses": 1,
-     "shutouts": 1,
-     "goalsAgainst": 24,
-     "shotsAgainst": 241,
-     "team": "Colorado Eagles",
-     "savePct": 0.9,
-     "gaa": 3.02
-    },
-    "last": {
-     "gamesPlayed": 32,
-     "wins": 17,
-     "losses": 8,
-     "otLosses": 6,
-     "shutouts": 1,
-     "goalsAgainst": 80,
-     "shotsAgainst": 831,
-     "team": "Colorado Eagles",
-     "savePct": 0.904,
-     "gaa": 2.62
-    }
-   },
-   "nhl": {
-    "season": null,
-    "last": {
-     "gamesPlayed": 4,
-     "goals": 0,
-     "assists": 0,
-     "pim": 0,
-     "wins": 1,
-     "losses": 0,
-     "otLosses": 3,
-     "shutouts": 1,
-     "goalsAgainst": 8,
-     "shotsAgainst": 104,
-     "team": "Colorado Avalanche",
-     "savePct": 0.923,
-     "gaa": 2.03
-    },
-    "careerGp": 6,
-    "careerG": 0,
-    "careerP": null
    }
   },
   {
@@ -1820,6 +2032,81 @@
     "careerGp": 2,
     "careerG": 1,
     "careerP": 1
+   }
+  },
+  {
+   "playerId": 8481529,
+   "name": "Trent Miner",
+   "team": "COL",
+   "position": "G",
+   "shoots": "L",
+   "birthDate": "2001-02-05",
+   "sweater": 50,
+   "draft": {
+    "year": 2019,
+    "teamAbbrev": "COL",
+    "round": 7,
+    "overallPick": 202
+   },
+   "recalledOn": "2026-11-28",
+   "from": "Colorado",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "down",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-11-28",
+     "type": "up",
+     "club": "Colorado"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 8,
+     "wins": 2,
+     "losses": 5,
+     "otLosses": 1,
+     "shutouts": 1,
+     "goalsAgainst": 24,
+     "shotsAgainst": 241,
+     "team": "Colorado Eagles",
+     "savePct": 0.9,
+     "gaa": 3.02
+    },
+    "last": {
+     "gamesPlayed": 32,
+     "wins": 17,
+     "losses": 8,
+     "otLosses": 6,
+     "shutouts": 1,
+     "goalsAgainst": 80,
+     "shotsAgainst": 831,
+     "team": "Colorado Eagles",
+     "savePct": 0.904,
+     "gaa": 2.62
+    }
+   },
+   "nhl": {
+    "season": null,
+    "last": {
+     "gamesPlayed": 4,
+     "goals": 0,
+     "assists": 0,
+     "pim": 0,
+     "wins": 1,
+     "losses": 0,
+     "otLosses": 3,
+     "shutouts": 1,
+     "goalsAgainst": 8,
+     "shotsAgainst": 104,
+     "team": "Colorado Avalanche",
+     "savePct": 0.923,
+     "gaa": 2.03
+    },
+    "careerGp": 6,
+    "careerG": 0,
+    "careerP": null
    }
   },
   {
@@ -3035,11 +3322,11 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 5,
+     "gamesPlayed": 6,
      "goals": 0,
      "assists": 1,
      "points": 1,
-     "plusMinus": 1,
+     "plusMinus": 0,
      "pim": 0,
      "shots": 6,
      "team": "Montr\u00e9al Canadiens"
@@ -3054,7 +3341,7 @@
      "shots": 3,
      "team": "Montr\u00e9al Canadiens"
     },
-    "careerGp": 7,
+    "careerGp": 8,
     "careerG": 0,
     "careerP": 2
    }
@@ -3181,13 +3468,13 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 5,
+     "gamesPlayed": 6,
      "goals": 1,
      "assists": 0,
      "points": 1,
      "plusMinus": 0,
      "pim": 0,
-     "shots": 4,
+     "shots": 6,
      "team": "Columbus Blue Jackets"
     },
     "last": {
@@ -4171,94 +4458,6 @@
    }
   },
   {
-   "playerId": 8484149,
-   "name": "Gavin Brindley",
-   "team": "COL",
-   "position": "C",
-   "shoots": "R",
-   "birthDate": "2004-10-05",
-   "sweater": 54,
-   "draft": {
-    "year": 2023,
-    "teamAbbrev": "CBJ",
-    "round": 2,
-    "overallPick": 34
-   },
-   "recalledOn": "2026-11-13",
-   "from": "Colorado",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "down",
-   "sentDownOn": "2026-11-29",
-   "events": [
-    {
-     "date": "2026-10-22",
-     "type": "down",
-     "club": "Colorado"
-    },
-    {
-     "date": "2026-11-01",
-     "type": "down",
-     "club": "Colorado"
-    },
-    {
-     "date": "2026-11-13",
-     "type": "up",
-     "club": "Colorado"
-    },
-    {
-     "date": "2026-11-29",
-     "type": "down",
-     "club": "Colorado"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 14,
-     "goals": 6,
-     "assists": 10,
-     "points": 16,
-     "plusMinus": 5,
-     "pim": 0,
-     "team": "Colorado Eagles"
-    },
-    "last": {
-     "gamesPlayed": 9,
-     "goals": 2,
-     "assists": 4,
-     "points": 6,
-     "plusMinus": -1,
-     "pim": 2,
-     "team": "Colorado Eagles"
-    }
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 7,
-     "goals": 0,
-     "assists": 1,
-     "points": 1,
-     "plusMinus": 1,
-     "pim": 2,
-     "shots": 5,
-     "team": "Colorado Avalanche"
-    },
-    "last": {
-     "gamesPlayed": 56,
-     "goals": 6,
-     "assists": 7,
-     "points": 13,
-     "plusMinus": 2,
-     "pim": 8,
-     "shots": 62,
-     "team": "Colorado Avalanche"
-    },
-    "careerGp": 64,
-    "careerG": 6,
-    "careerP": 14
-   }
-  },
-  {
    "playerId": 8484987,
    "name": "Anton Silaev",
    "team": "NJD",
@@ -4405,6 +4604,89 @@
     "careerGp": 132,
     "careerG": 5,
     "careerP": 25
+   }
+  },
+  {
+   "playerId": 8484149,
+   "name": "Gavin Brindley",
+   "team": "COL",
+   "position": "C",
+   "shoots": "R",
+   "birthDate": "2004-10-05",
+   "sweater": 54,
+   "draft": {
+    "year": 2023,
+    "teamAbbrev": "CBJ",
+    "round": 2,
+    "overallPick": 34
+   },
+   "recalledOn": "2026-11-13",
+   "from": "Colorado",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "down",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-10-22",
+     "type": "down",
+     "club": "Colorado"
+    },
+    {
+     "date": "2026-11-01",
+     "type": "down",
+     "club": "Colorado"
+    },
+    {
+     "date": "2026-11-13",
+     "type": "up",
+     "club": "Colorado"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 14,
+     "goals": 6,
+     "assists": 10,
+     "points": 16,
+     "plusMinus": 5,
+     "pim": 0,
+     "team": "Colorado Eagles"
+    },
+    "last": {
+     "gamesPlayed": 9,
+     "goals": 2,
+     "assists": 4,
+     "points": 6,
+     "plusMinus": -1,
+     "pim": 2,
+     "team": "Colorado Eagles"
+    }
+   },
+   "nhl": {
+    "season": {
+     "gamesPlayed": 7,
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "plusMinus": 1,
+     "pim": 2,
+     "shots": 5,
+     "team": "Colorado Avalanche"
+    },
+    "last": {
+     "gamesPlayed": 56,
+     "goals": 6,
+     "assists": 7,
+     "points": 13,
+     "plusMinus": 2,
+     "pim": 8,
+     "shots": 62,
+     "team": "Colorado Avalanche"
+    },
+    "careerGp": 64,
+    "careerG": 6,
+    "careerP": 14
    }
   },
   {
@@ -5687,7 +5969,7 @@
    "from": "Hartford",
    "fromLeague": "AHL",
    "timesRecalled": 1,
-   "status": "down",
+   "status": "up",
    "sentDownOn": null,
    "events": [
     {
@@ -5803,16 +6085,11 @@
    "fromLeague": "AHL",
    "timesRecalled": 1,
    "status": "down",
-   "sentDownOn": "2026-11-29",
+   "sentDownOn": null,
    "events": [
     {
      "date": "2026-11-07",
      "type": "up",
-     "club": "Providence"
-    },
-    {
-     "date": "2026-11-29",
-     "type": "down",
      "club": "Providence"
     }
    ],
@@ -7960,13 +8237,13 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 14,
+     "gamesPlayed": 15,
      "goals": 2,
-     "assists": 2,
-     "points": 4,
-     "plusMinus": 1,
-     "pim": 9,
-     "shots": 14,
+     "assists": 3,
+     "points": 5,
+     "plusMinus": 2,
+     "pim": 11,
+     "shots": 18,
      "team": "Montr\u00e9al Canadiens"
     },
     "last": {
@@ -7979,9 +8256,9 @@
      "shots": 11,
      "team": "Montr\u00e9al Canadiens"
     },
-    "careerGp": 42,
+    "careerGp": 43,
     "careerG": 3,
-    "careerP": 6
+    "careerP": 7
    }
   },
   {
@@ -9446,6 +9723,80 @@
    }
   },
   {
+   "playerId": 8485400,
+   "name": "Roger McQueen",
+   "team": "ANA",
+   "position": "C",
+   "shoots": "R",
+   "birthDate": "2006-10-02",
+   "sweater": 95,
+   "draft": {
+    "year": 2025,
+    "teamAbbrev": "ANA",
+    "round": 1,
+    "overallPick": 10
+   },
+   "recalledOn": "2026-10-13",
+   "from": "San Diego",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "down",
+   "sentDownOn": "2026-11-29",
+   "events": [
+    {
+     "date": "2026-09-30",
+     "type": "down",
+     "club": "San Diego"
+    },
+    {
+     "date": "2026-10-13",
+     "type": "up",
+     "club": "San Diego"
+    },
+    {
+     "date": "2026-11-29",
+     "type": "down",
+     "club": "San Diego"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 4,
+     "goals": 3,
+     "assists": 0,
+     "points": 3,
+     "plusMinus": 2,
+     "pim": 2,
+     "team": "San Diego Gulls"
+    },
+    "last": {
+     "gamesPlayed": 7,
+     "goals": 1,
+     "assists": 2,
+     "points": 3,
+     "plusMinus": -2,
+     "pim": 6,
+     "team": "San Diego Gulls"
+    }
+   },
+   "nhl": {
+    "season": {
+     "gamesPlayed": 23,
+     "goals": 3,
+     "assists": 2,
+     "points": 5,
+     "plusMinus": -9,
+     "pim": 19,
+     "shots": 29,
+     "team": "Anaheim Ducks"
+    },
+    "last": null,
+    "careerGp": 23,
+    "careerG": 3,
+    "careerP": 5
+   }
+  },
+  {
    "playerId": 8478502,
    "name": "Dennis Gilbert",
    "team": "BUF",
@@ -9679,135 +10030,6 @@
     },
     "careerGp": 31,
     "careerG": 0,
-    "careerP": null
-   }
-  },
-  {
-   "playerId": 8485400,
-   "name": "Roger McQueen",
-   "team": "ANA",
-   "position": "C",
-   "shoots": "R",
-   "birthDate": "2006-10-02",
-   "sweater": 95,
-   "draft": {
-    "year": 2025,
-    "teamAbbrev": "ANA",
-    "round": 1,
-    "overallPick": 10
-   },
-   "recalledOn": "2026-10-13",
-   "from": "San Diego",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "up",
-   "sentDownOn": null,
-   "events": [
-    {
-     "date": "2026-09-30",
-     "type": "down",
-     "club": "San Diego"
-    },
-    {
-     "date": "2026-10-13",
-     "type": "up",
-     "club": "San Diego"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 4,
-     "goals": 3,
-     "assists": 0,
-     "points": 3,
-     "plusMinus": 2,
-     "pim": 2,
-     "team": "San Diego Gulls"
-    },
-    "last": {
-     "gamesPlayed": 7,
-     "goals": 1,
-     "assists": 2,
-     "points": 3,
-     "plusMinus": -2,
-     "pim": 6,
-     "team": "San Diego Gulls"
-    }
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 23,
-     "goals": 3,
-     "assists": 2,
-     "points": 5,
-     "plusMinus": -9,
-     "pim": 19,
-     "shots": 29,
-     "team": "Anaheim Ducks"
-    },
-    "last": null,
-    "careerGp": 23,
-    "careerG": 3,
-    "careerP": 5
-   }
-  },
-  {
-   "playerId": 8484865,
-   "name": "Colin Ralph",
-   "team": "STL",
-   "position": "D",
-   "shoots": "L",
-   "birthDate": "2005-10-04",
-   "sweater": 51,
-   "draft": {
-    "year": 2024,
-    "teamAbbrev": "STL",
-    "round": 2,
-    "overallPick": 48
-   },
-   "recalledOn": "2026-10-12",
-   "from": "Springfield",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "down",
-   "sentDownOn": "2026-10-13",
-   "events": [
-    {
-     "date": "2026-10-12",
-     "type": "up",
-     "club": "Springfield"
-    },
-    {
-     "date": "2026-10-13",
-     "type": "down",
-     "club": "Springfield"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 21,
-     "goals": 0,
-     "assists": 1,
-     "points": 1,
-     "plusMinus": 2,
-     "pim": 15,
-     "team": "Springfield Thunderbirds"
-    },
-    "last": {
-     "gamesPlayed": 6,
-     "goals": 0,
-     "assists": 2,
-     "points": 2,
-     "plusMinus": -2,
-     "pim": 0,
-     "team": "Springfield Thunderbirds"
-    }
-   },
-   "nhl": {
-    "season": null,
-    "last": null,
-    "careerGp": 0,
-    "careerG": null,
     "careerP": null
    }
   },
@@ -10088,16 +10310,11 @@
    "fromLeague": "AHL",
    "timesRecalled": 1,
    "status": "down",
-   "sentDownOn": "2026-11-29",
+   "sentDownOn": null,
    "events": [
     {
      "date": "2026-10-10",
      "type": "up",
-     "club": "Hartford"
-    },
-    {
-     "date": "2026-11-29",
-     "type": "down",
      "club": "Hartford"
     }
    ],
