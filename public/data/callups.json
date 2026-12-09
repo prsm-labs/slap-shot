@@ -1,13 +1,370 @@
 {
  "_meta": {
-  "generated": "2026-12-08 07:06",
+  "generated": "2026-12-09 17:43",
   "since": "2026-09-01",
   "season": 20262027,
-  "count": 171,
-  "up": 76,
+  "count": 176,
+  "up": 72,
   "source": "ESPN NHL transactions (recalls / assignments), NHL rosters + player landing (AHL / NHL lines). build_callups.py"
  },
  "players": [
+  {
+   "playerId": 8484464,
+   "name": "Noah Chadwick",
+   "team": "TOR",
+   "position": "D",
+   "shoots": "L",
+   "birthDate": "2005-05-10",
+   "sweater": 58,
+   "draft": {
+    "year": 2023,
+    "teamAbbrev": "TOR",
+    "round": 6,
+    "overallPick": 185
+   },
+   "recalledOn": "2026-12-08",
+   "from": "Toronto",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "up",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-12-08",
+     "type": "up",
+     "club": "Toronto"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 21,
+     "goals": 5,
+     "assists": 14,
+     "points": 19,
+     "plusMinus": 5,
+     "pim": 10,
+     "team": "Toronto Marlies"
+    },
+    "last": {
+     "gamesPlayed": 68,
+     "goals": 5,
+     "assists": 18,
+     "points": 23,
+     "plusMinus": -2,
+     "pim": 38,
+     "team": "Toronto Marlies"
+    }
+   },
+   "nhl": {
+    "season": null,
+    "last": null,
+    "careerGp": 0,
+    "careerG": null,
+    "careerP": null
+   }
+  },
+  {
+   "playerId": 8485467,
+   "name": "Luke Haymes",
+   "team": "TOR",
+   "position": "C",
+   "shoots": "L",
+   "birthDate": "2003-07-28",
+   "sweater": 37,
+   "draft": null,
+   "recalledOn": "2026-12-08",
+   "from": "Toronto",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "up",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-12-08",
+     "type": "up",
+     "club": "Toronto"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 17,
+     "goals": 7,
+     "assists": 12,
+     "points": 19,
+     "plusMinus": 3,
+     "pim": 17,
+     "team": "Toronto Marlies"
+    },
+    "last": {
+     "gamesPlayed": 66,
+     "goals": 17,
+     "assists": 16,
+     "points": 33,
+     "plusMinus": -3,
+     "pim": 22,
+     "team": "Toronto Marlies"
+    }
+   },
+   "nhl": {
+    "season": null,
+    "last": {
+     "gamesPlayed": 4,
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "plusMinus": -2,
+     "pim": 2,
+     "shots": 3,
+     "team": "Toronto Maple Leafs"
+    },
+    "careerGp": 4,
+    "careerG": 0,
+    "careerP": 1
+   }
+  },
+  {
+   "playerId": 8482194,
+   "name": "Ethan Edwards",
+   "team": "NJD",
+   "position": "D",
+   "shoots": "L",
+   "birthDate": "2002-06-06",
+   "sweater": 73,
+   "draft": {
+    "year": 2020,
+    "teamAbbrev": "NJD",
+    "round": 4,
+    "overallPick": 120
+   },
+   "recalledOn": "2026-12-08",
+   "from": "Utica",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "up",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-09-25",
+     "type": "down",
+     "club": "Utica"
+    },
+    {
+     "date": "2026-12-08",
+     "type": "up",
+     "club": "Utica"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 21,
+     "goals": 1,
+     "assists": 2,
+     "points": 3,
+     "plusMinus": 0,
+     "pim": 24,
+     "team": "Utica Comets"
+    },
+    "last": {
+     "gamesPlayed": 69,
+     "goals": 10,
+     "assists": 13,
+     "points": 23,
+     "plusMinus": -7,
+     "pim": 69,
+     "team": "Utica Comets"
+    }
+   },
+   "nhl": {
+    "season": null,
+    "last": null,
+    "careerGp": 0,
+    "careerG": null,
+    "careerP": null
+   }
+  },
+  {
+   "playerId": 8484834,
+   "name": "Ben Steeves",
+   "team": "NJD",
+   "position": "L",
+   "shoots": "L",
+   "birthDate": "2002-05-10",
+   "sweater": 68,
+   "draft": null,
+   "recalledOn": "2026-12-08",
+   "from": "Utica",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "up",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-09-25",
+     "type": "down",
+     "club": "Utica"
+    },
+    {
+     "date": "2026-12-08",
+     "type": "up",
+     "club": "Utica"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 21,
+     "goals": 5,
+     "assists": 8,
+     "points": 13,
+     "plusMinus": 2,
+     "pim": 30,
+     "team": "Utica Comets"
+    },
+    "last": {
+     "gamesPlayed": 72,
+     "goals": 23,
+     "assists": 22,
+     "points": 45,
+     "plusMinus": 3,
+     "pim": 100,
+     "team": "Charlotte Checkers"
+    }
+   },
+   "nhl": {
+    "season": null,
+    "last": null,
+    "careerGp": 0,
+    "careerG": null,
+    "careerP": null
+   }
+  },
+  {
+   "playerId": 8483397,
+   "name": "Marc McLaughlin",
+   "team": "NJD",
+   "position": "C",
+   "shoots": "R",
+   "birthDate": "1999-07-26",
+   "sweater": 21,
+   "draft": null,
+   "recalledOn": "2026-12-08",
+   "from": "Utica",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "down",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-12-08",
+     "type": "up",
+     "club": "Utica"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 21,
+     "goals": 4,
+     "assists": 2,
+     "points": 6,
+     "plusMinus": -2,
+     "pim": 14,
+     "team": "Utica Comets"
+    },
+    "last": {
+     "gamesPlayed": 23,
+     "goals": 6,
+     "assists": 8,
+     "points": 14,
+     "plusMinus": 4,
+     "pim": 6,
+     "team": "Utica Comets"
+    }
+   },
+   "nhl": {
+    "season": null,
+    "last": {
+     "gamesPlayed": 7,
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": -2,
+     "pim": 0,
+     "shots": 0,
+     "team": "New Jersey Devils"
+    },
+    "careerGp": 35,
+    "careerG": 6,
+    "careerP": 7
+   }
+  },
+  {
+   "playerId": 8484310,
+   "name": "Tristan Allard",
+   "team": "TBL",
+   "position": "L",
+   "shoots": "L",
+   "birthDate": "2002-06-23",
+   "sweater": 13,
+   "draft": null,
+   "recalledOn": "2026-12-07",
+   "from": "Syracuse",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "down",
+   "sentDownOn": "2026-12-08",
+   "events": [
+    {
+     "date": "2026-09-25",
+     "type": "down",
+     "club": "Syracuse"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "up",
+     "club": "Syracuse"
+    },
+    {
+     "date": "2026-12-08",
+     "type": "down",
+     "club": "Syracuse"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 18,
+     "goals": 2,
+     "assists": 2,
+     "points": 4,
+     "plusMinus": -3,
+     "pim": 49,
+     "team": "Syracuse Crunch"
+    },
+    "last": {
+     "gamesPlayed": 70,
+     "goals": 7,
+     "assists": 17,
+     "points": 24,
+     "plusMinus": -4,
+     "pim": 71,
+     "team": "Syracuse Crunch"
+    }
+   },
+   "nhl": {
+    "season": {
+     "gamesPlayed": 1,
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": -1,
+     "pim": 0,
+     "shots": 1,
+     "team": "Tampa Bay Lightning"
+    },
+    "last": null,
+    "careerGp": 1,
+    "careerG": 0,
+    "careerP": 0
+   }
+  },
   {
    "playerId": 8485385,
    "name": "Braeden Cootes",
@@ -74,70 +431,6 @@
      "team": "Vancouver Canucks"
     },
     "careerGp": 4,
-    "careerG": 0,
-    "careerP": 0
-   }
-  },
-  {
-   "playerId": 8484310,
-   "name": "Tristan Allard",
-   "team": "TBL",
-   "position": "L",
-   "shoots": "L",
-   "birthDate": "2002-06-23",
-   "sweater": 13,
-   "draft": null,
-   "recalledOn": "2026-12-07",
-   "from": "Syracuse",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "up",
-   "sentDownOn": null,
-   "events": [
-    {
-     "date": "2026-09-25",
-     "type": "down",
-     "club": "Syracuse"
-    },
-    {
-     "date": "2026-12-07",
-     "type": "up",
-     "club": "Syracuse"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 18,
-     "goals": 2,
-     "assists": 2,
-     "points": 4,
-     "plusMinus": -3,
-     "pim": 49,
-     "team": "Syracuse Crunch"
-    },
-    "last": {
-     "gamesPlayed": 70,
-     "goals": 7,
-     "assists": 17,
-     "points": 24,
-     "plusMinus": -4,
-     "pim": 71,
-     "team": "Syracuse Crunch"
-    }
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 1,
-     "goals": 0,
-     "assists": 0,
-     "points": 0,
-     "plusMinus": -1,
-     "pim": 0,
-     "shots": 1,
-     "team": "Tampa Bay Lightning"
-    },
-    "last": null,
-    "careerGp": 1,
     "careerG": 0,
     "careerP": 0
    }
@@ -301,8 +594,8 @@
    "ahl": {
     "season": {
      "gamesPlayed": 24,
-     "goals": 8,
-     "assists": 10,
+     "goals": 7,
+     "assists": 11,
      "points": 18,
      "plusMinus": 11,
      "pim": 8,
@@ -419,8 +712,8 @@
    "from": "Wilkes-Barre/Scranton",
    "fromLeague": "AHL",
    "timesRecalled": 3,
-   "status": "up",
-   "sentDownOn": null,
+   "status": "down",
+   "sentDownOn": "2026-12-09",
    "events": [
     {
      "date": "2026-09-25",
@@ -445,6 +738,16 @@
     {
      "date": "2026-12-04",
      "type": "up",
+     "club": "Wilkes-Barre/Scranton"
+    },
+    {
+     "date": "2026-12-08",
+     "type": "down",
+     "club": "Wilkes-Barre/Scranton"
+    },
+    {
+     "date": "2026-12-09",
+     "type": "down",
      "club": "Wilkes-Barre/Scranton"
     }
    ],
@@ -681,13 +984,13 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 1,
-     "goals": 0,
+     "gamesPlayed": 2,
+     "goals": 1,
      "assists": 0,
-     "points": 0,
-     "plusMinus": -2,
+     "points": 1,
+     "plusMinus": 1,
      "pim": 0,
-     "shots": 1,
+     "shots": 2,
      "team": "Calgary Flames"
     },
     "last": {
@@ -700,9 +1003,9 @@
      "shots": 1,
      "team": "Calgary Flames"
     },
-    "careerGp": 10,
-    "careerG": 0,
-    "careerP": 4
+    "careerGp": 11,
+    "careerG": 1,
+    "careerP": 5
    }
   },
   {
@@ -918,19 +1221,19 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 17,
-     "goals": 5,
+     "gamesPlayed": 18,
+     "goals": 6,
      "assists": 1,
-     "points": 6,
-     "plusMinus": -9,
+     "points": 7,
+     "plusMinus": -8,
      "pim": 2,
-     "shots": 24,
+     "shots": 26,
      "team": "Philadelphia Flyers"
     },
     "last": null,
-    "careerGp": 17,
-    "careerG": 5,
-    "careerP": 6
+    "careerGp": 18,
+    "careerG": 6,
+    "careerP": 7
    }
   },
   {
@@ -951,7 +1254,7 @@
    "from": "Hartford",
    "fromLeague": "AHL",
    "timesRecalled": 1,
-   "status": "down",
+   "status": "up",
    "sentDownOn": null,
    "events": [
     {
@@ -981,7 +1284,16 @@
     }
    },
    "nhl": {
-    "season": null,
+    "season": {
+     "gamesPlayed": 1,
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 0,
+     "shots": 1,
+     "team": "New York Rangers"
+    },
     "last": {
      "gamesPlayed": 4,
      "goals": 0,
@@ -992,9 +1304,97 @@
      "shots": 4,
      "team": "New York Rangers"
     },
-    "careerGp": 89,
+    "careerGp": 90,
     "careerG": 4,
     "careerP": 13
+   }
+  },
+  {
+   "playerId": 8483752,
+   "name": "Dominic James",
+   "team": "TBL",
+   "position": "C",
+   "shoots": "L",
+   "birthDate": "2002-07-03",
+   "sweater": 17,
+   "draft": {
+    "year": 2022,
+    "teamAbbrev": "CHI",
+    "round": 6,
+    "overallPick": 173
+   },
+   "recalledOn": "2026-12-02",
+   "from": "Syracuse",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "down",
+   "sentDownOn": "2026-12-08",
+   "events": [
+    {
+     "date": "2026-10-09",
+     "type": "down",
+     "club": "Syracuse"
+    },
+    {
+     "date": "2026-11-04",
+     "type": "down",
+     "club": "Syracuse"
+    },
+    {
+     "date": "2026-12-02",
+     "type": "up",
+     "club": "Syracuse"
+    },
+    {
+     "date": "2026-12-08",
+     "type": "down",
+     "club": "Syracuse"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 11,
+     "goals": 4,
+     "assists": 6,
+     "points": 10,
+     "plusMinus": 1,
+     "pim": 2,
+     "team": "Syracuse Crunch"
+    },
+    "last": {
+     "gamesPlayed": 4,
+     "goals": 3,
+     "assists": 2,
+     "points": 5,
+     "plusMinus": 3,
+     "pim": 0,
+     "team": "Syracuse Crunch"
+    }
+   },
+   "nhl": {
+    "season": {
+     "gamesPlayed": 9,
+     "goals": 0,
+     "assists": 2,
+     "points": 2,
+     "plusMinus": 0,
+     "pim": 4,
+     "shots": 12,
+     "team": "Tampa Bay Lightning"
+    },
+    "last": {
+     "gamesPlayed": 43,
+     "goals": 7,
+     "assists": 8,
+     "points": 15,
+     "plusMinus": 4,
+     "pim": 8,
+     "shots": 56,
+     "team": "Tampa Bay Lightning"
+    },
+    "careerGp": 52,
+    "careerG": 7,
+    "careerP": 17
    }
   },
   {
@@ -1092,89 +1492,6 @@
    }
   },
   {
-   "playerId": 8483752,
-   "name": "Dominic James",
-   "team": "TBL",
-   "position": "C",
-   "shoots": "L",
-   "birthDate": "2002-07-03",
-   "sweater": 17,
-   "draft": {
-    "year": 2022,
-    "teamAbbrev": "CHI",
-    "round": 6,
-    "overallPick": 173
-   },
-   "recalledOn": "2026-12-02",
-   "from": "Syracuse",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "up",
-   "sentDownOn": null,
-   "events": [
-    {
-     "date": "2026-10-09",
-     "type": "down",
-     "club": "Syracuse"
-    },
-    {
-     "date": "2026-11-04",
-     "type": "down",
-     "club": "Syracuse"
-    },
-    {
-     "date": "2026-12-02",
-     "type": "up",
-     "club": "Syracuse"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 11,
-     "goals": 4,
-     "assists": 6,
-     "points": 10,
-     "plusMinus": 1,
-     "pim": 2,
-     "team": "Syracuse Crunch"
-    },
-    "last": {
-     "gamesPlayed": 4,
-     "goals": 3,
-     "assists": 2,
-     "points": 5,
-     "plusMinus": 3,
-     "pim": 0,
-     "team": "Syracuse Crunch"
-    }
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 9,
-     "goals": 0,
-     "assists": 2,
-     "points": 2,
-     "plusMinus": 0,
-     "pim": 4,
-     "shots": 12,
-     "team": "Tampa Bay Lightning"
-    },
-    "last": {
-     "gamesPlayed": 43,
-     "goals": 7,
-     "assists": 8,
-     "points": 15,
-     "plusMinus": 4,
-     "pim": 8,
-     "shots": 56,
-     "team": "Tampa Bay Lightning"
-    },
-    "careerGp": 52,
-    "careerG": 7,
-    "careerP": 17
-   }
-  },
-  {
    "playerId": 8484177,
    "name": "Lenni Hameenaho",
    "team": "NJD",
@@ -1255,6 +1572,202 @@
     "careerGp": 40,
     "careerG": 4,
     "careerP": 14
+   }
+  },
+  {
+   "playerId": 8475752,
+   "name": "Tyler Pitlick",
+   "team": "MIN",
+   "position": "C",
+   "shoots": "R",
+   "birthDate": "1991-11-01",
+   "sweater": 19,
+   "draft": {
+    "year": 2010,
+    "teamAbbrev": "EDM",
+    "round": 2,
+    "overallPick": 31
+   },
+   "recalledOn": "2026-11-30",
+   "from": "Iowa",
+   "fromLeague": "AHL",
+   "timesRecalled": 4,
+   "status": "down",
+   "sentDownOn": "2026-12-09",
+   "events": [
+    {
+     "date": "2026-10-07",
+     "type": "up",
+     "club": "Iowa"
+    },
+    {
+     "date": "2026-10-09",
+     "type": "down",
+     "club": "Iowa"
+    },
+    {
+     "date": "2026-10-12",
+     "type": "up",
+     "club": "Iowa"
+    },
+    {
+     "date": "2026-11-19",
+     "type": "up",
+     "club": "Iowa"
+    },
+    {
+     "date": "2026-11-20",
+     "type": "down",
+     "club": "Iowa"
+    },
+    {
+     "date": "2026-11-30",
+     "type": "up",
+     "club": "Iowa"
+    },
+    {
+     "date": "2026-12-08",
+     "type": "down",
+     "club": "Iowa"
+    },
+    {
+     "date": "2026-12-09",
+     "type": "down",
+     "club": "Iowa"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 10,
+     "goals": 2,
+     "assists": 6,
+     "points": 8,
+     "plusMinus": 6,
+     "pim": 6,
+     "team": "Iowa Wild"
+    },
+    "last": {
+     "gamesPlayed": 20,
+     "goals": 10,
+     "assists": 5,
+     "points": 15,
+     "plusMinus": -6,
+     "pim": 0,
+     "team": "Iowa Wild"
+    }
+   },
+   "nhl": {
+    "season": {
+     "gamesPlayed": 14,
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 4,
+     "shots": 12,
+     "team": "Minnesota Wild"
+    },
+    "last": {
+     "gamesPlayed": 32,
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "plusMinus": -4,
+     "pim": 24,
+     "shots": 26,
+     "team": "Minnesota Wild"
+    },
+    "careerGp": 466,
+    "careerG": 58,
+    "careerP": 111
+   }
+  },
+  {
+   "playerId": 8483497,
+   "name": "Jani Nyman",
+   "team": "SEA",
+   "position": "R",
+   "shoots": "L",
+   "birthDate": "2004-07-30",
+   "sweater": 38,
+   "draft": {
+    "year": 2022,
+    "teamAbbrev": "SEA",
+    "round": 2,
+    "overallPick": 49
+   },
+   "recalledOn": "2026-11-30",
+   "from": "Coachella Valley",
+   "fromLeague": "AHL",
+   "timesRecalled": 2,
+   "status": "down",
+   "sentDownOn": "2026-12-08",
+   "events": [
+    {
+     "date": "2026-10-24",
+     "type": "up",
+     "club": "Coachella Valley"
+    },
+    {
+     "date": "2026-11-19",
+     "type": "down",
+     "club": "Coachella Valley"
+    },
+    {
+     "date": "2026-11-30",
+     "type": "up",
+     "club": "Coachella Valley"
+    },
+    {
+     "date": "2026-12-08",
+     "type": "down",
+     "club": "Coachella Valley"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 15,
+     "goals": 13,
+     "assists": 3,
+     "points": 16,
+     "plusMinus": 9,
+     "pim": 16,
+     "team": "Coachella Valley Firebirds"
+    },
+    "last": {
+     "gamesPlayed": 39,
+     "goals": 21,
+     "assists": 12,
+     "points": 33,
+     "plusMinus": 19,
+     "pim": 33,
+     "team": "Coachella Valley Firebirds"
+    }
+   },
+   "nhl": {
+    "season": {
+     "gamesPlayed": 6,
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 0,
+     "shots": 8,
+     "team": "Seattle Kraken"
+    },
+    "last": {
+     "gamesPlayed": 28,
+     "goals": 4,
+     "assists": 3,
+     "points": 7,
+     "plusMinus": -5,
+     "pim": 6,
+     "shots": 33,
+     "team": "Seattle Kraken"
+    },
+    "careerGp": 46,
+    "careerG": 7,
+    "careerP": 13
    }
   },
   {
@@ -1385,200 +1898,19 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 4,
+     "gamesPlayed": 5,
      "goals": 0,
      "assists": 2,
      "points": 2,
-     "plusMinus": 4,
+     "plusMinus": 5,
      "pim": 0,
-     "shots": 2,
+     "shots": 3,
      "team": "Seattle Kraken"
     },
     "last": null,
-    "careerGp": 4,
+    "careerGp": 5,
     "careerG": 0,
     "careerP": 2
-   }
-  },
-  {
-   "playerId": 8483497,
-   "name": "Jani Nyman",
-   "team": "SEA",
-   "position": "R",
-   "shoots": "L",
-   "birthDate": "2004-07-30",
-   "sweater": 38,
-   "draft": {
-    "year": 2022,
-    "teamAbbrev": "SEA",
-    "round": 2,
-    "overallPick": 49
-   },
-   "recalledOn": "2026-11-30",
-   "from": "Coachella Valley",
-   "fromLeague": "AHL",
-   "timesRecalled": 2,
-   "status": "up",
-   "sentDownOn": null,
-   "events": [
-    {
-     "date": "2026-10-24",
-     "type": "up",
-     "club": "Coachella Valley"
-    },
-    {
-     "date": "2026-11-19",
-     "type": "down",
-     "club": "Coachella Valley"
-    },
-    {
-     "date": "2026-11-30",
-     "type": "up",
-     "club": "Coachella Valley"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 14,
-     "goals": 11,
-     "assists": 3,
-     "points": 14,
-     "plusMinus": 8,
-     "pim": 16,
-     "team": "Coachella Valley Firebirds"
-    },
-    "last": {
-     "gamesPlayed": 39,
-     "goals": 21,
-     "assists": 12,
-     "points": 33,
-     "plusMinus": 19,
-     "pim": 33,
-     "team": "Coachella Valley Firebirds"
-    }
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 6,
-     "goals": 0,
-     "assists": 0,
-     "points": 0,
-     "plusMinus": 0,
-     "pim": 0,
-     "shots": 8,
-     "team": "Seattle Kraken"
-    },
-    "last": {
-     "gamesPlayed": 28,
-     "goals": 4,
-     "assists": 3,
-     "points": 7,
-     "plusMinus": -5,
-     "pim": 6,
-     "shots": 33,
-     "team": "Seattle Kraken"
-    },
-    "careerGp": 46,
-    "careerG": 7,
-    "careerP": 13
-   }
-  },
-  {
-   "playerId": 8475752,
-   "name": "Tyler Pitlick",
-   "team": "MIN",
-   "position": "C",
-   "shoots": "R",
-   "birthDate": "1991-11-01",
-   "sweater": 19,
-   "draft": {
-    "year": 2010,
-    "teamAbbrev": "EDM",
-    "round": 2,
-    "overallPick": 31
-   },
-   "recalledOn": "2026-11-30",
-   "from": "Iowa",
-   "fromLeague": "AHL",
-   "timesRecalled": 4,
-   "status": "up",
-   "sentDownOn": null,
-   "events": [
-    {
-     "date": "2026-10-07",
-     "type": "up",
-     "club": "Iowa"
-    },
-    {
-     "date": "2026-10-09",
-     "type": "down",
-     "club": "Iowa"
-    },
-    {
-     "date": "2026-10-12",
-     "type": "up",
-     "club": "Iowa"
-    },
-    {
-     "date": "2026-11-19",
-     "type": "up",
-     "club": "Iowa"
-    },
-    {
-     "date": "2026-11-20",
-     "type": "down",
-     "club": "Iowa"
-    },
-    {
-     "date": "2026-11-30",
-     "type": "up",
-     "club": "Iowa"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 10,
-     "goals": 2,
-     "assists": 6,
-     "points": 8,
-     "plusMinus": 6,
-     "pim": 6,
-     "team": "Iowa Wild"
-    },
-    "last": {
-     "gamesPlayed": 20,
-     "goals": 10,
-     "assists": 5,
-     "points": 15,
-     "plusMinus": -6,
-     "pim": 0,
-     "team": "Iowa Wild"
-    }
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 13,
-     "goals": 0,
-     "assists": 0,
-     "points": 0,
-     "plusMinus": 0,
-     "pim": 4,
-     "shots": 11,
-     "team": "Minnesota Wild"
-    },
-    "last": {
-     "gamesPlayed": 32,
-     "goals": 2,
-     "assists": 0,
-     "points": 2,
-     "plusMinus": -4,
-     "pim": 24,
-     "shots": 26,
-     "team": "Minnesota Wild"
-    },
-    "careerGp": 465,
-    "careerG": 58,
-    "careerP": 111
    }
   },
   {
@@ -2016,22 +2348,22 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 1,
+     "gamesPlayed": 2,
      "goals": 0,
      "assists": 0,
      "pim": 0,
      "wins": 1,
-     "losses": 0,
+     "losses": 1,
      "otLosses": 0,
      "shutouts": 0,
-     "goalsAgainst": 1,
-     "shotsAgainst": 28,
+     "goalsAgainst": 5,
+     "shotsAgainst": 44,
      "team": "Colorado Avalanche",
-     "savePct": 0.964,
-     "gaa": 0.92
+     "savePct": 0.886,
+     "gaa": 2.41
     },
     "last": null,
-    "careerGp": 1,
+    "careerGp": 2,
     "careerG": 0,
     "careerP": null
    }
@@ -2134,7 +2466,7 @@
    "from": "Hartford",
    "fromLeague": "AHL",
    "timesRecalled": 2,
-   "status": "up",
+   "status": "down",
    "sentDownOn": null,
    "events": [
     {
@@ -2230,19 +2562,19 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 1,
-     "goals": 0,
+     "gamesPlayed": 2,
+     "goals": 1,
      "assists": 0,
-     "points": 0,
+     "points": 1,
      "plusMinus": 0,
      "pim": 0,
-     "shots": 1,
+     "shots": 2,
      "team": "Edmonton Oilers"
     },
     "last": null,
-    "careerGp": 1,
-    "careerG": 0,
-    "careerP": 0
+    "careerGp": 2,
+    "careerG": 1,
+    "careerP": 1
    }
   },
   {
@@ -2307,6 +2639,89 @@
     "careerGp": 255,
     "careerG": 14,
     "careerP": 56
+   }
+  },
+  {
+   "playerId": 8483455,
+   "name": "Isaac Howard",
+   "team": "EDM",
+   "position": "L",
+   "shoots": "L",
+   "birthDate": "2004-03-30",
+   "sweater": 53,
+   "draft": {
+    "year": 2022,
+    "teamAbbrev": "TBL",
+    "round": 1,
+    "overallPick": 31
+   },
+   "recalledOn": "2026-11-28",
+   "from": "Bakersfield",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "down",
+   "sentDownOn": "2026-12-09",
+   "events": [
+    {
+     "date": "2026-11-28",
+     "type": "up",
+     "club": "Bakersfield"
+    },
+    {
+     "date": "2026-12-08",
+     "type": "down",
+     "club": "Bakersfield"
+    },
+    {
+     "date": "2026-12-09",
+     "type": "down",
+     "club": "Bakersfield"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 4,
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "plusMinus": -3,
+     "pim": 2,
+     "team": "Bakersfield Condors"
+    },
+    "last": {
+     "gamesPlayed": 47,
+     "goals": 24,
+     "assists": 26,
+     "points": 50,
+     "plusMinus": -3,
+     "pim": 12,
+     "team": "Bakersfield Condors"
+    }
+   },
+   "nhl": {
+    "season": {
+     "gamesPlayed": 16,
+     "goals": 1,
+     "assists": 2,
+     "points": 3,
+     "plusMinus": -1,
+     "pim": 2,
+     "shots": 17,
+     "team": "Edmonton Oilers"
+    },
+    "last": {
+     "gamesPlayed": 29,
+     "goals": 2,
+     "assists": 3,
+     "points": 5,
+     "plusMinus": -6,
+     "pim": 12,
+     "shots": 36,
+     "team": "Edmonton Oilers"
+    },
+    "careerGp": 45,
+    "careerG": 3,
+    "careerP": 8
    }
   },
   {
@@ -2435,19 +2850,19 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 2,
+     "gamesPlayed": 3,
      "goals": 0,
      "assists": 1,
      "pim": 0,
      "wins": 2,
      "losses": 0,
-     "otLosses": 0,
+     "otLosses": 1,
      "shutouts": 0,
-     "goalsAgainst": 6,
-     "shotsAgainst": 61,
+     "goalsAgainst": 11,
+     "shotsAgainst": 100,
      "team": "Seattle Kraken",
-     "savePct": 0.902,
-     "gaa": 3.33
+     "savePct": 0.89,
+     "gaa": 3.84
     },
     "last": {
      "gamesPlayed": 3,
@@ -2464,7 +2879,7 @@
      "savePct": 0.89,
      "gaa": 3.04
     },
-    "careerGp": 6,
+    "careerGp": 7,
     "careerG": 0,
     "careerP": null
    }
@@ -2673,79 +3088,6 @@
    }
   },
   {
-   "playerId": 8483455,
-   "name": "Isaac Howard",
-   "team": "EDM",
-   "position": "L",
-   "shoots": "L",
-   "birthDate": "2004-03-30",
-   "sweater": 53,
-   "draft": {
-    "year": 2022,
-    "teamAbbrev": "TBL",
-    "round": 1,
-    "overallPick": 31
-   },
-   "recalledOn": "2026-11-28",
-   "from": "Bakersfield",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "up",
-   "sentDownOn": null,
-   "events": [
-    {
-     "date": "2026-11-28",
-     "type": "up",
-     "club": "Bakersfield"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 4,
-     "goals": 2,
-     "assists": 0,
-     "points": 2,
-     "plusMinus": -3,
-     "pim": 2,
-     "team": "Bakersfield Condors"
-    },
-    "last": {
-     "gamesPlayed": 47,
-     "goals": 24,
-     "assists": 26,
-     "points": 50,
-     "plusMinus": -3,
-     "pim": 12,
-     "team": "Bakersfield Condors"
-    }
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 16,
-     "goals": 1,
-     "assists": 2,
-     "points": 3,
-     "plusMinus": -1,
-     "pim": 2,
-     "shots": 17,
-     "team": "Edmonton Oilers"
-    },
-    "last": {
-     "gamesPlayed": 29,
-     "goals": 2,
-     "assists": 3,
-     "points": 5,
-     "plusMinus": -6,
-     "pim": 12,
-     "shots": 36,
-     "team": "Edmonton Oilers"
-    },
-    "careerGp": 45,
-    "careerG": 3,
-    "careerP": 8
-   }
-  },
-  {
    "playerId": 8483532,
    "name": "Clay Stevenson",
    "team": "WSH",
@@ -2948,19 +3290,19 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 6,
-     "goals": 0,
-     "assists": 0,
-     "points": 0,
-     "plusMinus": 1,
+     "gamesPlayed": 7,
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "plusMinus": 4,
      "pim": 2,
-     "shots": 5,
+     "shots": 8,
      "team": "Pittsburgh Penguins"
     },
     "last": null,
-    "careerGp": 6,
-    "careerG": 0,
-    "careerP": 0
+    "careerGp": 7,
+    "careerG": 2,
+    "careerP": 3
    }
   },
   {
@@ -3145,7 +3487,7 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 3,
+     "gamesPlayed": 4,
      "goals": 0,
      "assists": 0,
      "points": 0,
@@ -3164,24 +3506,24 @@
      "shots": 47,
      "team": "Chicago Blackhawks"
     },
-    "careerGp": 105,
+    "careerGp": 106,
     "careerG": 6,
     "careerP": 17
    }
   },
   {
-   "playerId": 8482953,
-   "name": "Taylor Makar",
+   "playerId": 8480069,
+   "name": "Cale Makar",
    "team": "COL",
-   "position": "L",
-   "shoots": "L",
-   "birthDate": "2001-03-13",
-   "sweater": 16,
+   "position": "D",
+   "shoots": "R",
+   "birthDate": "1998-10-30",
+   "sweater": 8,
    "draft": {
-    "year": 2021,
+    "year": 2017,
     "teamAbbrev": "COL",
-    "round": 7,
-    "overallPick": 220
+    "round": 1,
+    "overallPick": 4
    },
    "recalledOn": "2026-11-26",
    "from": "Colorado",
@@ -3207,49 +3549,33 @@
     }
    ],
    "ahl": {
-    "season": {
-     "gamesPlayed": 19,
-     "goals": 6,
-     "assists": 5,
-     "points": 11,
-     "plusMinus": 2,
-     "pim": 35,
-     "team": "Colorado Eagles"
-    },
-    "last": {
-     "gamesPlayed": 52,
-     "goals": 14,
-     "assists": 10,
-     "points": 24,
-     "plusMinus": 12,
-     "pim": 56,
-     "team": "Colorado Eagles"
-    }
+    "season": null,
+    "last": null
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 8,
-     "goals": 0,
-     "assists": 0,
-     "points": 0,
-     "plusMinus": 1,
+     "gamesPlayed": 27,
+     "goals": 7,
+     "assists": 24,
+     "points": 31,
+     "plusMinus": 7,
      "pim": 2,
-     "shots": 5,
+     "shots": 81,
      "team": "Colorado Avalanche"
     },
     "last": {
-     "gamesPlayed": 12,
-     "goals": 0,
-     "assists": 0,
-     "points": 0,
-     "plusMinus": 0,
-     "pim": 4,
-     "shots": 7,
+     "gamesPlayed": 75,
+     "goals": 20,
+     "assists": 59,
+     "points": 79,
+     "plusMinus": 32,
+     "pim": 24,
+     "shots": 199,
      "team": "Colorado Avalanche"
     },
-    "careerGp": 20,
-    "careerG": 0,
-    "careerP": 0
+    "careerGp": 497,
+    "careerG": 143,
+    "careerP": 538
    }
   },
   {
@@ -3296,11 +3622,11 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 20,
-     "goals": 13,
-     "assists": 5,
-     "points": 18,
-     "plusMinus": 3,
+     "gamesPlayed": 21,
+     "goals": 15,
+     "assists": 6,
+     "points": 21,
+     "plusMinus": 5,
      "pim": 10,
      "team": "Calgary Wranglers"
     },
@@ -3627,7 +3953,7 @@
    "from": "Colorado",
    "fromLeague": "AHL",
    "timesRecalled": 2,
-   "status": "up",
+   "status": "down",
    "sentDownOn": null,
    "events": [
     {
@@ -3663,17 +3989,17 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 8,
+     "gamesPlayed": 9,
      "goals": 1,
      "assists": 1,
      "points": 2,
      "plusMinus": -1,
      "pim": 6,
-     "shots": 5,
+     "shots": 6,
      "team": "Colorado Avalanche"
     },
     "last": null,
-    "careerGp": 31,
+    "careerGp": 32,
     "careerG": 1,
     "careerP": 5
    }
@@ -3890,13 +4216,13 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 7,
+     "gamesPlayed": 8,
      "goals": 0,
      "assists": 1,
      "points": 1,
      "plusMinus": -1,
-     "pim": 0,
-     "shots": 6,
+     "pim": 2,
+     "shots": 7,
      "team": "Montr\u00e9al Canadiens"
     },
     "last": {
@@ -3909,7 +4235,7 @@
      "shots": 3,
      "team": "Montr\u00e9al Canadiens"
     },
-    "careerGp": 9,
+    "careerGp": 10,
     "careerG": 0,
     "careerP": 2
    }
@@ -3943,12 +4269,12 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 25,
+     "gamesPlayed": 26,
      "goals": 4,
      "assists": 4,
      "points": 8,
-     "plusMinus": 0,
-     "pim": 8,
+     "plusMinus": -2,
+     "pim": 15,
      "team": "Calgary Wranglers"
     },
     "last": {
@@ -4236,12 +4562,12 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 18,
-     "goals": 6,
+     "gamesPlayed": 19,
+     "goals": 7,
      "assists": 7,
-     "points": 13,
-     "plusMinus": -13,
-     "pim": 14,
+     "points": 14,
+     "plusMinus": -14,
+     "pim": 16,
      "team": "Rockford IceHogs"
     },
     "last": {
@@ -4917,17 +5243,17 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 9,
+     "gamesPlayed": 10,
      "goals": 4,
      "assists": 6,
      "points": 10,
      "plusMinus": 4,
      "pim": 2,
-     "shots": 18,
+     "shots": 21,
      "team": "Anaheim Ducks"
     },
     "last": null,
-    "careerGp": 9,
+    "careerGp": 10,
     "careerG": 4,
     "careerP": 10
    }
@@ -5155,7 +5481,7 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 11,
+     "gamesPlayed": 12,
      "goals": 0,
      "assists": 0,
      "points": 0,
@@ -5174,7 +5500,7 @@
      "shots": 4,
      "team": "Toronto Maple Leafs"
     },
-    "careerGp": 134,
+    "careerGp": 135,
     "careerG": 5,
     "careerP": 25
    }
@@ -5332,6 +5658,84 @@
    }
   },
   {
+   "playerId": 8481609,
+   "name": "Vladislav Kolyachonok",
+   "team": "NJD",
+   "position": "D",
+   "shoots": "L",
+   "birthDate": "2001-05-26",
+   "sweater": 18,
+   "draft": {
+    "year": 2019,
+    "teamAbbrev": "FLA",
+    "round": 2,
+    "overallPick": 52
+   },
+   "recalledOn": "2026-11-12",
+   "from": "Utica",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "down",
+   "sentDownOn": "2026-12-08",
+   "events": [
+    {
+     "date": "2026-11-12",
+     "type": "up",
+     "club": "Utica"
+    },
+    {
+     "date": "2026-12-08",
+     "type": "down",
+     "club": "Utica"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 12,
+     "goals": 0,
+     "assists": 3,
+     "points": 3,
+     "plusMinus": 2,
+     "pim": 6,
+     "team": "Utica Comets"
+    },
+    "last": {
+     "gamesPlayed": 34,
+     "goals": 1,
+     "assists": 8,
+     "points": 9,
+     "plusMinus": 2,
+     "pim": 14,
+     "team": "Texas Stars"
+    }
+   },
+   "nhl": {
+    "season": {
+     "gamesPlayed": 2,
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "plusMinus": 1,
+     "pim": 0,
+     "shots": 2,
+     "team": "New Jersey Devils"
+    },
+    "last": {
+     "gamesPlayed": 13,
+     "goals": 1,
+     "assists": 2,
+     "points": 3,
+     "plusMinus": 2,
+     "pim": 4,
+     "shots": 12,
+     "team": "Dallas Stars / Boston Bruins"
+    },
+    "careerGp": 89,
+    "careerG": 6,
+    "careerP": 18
+   }
+  },
+  {
    "playerId": 8482153,
    "name": "Brendan Brisson",
    "team": "TOR",
@@ -5398,79 +5802,6 @@
     "careerGp": 27,
     "careerG": 2,
     "careerP": 9
-   }
-  },
-  {
-   "playerId": 8481609,
-   "name": "Vladislav Kolyachonok",
-   "team": "NJD",
-   "position": "D",
-   "shoots": "L",
-   "birthDate": "2001-05-26",
-   "sweater": 18,
-   "draft": {
-    "year": 2019,
-    "teamAbbrev": "FLA",
-    "round": 2,
-    "overallPick": 52
-   },
-   "recalledOn": "2026-11-12",
-   "from": "Utica",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "down",
-   "sentDownOn": null,
-   "events": [
-    {
-     "date": "2026-11-12",
-     "type": "up",
-     "club": "Utica"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 12,
-     "goals": 0,
-     "assists": 3,
-     "points": 3,
-     "plusMinus": 2,
-     "pim": 6,
-     "team": "Utica Comets"
-    },
-    "last": {
-     "gamesPlayed": 34,
-     "goals": 1,
-     "assists": 8,
-     "points": 9,
-     "plusMinus": 2,
-     "pim": 14,
-     "team": "Texas Stars"
-    }
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 2,
-     "goals": 1,
-     "assists": 0,
-     "points": 1,
-     "plusMinus": 1,
-     "pim": 0,
-     "shots": 2,
-     "team": "New Jersey Devils"
-    },
-    "last": {
-     "gamesPlayed": 13,
-     "goals": 1,
-     "assists": 2,
-     "points": 3,
-     "plusMinus": 2,
-     "pim": 4,
-     "shots": 12,
-     "team": "Dallas Stars / Boston Bruins"
-    },
-    "careerGp": 89,
-    "careerG": 6,
-    "careerP": 18
    }
   },
   {
@@ -6042,19 +6373,19 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 4,
+     "gamesPlayed": 5,
      "goals": 0,
-     "assists": 0,
+     "assists": 1,
      "pim": 0,
      "wins": 2,
-     "losses": 1,
+     "losses": 2,
      "otLosses": 0,
      "shutouts": 0,
-     "goalsAgainst": 8,
-     "shotsAgainst": 101,
+     "goalsAgainst": 9,
+     "shotsAgainst": 113,
      "team": "Chicago Blackhawks",
-     "savePct": 0.921,
-     "gaa": 2.3
+     "savePct": 0.92,
+     "gaa": 2.15
     },
     "last": {
      "gamesPlayed": 3,
@@ -6071,7 +6402,7 @@
      "savePct": 0.918,
      "gaa": 2.31
     },
-    "careerGp": 9,
+    "careerGp": 10,
     "careerG": 0,
     "careerP": null
    }
@@ -6144,11 +6475,11 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 22,
+     "gamesPlayed": 23,
      "goals": 12,
-     "assists": 8,
-     "points": 20,
-     "plusMinus": 0,
+     "assists": 10,
+     "points": 22,
+     "plusMinus": 2,
      "pim": 12,
      "team": "Charlotte Checkers"
     },
@@ -6384,12 +6715,12 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 14,
+     "gamesPlayed": 15,
      "goals": 3,
-     "assists": 3,
-     "points": 6,
+     "assists": 4,
+     "points": 7,
      "plusMinus": 2,
-     "pim": 2,
+     "pim": 4,
      "shots": 20,
      "team": "Pittsburgh Penguins"
     },
@@ -6403,9 +6734,9 @@
      "shots": 37,
      "team": "Pittsburgh Penguins"
     },
-    "careerGp": 46,
+    "careerGp": 47,
     "careerG": 7,
-    "careerP": 15
+    "careerP": 16
    }
   },
   {
@@ -6649,7 +6980,7 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 13,
+     "gamesPlayed": 14,
      "goals": 2,
      "assists": 9,
      "points": 11,
@@ -6668,7 +6999,7 @@
      "shots": 81,
      "team": "St. Louis Blues"
     },
-    "careerGp": 88,
+    "careerGp": 89,
     "careerG": 9,
     "careerP": 29
    }
@@ -7201,13 +7532,13 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 6,
+     "gamesPlayed": 7,
      "goals": 0,
      "assists": 0,
      "points": 0,
-     "plusMinus": 2,
+     "plusMinus": 0,
      "pim": 6,
-     "shots": 2,
+     "shots": 3,
      "team": "New York Rangers"
     },
     "last": {
@@ -7220,7 +7551,7 @@
      "shots": 79,
      "team": "New York Rangers"
     },
-    "careerGp": 80,
+    "careerGp": 81,
     "careerG": 6,
     "careerP": 18
    }
@@ -8274,13 +8605,13 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 15,
+     "gamesPlayed": 16,
      "goals": 0,
-     "assists": 2,
-     "points": 2,
-     "plusMinus": -3,
-     "pim": 6,
-     "shots": 22,
+     "assists": 3,
+     "points": 3,
+     "plusMinus": -2,
+     "pim": 8,
+     "shots": 23,
      "team": "Winnipeg Jets"
     },
     "last": {
@@ -8293,9 +8624,9 @@
      "shots": 37,
      "team": "Winnipeg Jets"
     },
-    "careerGp": 47,
+    "careerGp": 48,
     "careerG": 1,
-    "careerP": 7
+    "careerP": 8
    }
   },
   {
@@ -8634,7 +8965,7 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 16,
+     "gamesPlayed": 17,
      "goals": 2,
      "assists": 3,
      "points": 5,
@@ -8653,7 +8984,7 @@
      "shots": 11,
      "team": "Montr\u00e9al Canadiens"
     },
-    "careerGp": 44,
+    "careerGp": 45,
     "careerG": 3,
     "careerP": 7
    }
@@ -8927,16 +9258,16 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 10,
-     "wins": 6,
+     "gamesPlayed": 11,
+     "wins": 7,
      "losses": 3,
      "otLosses": 1,
      "shutouts": 1,
-     "goalsAgainst": 23,
-     "shotsAgainst": 277,
+     "goalsAgainst": 24,
+     "shotsAgainst": 306,
      "team": "Charlotte Checkers",
-     "savePct": 0.917,
-     "gaa": 2.3
+     "savePct": 0.922,
+     "gaa": 2.18
     },
     "last": {
      "gamesPlayed": 42,
@@ -9074,7 +9405,7 @@
    "from": "Charlotte",
    "fromLeague": "AHL",
    "timesRecalled": 1,
-   "status": "up",
+   "status": "down",
    "sentDownOn": null,
    "events": [
     {
@@ -9085,7 +9416,7 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 8,
+     "gamesPlayed": 9,
      "goals": 1,
      "assists": 5,
      "points": 6,
@@ -9223,11 +9554,11 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 13,
+     "gamesPlayed": 14,
      "goals": 1,
      "assists": 2,
      "points": 3,
-     "plusMinus": -1,
+     "plusMinus": -2,
      "pim": 8,
      "team": "Wilkes-Barre/Scranton Penguins"
     },
@@ -9385,9 +9716,9 @@
    "ahl": {
     "season": {
      "gamesPlayed": 24,
-     "goals": 5,
+     "goals": 4,
      "assists": 5,
-     "points": 10,
+     "points": 9,
      "plusMinus": -6,
      "pim": 16,
      "team": "Iowa Wild"
@@ -9468,13 +9799,13 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 8,
-     "goals": 0,
+     "gamesPlayed": 9,
+     "goals": 1,
      "assists": 3,
-     "points": 3,
-     "plusMinus": -1,
+     "points": 4,
+     "plusMinus": 0,
      "pim": 0,
-     "shots": 6,
+     "shots": 8,
      "team": "St. Louis Blues"
     },
     "last": {
@@ -9487,9 +9818,9 @@
      "shots": 31,
      "team": "St. Louis Blues"
     },
-    "careerGp": 40,
-    "careerG": 3,
-    "careerP": 13
+    "careerGp": 41,
+    "careerG": 4,
+    "careerP": 14
    }
   },
   {
@@ -9799,11 +10130,11 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 24,
+     "gamesPlayed": 25,
      "goals": 6,
-     "assists": 7,
-     "points": 13,
-     "plusMinus": 3,
+     "assists": 8,
+     "points": 14,
+     "plusMinus": 2,
      "pim": 20,
      "team": "Coachella Valley Firebirds"
     },
@@ -9866,12 +10197,12 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 13,
+     "gamesPlayed": 14,
      "goals": 0,
      "assists": 3,
      "points": 3,
      "plusMinus": 1,
-     "pim": 2,
+     "pim": 4,
      "shots": 5,
      "team": "New York Rangers"
     },
@@ -9885,7 +10216,7 @@
      "shots": 53,
      "team": "New York Rangers"
     },
-    "careerGp": 386,
+    "careerGp": 387,
     "careerG": 52,
     "careerP": 122
    }
@@ -10065,11 +10396,21 @@
    "fromLeague": "AHL",
    "timesRecalled": 1,
    "status": "down",
-   "sentDownOn": null,
+   "sentDownOn": "2026-12-09",
    "events": [
     {
      "date": "2026-10-14",
      "type": "up",
+     "club": "Hartford"
+    },
+    {
+     "date": "2026-12-08",
+     "type": "down",
+     "club": "Hartford"
+    },
+    {
+     "date": "2026-12-09",
+     "type": "down",
      "club": "Hartford"
     }
    ],
@@ -10655,11 +10996,11 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 24,
+     "gamesPlayed": 25,
      "goals": 1,
      "assists": 7,
      "points": 8,
-     "plusMinus": -16,
+     "plusMinus": -17,
      "pim": 6,
      "shots": 24,
      "team": "Philadelphia Flyers"
@@ -10674,7 +11015,7 @@
      "shots": 1,
      "team": "Philadelphia Flyers"
     },
-    "careerGp": 25,
+    "careerGp": 26,
     "careerG": 2,
     "careerP": 10
    }
@@ -10895,13 +11236,13 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 23,
+     "gamesPlayed": 24,
      "goals": 1,
      "assists": 3,
      "points": 4,
-     "plusMinus": 17,
+     "plusMinus": 16,
      "pim": 4,
-     "shots": 25,
+     "shots": 26,
      "team": "Minnesota Wild"
     },
     "last": {
@@ -10914,7 +11255,7 @@
      "shots": 4,
      "team": "Minnesota Wild"
     },
-    "careerGp": 68,
+    "careerGp": 69,
     "careerG": 3,
     "careerP": 12
    }
@@ -11001,11 +11342,11 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 2,
-     "goals": 0,
-     "assists": 1,
-     "points": 1,
-     "plusMinus": 1,
+     "gamesPlayed": 3,
+     "goals": 2,
+     "assists": 3,
+     "points": 5,
+     "plusMinus": 3,
      "pim": 0,
      "team": "Calgary Wranglers"
     },
@@ -11086,17 +11427,17 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 28,
+     "gamesPlayed": 29,
      "goals": 4,
      "assists": 4,
      "points": 8,
-     "plusMinus": -2,
+     "plusMinus": -3,
      "pim": 16,
      "shots": 29,
      "team": "Calgary Flames"
     },
     "last": null,
-    "careerGp": 28,
+    "careerGp": 29,
     "careerG": 4,
     "careerP": 8
    }
@@ -11246,11 +11587,11 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 25,
+     "gamesPlayed": 26,
      "goals": 4,
-     "assists": 7,
-     "points": 11,
-     "plusMinus": 8,
+     "assists": 8,
+     "points": 12,
+     "plusMinus": 10,
      "pim": 19,
      "team": "Charlotte Checkers"
     },
@@ -11309,17 +11650,17 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 13,
+     "gamesPlayed": 14,
      "goals": 1,
      "assists": 1,
      "points": 2,
-     "plusMinus": -1,
+     "plusMinus": -2,
      "pim": 4,
-     "shots": 13,
+     "shots": 14,
      "team": "Nashville Predators"
     },
     "last": null,
-    "careerGp": 13,
+    "careerGp": 14,
     "careerG": 1,
     "careerP": 2
    }
@@ -11463,19 +11804,19 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 19,
+     "gamesPlayed": 20,
      "goals": 0,
      "assists": 0,
      "pim": 2,
      "wins": 8,
-     "losses": 9,
+     "losses": 10,
      "otLosses": 1,
      "shutouts": 1,
-     "goalsAgainst": 43,
-     "shotsAgainst": 441,
+     "goalsAgainst": 49,
+     "shotsAgainst": 483,
      "team": "New York Rangers",
-     "savePct": 0.902,
-     "gaa": 2.57
+     "savePct": 0.899,
+     "gaa": 2.76
     },
     "last": {
      "gamesPlayed": 3,
@@ -11492,7 +11833,7 @@
      "savePct": 0.948,
      "gaa": 1.62
     },
-    "careerGp": 22,
+    "careerGp": 23,
     "careerG": 0,
     "careerP": null
    }
@@ -11771,10 +12112,10 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 31,
+     "gamesPlayed": 32,
      "goals": 5,
-     "assists": 16,
-     "points": 21,
+     "assists": 17,
+     "points": 22,
      "plusMinus": 1,
      "pim": 6,
      "shots": 46,
@@ -11790,9 +12131,9 @@
      "shots": 2,
      "team": "Anaheim Ducks"
     },
-    "careerGp": 45,
+    "careerGp": 46,
     "careerG": 7,
-    "careerP": 25
+    "careerP": 26
    }
   }
  ]

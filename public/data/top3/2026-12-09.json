@@ -1,0 +1,61 @@
+{
+ "_meta": {
+  "slateDate": "2026-12-09",
+  "lockedAt": "2026-12-09T22:44:12.263Z",
+  "poolGenerated": "2026-12-09 17:38",
+  "eligible": 116,
+  "confirmed": 78,
+  "lineupsLoaded": true,
+  "note": "Locked Top 3 (src/lib/top3.js). Never recomputed after this file is written."
+ },
+ "picks": [
+  {
+   "tier": "chalk",
+   "fallback": false,
+   "why": "Top 2% of tonight's slate by the grade model (47.5% to score), facing TOR (#2 softest defense of 6 tonight, 3.3 expected goals allowed a game). Matchup-adjusted chance 37.3%.",
+   "playerId": 8480027,
+   "name": "Jason Robertson",
+   "team": "DAL",
+   "opp": "TOR",
+   "position": "L",
+   "isHome": true,
+   "opponentGoalie": "Sergei Bobrovsky",
+   "opponentGoalieId": 8475683,
+   "goalieGrade": "C",
+   "grade": "A+",
+   "lineupStatus": "dressed",
+   "modelGoalPct": 47.5,
+   "adjGoalPct": 37.3,
+   "oppXga": 3.3,
+   "softRank": 2,
+   "sogL5": 4.6,
+   "sogPg": 3.5
+  },
+  {
+   "tier": "mid",
+   "fallback": false,
+   "why": "1.8 shots a game over the last 5 games vs 1.4 on the season, into SJS (#1 softest defense of 6 tonight, 3.5 expected goals allowed a game) — the combination that scored 14-24% above the model last season. 16.2% to score.",
+   "playerId": 8476469,
+   "name": "Joel Armia",
+   "team": "LAK",
+   "opp": "SJS",
+   "position": "R",
+   "isHome": true,
+   "opponentGoalie": "Alex Nedeljkovic",
+   "opponentGoalieId": 8477968,
+   "goalieGrade": "C",
+   "grade": "C",
+   "lineupStatus": null,
+   "modelGoalPct": 13.2,
+   "adjGoalPct": 16.2,
+   "oppXga": 3.5,
+   "softRank": 1,
+   "sogL5": 1.8,
+   "sogPg": 1.4
+  },
+  {
+   "tier": "breakout",
+   "player": null
+  }
+ ]
+}
