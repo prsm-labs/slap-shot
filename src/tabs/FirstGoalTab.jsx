@@ -9,7 +9,7 @@ import ViewPicker from "../components/ViewPicker.jsx";
 import PositionFilter from "../components/PositionFilter.jsx";
 import { filterPositions, positionLabel, usePosition } from "../lib/positionFilter.js";
 import { fmtToi } from "../lib/toi.js";
-import { matchupKey, playerMatchupKey, useMatchup, inScope } from "../lib/matchupFilter.js";
+import { matchupKey, playerMatchupKey, useMatchup, inScope, searchPlayers } from "../lib/matchupFilter.js";
 import { easternToday, fetchLiveGoals, LIVE_POLL_MS } from "../lib/liveGoals.js";
 import { FIRST_GOAL, firstGoalsByGame } from "../lib/goalBadges.js";
 import { dressWeights, firstGoalRate as rate, OPENING, openingShare } from "../lib/projections.js";
@@ -87,7 +87,7 @@ export default function FirstGoalTab() {
   const [live, setLive] = useState(null);
   const selected = useMatchup();
   const position = usePosition();
-  const soft = useListFilters().soft;
+  const { soft, search } = useListFilters(); // 2026-12-10: header search narrows the cards + table
   const [view, setView] = useState("first"); // "first" | "ice" (🧊 Icebreaker)
 
   // Tonight's actual first goals, to grade the projection as games go.
@@ -134,7 +134,7 @@ export default function FirstGoalTab() {
   const candidates = useMemo(() => {
     // rate = share of games, ties toward the bigger sample; null when no games
     const r = (b, k) => (b?.games ? b[k] / b.games + b.games * 1e-6 : null);
-    return filterPositions(shown.flatMap((g) => g.ranked.map((p) => {
+    return searchPlayers(filterPositions(shown.flatMap((g) => g.ranked.map((p) => {
       const f = h2h?.skaters?.[String(p.playerId)]?.form;
       return {
         ...p, game: g, form: f,
@@ -143,8 +143,8 @@ export default function FirstGoalTab() {
         fgL5: r(f?.l5, "firstGoalGames"), fgL10: r(f?.l10, "firstGoalGames"),
         p1gL5: r(f?.l5, "p1GoalGames"), p1gL10: r(f?.l10, "p1GoalGames"),
       };
-    })), position).filter((p) => !soft || isSoft(p));
-  }, [shown, position, h2h, soft]);
+    })), position).filter((p) => !soft || isSoft(p)));
+  }, [shown, position, h2h, soft, search]);
   const { sorted, sortKey, sortDir, toggleSort } = useSort(candidates, "firstGoalP", "desc");
   const slateTop = showAll ? sorted : sorted.slice(0, SHOW);
 
@@ -183,7 +183,7 @@ export default function FirstGoalTab() {
       <SoftDefensePill on={soft} />
 
       <div className="grid-cards" style={{ marginBottom: 14 }}>
-        {shown.filter((g) => !soft || g.ranked.some(isSoft)).map((g) => {
+        {shown.filter((g) => !soft || g.ranked.some(isSoft)).filter((g) => !search || searchPlayers(g.ranked).length).map((g) => {
           const actual = actualFirst.get(g.gameId);
           const actualRank = actual ? g.ranked.findIndex((p) => p.playerId === actual.scorerId) + 1 : 0;
           return (
@@ -200,7 +200,7 @@ export default function FirstGoalTab() {
                   <span style={{ color: "var(--muted)" }}> — our #{actualRank || "—"} of {g.ranked.length}</span>
                 </div>
               )}
-              {filterPositions(g.ranked, position).filter((p) => !soft || isSoft(p)).slice(0, LIST_MAX).map((p, i) => (
+              {searchPlayers(filterPositions(g.ranked, position).filter((p) => !soft || isSoft(p))).slice(0, LIST_MAX).map((p, i) => (
                 <div
                   key={p.playerId}
                   className="clickable"

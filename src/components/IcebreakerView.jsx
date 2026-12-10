@@ -1,4 +1,6 @@
 import { useMemo, useState } from "react";
+import { inScope, matchupKey, playerMatchupKey, searchPlayers, teamsOf, useMatchup } from "../lib/matchupFilter.js";
+import { useListFilters } from "../lib/listFilters.js";
 import ViewPicker from "./ViewPicker.jsx";
 import { actualIcebreaker, icebreakerBoard, startGroups } from "../lib/icebreaker.js";
 import { useTeamRatings } from "../lib/gameModel.js";
@@ -59,7 +61,11 @@ export default function IcebreakerView({ players, slate, goals, position, soft =
   const [startPick, setStartPick] = useState(null);
   const promo = usePromo(date);
   const pGroup = promoGroup(groups);
-  const group = groups.find((g) => g.start === startPick) || (promo.on ? pGroup : null) || groups[0];
+  // 2026-12-10 (user): header game / team / search narrow the tables; a picked game opens its own start time
+  const selected = useMatchup();
+  const { search } = useListFilters();
+  const selGroup = selected ? groups.find((g) => g.games.some((x) => inScope(matchupKey(x.away, x.home), selected))) : null;
+  const group = groups.find((g) => g.start === startPick) || selGroup || (promo.on ? pGroup : null) || groups[0];
   const promoHere = promo.on && group && group === pGroup;
   const [pool, setPool] = useState(null); // viewer edits; null = the promo's / model default
   const [entrants, setEntrants] = useState(PAYOUT.entrants);
@@ -81,14 +87,17 @@ export default function IcebreakerView({ players, slate, goals, position, soft =
     const base = (board?.rows || []).map((r) => ({ ...r, p1SogPg: r.games_played && r.P1SOG != null ? r.P1SOG / r.games_played : null }));
     return promoHere ? promoRows(base, opts) : base;
   }, [board, promoHere, opts]);
-  const rows = useMemo(() => filterPositions(allRows, position)
+  const scoped = useMemo(() => searchPlayers(allRows.filter((r) => inScope(playerMatchupKey(r), selected))), [allRows, selected, search]); // eslint-disable-line react-hooks/exhaustive-deps
+  const narrowed = !!(selected || search);
+  const scopedTeams = useMemo(() => new Set(selected && !search ? teamsOf(selected) : scoped.map((r) => r.team)), [scoped, selected, search]);
+  const rows = useMemo(() => filterPositions(scoped, position)
     .filter((r) => !soft || (r.oppSoftPct ?? 0) >= 0.67)
-    .filter((r) => !onlySel || !selSet.size || selSet.has(r.playerId)), [allRows, position, soft, onlySel, selSet]);
+    .filter((r) => !onlySel || !selSet.size || selSet.has(r.playerId)), [scoped, position, soft, onlySel, selSet]);
   const { sorted, sortKey, sortDir, toggleSort } = useSort(rows, "iceP", "desc");
   const [showAll, setShowAll] = useState(false);
   const [mode, setMode] = useState("players"); // "players" | "teams" | "graph" (promo nights)
   const softTeams = useMemo(() => new Set((players || []).filter((p) => (p.oppSoftPct ?? 0) >= 0.67).map((p) => p.team)), [players]);
-  const teamSort = useSort((board?.teams || []).filter((t) => !soft || softTeams.has(t.team)), "p", "desc");
+  const teamSort = useSort((board?.teams || []).filter((t) => !soft || softTeams.has(t.team)).filter((t) => !narrowed || scopedTeams.has(t.team)), "p", "desc");
   const actual = actualIcebreaker(goals, group?.games);
 
   if (!ratings) return <div className="mono" style={{ ...muted, fontSize: 12 }}>Loading team ratings…</div>;
@@ -153,6 +162,11 @@ export default function IcebreakerView({ players, slate, goals, position, soft =
       <IcebreakerTracker games={group.games} liveGames={liveGames} goals={goals} actual={actual} rows={allRows}
         promoHere={promoHere} onPick={pickFromChart} />
 
+      {narrowed && (
+        <div className="mono" style={{ fontSize: 10, ...muted, marginBottom: 8 }}>
+          Tables show only your picked games / search. Chances are still the race across every game starting at {timeEt(group.start)}.
+        </div>
+      )}
       <ViewPicker pillClass="pill-btn" rowClass="pill-row" label="Show" value={mode} onChange={setMode}
         options={[["players", "👤 Players"], ["teams", "🏒 Teams"], ...(promoHere ? [["graph", "📈 Payout graph"]] : [])]} />
       {promo.on && !promoHere && (

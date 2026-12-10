@@ -86,6 +86,9 @@ const searched = (list, names, teams) => {
 };
 
 // Filters a list to the selected matchup; with no selection, returns it unchanged.
+// 2026-12-10 (user): header search for pages that keep their own game grouping (First Goal, Icebreaker)
+export const searchPlayers = (list) => (list ? searched(list, (p) => [p.name], (p) => [p.team, p.opponentTeam]) : list);
+
 export function filterPlayers(list, key) {
   if (!list) return list;
   const t = teamOfKey(key);
