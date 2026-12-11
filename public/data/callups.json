@@ -1,13 +1,167 @@
 {
  "_meta": {
-  "generated": "2026-12-11 12:05",
+  "generated": "2026-12-11 17:35",
   "since": "2026-09-01",
   "season": 20262027,
-  "count": 180,
-  "up": 73,
+  "count": 179,
+  "up": 72,
   "source": "ESPN NHL transactions (recalls / assignments), NHL rosters + player landing (AHL / NHL lines). build_callups.py"
  },
  "players": [
+  {
+   "playerId": 8477859,
+   "name": "Ben Danford",
+   "team": "TOR",
+   "position": "D",
+   "shoots": "R",
+   "birthDate": "1989-05-17",
+   "sweater": null,
+   "draft": null,
+   "recalledOn": "2026-12-11",
+   "from": "Toronto",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "down",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-12-11",
+     "type": "up",
+     "club": "Toronto"
+    }
+   ],
+   "ahl": {
+    "season": null,
+    "last": null
+   },
+   "nhl": {
+    "season": null,
+    "last": null,
+    "careerGp": 0,
+    "careerG": null,
+    "careerP": null
+   }
+  },
+  {
+   "playerId": 8484497,
+   "name": "Maros Jedlicka",
+   "team": "COL",
+   "position": "C",
+   "shoots": "L",
+   "birthDate": "2002-10-23",
+   "sweater": 55,
+   "draft": {
+    "year": 2023,
+    "teamAbbrev": "COL",
+    "round": 7,
+    "overallPick": 219
+   },
+   "recalledOn": "2026-12-11",
+   "from": "Colorado",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "up",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-12-11",
+     "type": "up",
+     "club": "Colorado"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 25,
+     "goals": 2,
+     "assists": 7,
+     "points": 9,
+     "plusMinus": -3,
+     "pim": 39,
+     "team": "Colorado Eagles"
+    },
+    "last": {
+     "gamesPlayed": 43,
+     "goals": 5,
+     "assists": 6,
+     "points": 11,
+     "plusMinus": 4,
+     "pim": 32,
+     "team": "Colorado Eagles"
+    }
+   },
+   "nhl": {
+    "season": null,
+    "last": null,
+    "careerGp": 0,
+    "careerG": null,
+    "careerP": null
+   }
+  },
+  {
+   "playerId": 8481743,
+   "name": "Marc Del Gaizo",
+   "team": "NYR",
+   "position": "D",
+   "shoots": "L",
+   "birthDate": "1999-10-11",
+   "sweater": 27,
+   "draft": {
+    "year": 2019,
+    "teamAbbrev": "NSH",
+    "round": 4,
+    "overallPick": 109
+   },
+   "recalledOn": "2026-12-11",
+   "from": "Hartford",
+   "fromLeague": "AHL",
+   "timesRecalled": 3,
+   "status": "up",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-11-08",
+     "type": "up",
+     "club": "Hartford"
+    },
+    {
+     "date": "2026-11-29",
+     "type": "up",
+     "club": "Hartford"
+    },
+    {
+     "date": "2026-12-11",
+     "type": "up",
+     "club": "Hartford"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 22,
+     "goals": 5,
+     "assists": 11,
+     "points": 16,
+     "plusMinus": -5,
+     "pim": 12,
+     "team": "Hartford Wolf Pack"
+    },
+    "last": {
+     "gamesPlayed": 63,
+     "goals": 9,
+     "assists": 18,
+     "points": 27,
+     "plusMinus": 23,
+     "pim": 38,
+     "team": "Laval Rocket"
+    }
+   },
+   "nhl": {
+    "season": null,
+    "last": null,
+    "careerGp": 55,
+    "careerG": 2,
+    "careerP": 12
+   }
+  },
   {
    "playerId": 8484168,
    "name": "Oscar Fisker Molgaard",
@@ -1569,18 +1723,13 @@
    "recalledOn": "2026-12-03",
    "from": "LVPhantoms",
    "fromLeague": "AHL",
-   "timesRecalled": 2,
+   "timesRecalled": 1,
    "status": "up",
    "sentDownOn": null,
    "events": [
     {
      "date": "2026-09-25",
      "type": "down",
-     "club": "Lehigh Valley"
-    },
-    {
-     "date": "2026-10-19",
-     "type": "up",
      "club": "Lehigh Valley"
     },
     {
@@ -2841,66 +2990,6 @@
     "careerGp": 21,
     "careerG": 0,
     "careerP": null
-   }
-  },
-  {
-   "playerId": 8481743,
-   "name": "Marc Del Gaizo",
-   "team": "NYR",
-   "position": "D",
-   "shoots": "L",
-   "birthDate": "1999-10-11",
-   "sweater": 27,
-   "draft": {
-    "year": 2019,
-    "teamAbbrev": "NSH",
-    "round": 4,
-    "overallPick": 109
-   },
-   "recalledOn": "2026-11-29",
-   "from": "Hartford",
-   "fromLeague": "AHL",
-   "timesRecalled": 2,
-   "status": "up",
-   "sentDownOn": null,
-   "events": [
-    {
-     "date": "2026-11-08",
-     "type": "up",
-     "club": "Hartford"
-    },
-    {
-     "date": "2026-11-29",
-     "type": "up",
-     "club": "Hartford"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 22,
-     "goals": 5,
-     "assists": 11,
-     "points": 16,
-     "plusMinus": -5,
-     "pim": 12,
-     "team": "Hartford Wolf Pack"
-    },
-    "last": {
-     "gamesPlayed": 63,
-     "goals": 9,
-     "assists": 18,
-     "points": 27,
-     "plusMinus": 23,
-     "pim": 38,
-     "team": "Laval Rocket"
-    }
-   },
-   "nhl": {
-    "season": null,
-    "last": null,
-    "careerGp": 55,
-    "careerG": 2,
-    "careerP": 12
    }
   },
   {
@@ -4247,15 +4336,10 @@
    "recalledOn": "2026-11-25",
    "from": "Toronto",
    "fromLeague": "AHL",
-   "timesRecalled": 3,
+   "timesRecalled": 2,
    "status": "down",
    "sentDownOn": "2026-11-27",
    "events": [
-    {
-     "date": "2026-10-19",
-     "type": "up",
-     "club": "Toronto"
-    },
     {
      "date": "2026-10-21",
      "type": "down",
@@ -6712,6 +6796,84 @@
    }
   },
   {
+   "playerId": 8484287,
+   "name": "Cole McWard",
+   "team": "TOR",
+   "position": "D",
+   "shoots": "R",
+   "birthDate": "2001-06-09",
+   "sweater": 82,
+   "draft": null,
+   "recalledOn": "2026-11-08",
+   "from": "Toronto",
+   "fromLeague": "AHL",
+   "timesRecalled": 2,
+   "status": "down",
+   "sentDownOn": "2026-12-11",
+   "events": [
+    {
+     "date": "2026-10-23",
+     "type": "up",
+     "club": "Toronto"
+    },
+    {
+     "date": "2026-11-08",
+     "type": "up",
+     "club": "Toronto"
+    },
+    {
+     "date": "2026-12-11",
+     "type": "down",
+     "club": "Toronto"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 7,
+     "goals": 0,
+     "assists": 4,
+     "points": 4,
+     "plusMinus": 3,
+     "pim": 2,
+     "team": "Toronto Marlies"
+    },
+    "last": {
+     "gamesPlayed": 63,
+     "goals": 6,
+     "assists": 21,
+     "points": 27,
+     "plusMinus": -11,
+     "pim": 24,
+     "team": "Bridgeport Islanders"
+    }
+   },
+   "nhl": {
+    "season": {
+     "gamesPlayed": 2,
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 1,
+     "pim": 0,
+     "shots": 1,
+     "team": "Toronto Maple Leafs"
+    },
+    "last": {
+     "gamesPlayed": 3,
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 1,
+     "pim": 0,
+     "shots": 1,
+     "team": "New York Islanders"
+    },
+    "careerGp": 11,
+    "careerG": 1,
+    "careerP": 1
+   }
+  },
+  {
    "team": "SEA",
    "recalledOn": "2026-11-08",
    "from": "Coachella Valley",
@@ -6885,79 +7047,6 @@
     "careerGp": 164,
     "careerG": 16,
     "careerP": 33
-   }
-  },
-  {
-   "playerId": 8484287,
-   "name": "Cole McWard",
-   "team": "TOR",
-   "position": "D",
-   "shoots": "R",
-   "birthDate": "2001-06-09",
-   "sweater": 82,
-   "draft": null,
-   "recalledOn": "2026-11-08",
-   "from": "Toronto",
-   "fromLeague": "AHL",
-   "timesRecalled": 2,
-   "status": "up",
-   "sentDownOn": null,
-   "events": [
-    {
-     "date": "2026-10-23",
-     "type": "up",
-     "club": "Toronto"
-    },
-    {
-     "date": "2026-11-08",
-     "type": "up",
-     "club": "Toronto"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 7,
-     "goals": 0,
-     "assists": 4,
-     "points": 4,
-     "plusMinus": 3,
-     "pim": 2,
-     "team": "Toronto Marlies"
-    },
-    "last": {
-     "gamesPlayed": 63,
-     "goals": 6,
-     "assists": 21,
-     "points": 27,
-     "plusMinus": -11,
-     "pim": 24,
-     "team": "Bridgeport Islanders"
-    }
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 2,
-     "goals": 0,
-     "assists": 0,
-     "points": 0,
-     "plusMinus": 1,
-     "pim": 0,
-     "shots": 1,
-     "team": "Toronto Maple Leafs"
-    },
-    "last": {
-     "gamesPlayed": 3,
-     "goals": 0,
-     "assists": 0,
-     "points": 0,
-     "plusMinus": 1,
-     "pim": 0,
-     "shots": 1,
-     "team": "New York Islanders"
-    },
-    "careerGp": 11,
-    "careerG": 1,
-    "careerP": 1
    }
   },
   {
@@ -7325,15 +7414,10 @@
    "recalledOn": "2026-11-05",
    "from": "Manitoba",
    "fromLeague": "AHL",
-   "timesRecalled": 2,
+   "timesRecalled": 1,
    "status": "up",
    "sentDownOn": null,
    "events": [
-    {
-     "date": "2026-10-19",
-     "type": "up",
-     "club": "Manitoba"
-    },
     {
      "date": "2026-10-23",
      "type": "down",
@@ -8465,18 +8549,13 @@
    "recalledOn": "2026-10-27",
    "from": "Lehigh Valley",
    "fromLeague": "AHL",
-   "timesRecalled": 2,
+   "timesRecalled": 1,
    "status": "down",
    "sentDownOn": "2026-10-29",
    "events": [
     {
      "date": "2026-09-25",
      "type": "down",
-     "club": "Lehigh Valley"
-    },
-    {
-     "date": "2026-10-19",
-     "type": "up",
      "club": "Lehigh Valley"
     },
     {
@@ -9606,222 +9685,6 @@
     "careerGp": 1,
     "careerG": 0,
     "careerP": null
-   }
-  },
-  {
-   "playerId": 8483731,
-   "name": "Alex Bump",
-   "team": "PHI",
-   "position": "L",
-   "shoots": "L",
-   "birthDate": "2003-11-20",
-   "sweater": 20,
-   "draft": {
-    "year": 2022,
-    "teamAbbrev": "PHI",
-    "round": 5,
-    "overallPick": 133
-   },
-   "recalledOn": "2026-10-19",
-   "from": "Lehigh Valley",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "down",
-   "sentDownOn": "2026-11-02",
-   "events": [
-    {
-     "date": "2026-10-07",
-     "type": "down",
-     "club": "Lehigh Valley"
-    },
-    {
-     "date": "2026-10-19",
-     "type": "up",
-     "club": "Lehigh Valley"
-    },
-    {
-     "date": "2026-11-02",
-     "type": "down",
-     "club": "Lehigh Valley"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 19,
-     "goals": 11,
-     "assists": 2,
-     "points": 13,
-     "plusMinus": -14,
-     "pim": 12,
-     "team": "Lehigh Valley Phantoms"
-    },
-    "last": {
-     "gamesPlayed": 36,
-     "goals": 11,
-     "assists": 15,
-     "points": 26,
-     "plusMinus": -2,
-     "pim": 22,
-     "team": "Lehigh Valley Phantoms"
-    }
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 8,
-     "goals": 0,
-     "assists": 0,
-     "points": 0,
-     "plusMinus": -1,
-     "pim": 0,
-     "shots": 19,
-     "team": "Philadelphia Flyers"
-    },
-    "last": {
-     "gamesPlayed": 17,
-     "goals": 5,
-     "assists": 4,
-     "points": 9,
-     "plusMinus": 3,
-     "pim": 2,
-     "shots": 23,
-     "team": "Philadelphia Flyers"
-    },
-    "careerGp": 25,
-    "careerG": 5,
-    "careerP": 9
-   }
-  },
-  {
-   "playerId": 8481655,
-   "name": "Cole Schwindt",
-   "team": "FLA",
-   "position": "R",
-   "shoots": "R",
-   "birthDate": "2001-04-25",
-   "sweater": 79,
-   "draft": {
-    "year": 2019,
-    "teamAbbrev": "FLA",
-    "round": 3,
-    "overallPick": 81
-   },
-   "recalledOn": "2026-10-19",
-   "from": "Charlotte",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "down",
-   "sentDownOn": null,
-   "events": [
-    {
-     "date": "2026-10-19",
-     "type": "up",
-     "club": "Charlotte"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 10,
-     "goals": 1,
-     "assists": 5,
-     "points": 6,
-     "plusMinus": 1,
-     "pim": 10,
-     "team": "Charlotte Checkers"
-    },
-    "last": null
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 15,
-     "goals": 0,
-     "assists": 0,
-     "points": 0,
-     "plusMinus": -5,
-     "pim": 0,
-     "shots": 7,
-     "team": "Florida Panthers"
-    },
-    "last": {
-     "gamesPlayed": 29,
-     "goals": 5,
-     "assists": 2,
-     "points": 7,
-     "plusMinus": 2,
-     "pim": 2,
-     "shots": 25,
-     "team": "Florida Panthers"
-    },
-    "careerGp": 93,
-    "careerG": 6,
-    "careerP": 15
-   }
-  },
-  {
-   "playerId": 8482070,
-   "name": "Mitchell Chaffee",
-   "team": "NYI",
-   "position": "R",
-   "shoots": "R",
-   "birthDate": "1998-01-26",
-   "sweater": 26,
-   "draft": null,
-   "recalledOn": "2026-10-19",
-   "from": "Hamilton",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "up",
-   "sentDownOn": null,
-   "events": [
-    {
-     "date": "2026-10-19",
-     "type": "up",
-     "club": "Hamilton"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 6,
-     "goals": 4,
-     "assists": 2,
-     "points": 6,
-     "plusMinus": -3,
-     "pim": 8,
-     "team": "Hamilton Hammers"
-    },
-    "last": {
-     "gamesPlayed": 54,
-     "goals": 24,
-     "assists": 33,
-     "points": 57,
-     "plusMinus": 7,
-     "pim": 57,
-     "team": "Syracuse Crunch"
-    }
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 16,
-     "goals": 3,
-     "assists": 1,
-     "points": 4,
-     "plusMinus": -1,
-     "pim": 14,
-     "shots": 17,
-     "team": "New York Islanders"
-    },
-    "last": {
-     "gamesPlayed": 11,
-     "goals": 0,
-     "assists": 1,
-     "points": 1,
-     "plusMinus": -2,
-     "pim": 4,
-     "shots": 9,
-     "team": "Tampa Bay Lightning"
-    },
-    "careerGp": 125,
-    "careerG": 19,
-    "careerP": 30
    }
   },
   {
@@ -11101,6 +10964,89 @@
    }
   },
   {
+   "playerId": 8484148,
+   "name": "Oliver Bonk",
+   "team": "PHI",
+   "position": "D",
+   "shoots": "R",
+   "birthDate": "2005-01-09",
+   "sweater": 59,
+   "draft": {
+    "year": 2023,
+    "teamAbbrev": "PHI",
+    "round": 1,
+    "overallPick": 22
+   },
+   "recalledOn": "2026-10-11",
+   "from": "Lehigh Valley",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "down",
+   "sentDownOn": "2026-12-11",
+   "events": [
+    {
+     "date": "2026-09-25",
+     "type": "down",
+     "club": "Lehigh Valley"
+    },
+    {
+     "date": "2026-10-11",
+     "type": "up",
+     "club": "Lehigh Valley"
+    },
+    {
+     "date": "2026-12-11",
+     "type": "down",
+     "club": "Lehigh Valley"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 2,
+     "goals": 0,
+     "assists": 2,
+     "points": 2,
+     "plusMinus": 1,
+     "pim": 4,
+     "team": "Lehigh Valley Phantoms"
+    },
+    "last": {
+     "gamesPlayed": 46,
+     "goals": 6,
+     "assists": 13,
+     "points": 19,
+     "plusMinus": -14,
+     "pim": 22,
+     "team": "Lehigh Valley Phantoms"
+    }
+   },
+   "nhl": {
+    "season": {
+     "gamesPlayed": 25,
+     "goals": 1,
+     "assists": 7,
+     "points": 8,
+     "plusMinus": -17,
+     "pim": 6,
+     "shots": 24,
+     "team": "Philadelphia Flyers"
+    },
+    "last": {
+     "gamesPlayed": 1,
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "plusMinus": 1,
+     "pim": 0,
+     "shots": 1,
+     "team": "Philadelphia Flyers"
+    },
+    "careerGp": 26,
+    "careerG": 2,
+    "careerP": 10
+   }
+  },
+  {
    "playerId": 8483435,
    "name": "Jorian Donovan",
    "team": "OTT",
@@ -11244,84 +11190,6 @@
     "careerGp": 5,
     "careerG": 1,
     "careerP": 1
-   }
-  },
-  {
-   "playerId": 8484148,
-   "name": "Oliver Bonk",
-   "team": "PHI",
-   "position": "D",
-   "shoots": "R",
-   "birthDate": "2005-01-09",
-   "sweater": 59,
-   "draft": {
-    "year": 2023,
-    "teamAbbrev": "PHI",
-    "round": 1,
-    "overallPick": 22
-   },
-   "recalledOn": "2026-10-11",
-   "from": "Lehigh Valley",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "down",
-   "sentDownOn": null,
-   "events": [
-    {
-     "date": "2026-09-25",
-     "type": "down",
-     "club": "Lehigh Valley"
-    },
-    {
-     "date": "2026-10-11",
-     "type": "up",
-     "club": "Lehigh Valley"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 2,
-     "goals": 0,
-     "assists": 2,
-     "points": 2,
-     "plusMinus": 1,
-     "pim": 4,
-     "team": "Lehigh Valley Phantoms"
-    },
-    "last": {
-     "gamesPlayed": 46,
-     "goals": 6,
-     "assists": 13,
-     "points": 19,
-     "plusMinus": -14,
-     "pim": 22,
-     "team": "Lehigh Valley Phantoms"
-    }
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 25,
-     "goals": 1,
-     "assists": 7,
-     "points": 8,
-     "plusMinus": -17,
-     "pim": 6,
-     "shots": 24,
-     "team": "Philadelphia Flyers"
-    },
-    "last": {
-     "gamesPlayed": 1,
-     "goals": 1,
-     "assists": 1,
-     "points": 2,
-     "plusMinus": 1,
-     "pim": 0,
-     "shots": 1,
-     "team": "Philadelphia Flyers"
-    },
-    "careerGp": 26,
-    "careerG": 2,
-    "careerP": 10
    }
   },
   {
