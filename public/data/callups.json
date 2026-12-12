@@ -1,27 +1,32 @@
 {
  "_meta": {
-  "generated": "2026-12-12 07:51",
+  "generated": "2026-12-12 12:07",
   "since": "2026-09-01",
   "season": 20262027,
   "count": 183,
-  "up": 74,
+  "up": 75,
   "source": "ESPN NHL transactions (recalls / assignments), NHL rosters + player landing (AHL / NHL lines). build_callups.py"
  },
  "players": [
   {
-   "playerId": 8477859,
+   "playerId": 8484805,
    "name": "Ben Danford",
    "team": "TOR",
    "position": "D",
    "shoots": "R",
-   "birthDate": "1989-05-17",
-   "sweater": null,
-   "draft": null,
+   "birthDate": "2006-02-06",
+   "sweater": 38,
+   "draft": {
+    "year": 2024,
+    "teamAbbrev": "TOR",
+    "round": 1,
+    "overallPick": 31
+   },
    "recalledOn": "2026-12-11",
    "from": "Toronto",
    "fromLeague": "AHL",
    "timesRecalled": 1,
-   "status": "down",
+   "status": "up",
    "sentDownOn": null,
    "events": [
     {
@@ -31,7 +36,15 @@
     }
    ],
    "ahl": {
-    "season": null,
+    "season": {
+     "gamesPlayed": 13,
+     "goals": 0,
+     "assists": 4,
+     "points": 4,
+     "plusMinus": 4,
+     "pim": 13,
+     "team": "Toronto Marlies"
+    },
     "last": null
    },
    "nhl": {
@@ -6723,8 +6736,8 @@
     "season": {
      "gamesPlayed": 21,
      "goals": 2,
-     "assists": 2,
-     "points": 4,
+     "assists": 3,
+     "points": 5,
      "plusMinus": 3,
      "pim": 20,
      "team": "Colorado Eagles"
