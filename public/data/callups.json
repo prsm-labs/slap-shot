@@ -1,10 +1,10 @@
 {
  "_meta": {
-  "generated": "2026-12-13 07:49",
+  "generated": "2026-12-13 12:04",
   "since": "2026-09-01",
   "season": 20262027,
   "count": 184,
-  "up": 77,
+  "up": 73,
   "source": "ESPN NHL transactions (recalls / assignments), NHL rosters + player landing (AHL / NHL lines). build_callups.py"
  },
  "players": [
@@ -26,7 +26,7 @@
    "from": "Iowa",
    "fromLeague": "AHL",
    "timesRecalled": 5,
-   "status": "up",
+   "status": "down",
    "sentDownOn": null,
    "events": [
     {
@@ -139,7 +139,7 @@
    "from": "Colorado",
    "fromLeague": "AHL",
    "timesRecalled": 2,
-   "status": "up",
+   "status": "down",
    "sentDownOn": null,
    "events": [
     {
@@ -1209,7 +1209,7 @@
    "from": "Abbotsford",
    "fromLeague": "AHL",
    "timesRecalled": 1,
-   "status": "up",
+   "status": "down",
    "sentDownOn": null,
    "events": [
     {
@@ -1334,7 +1334,7 @@
    "from": "Rockford",
    "fromLeague": "AHL",
    "timesRecalled": 1,
-   "status": "up",
+   "status": "down",
    "sentDownOn": null,
    "events": [
     {
@@ -1975,7 +1975,7 @@
      "goals": 10,
      "assists": 12,
      "points": 22,
-     "plusMinus": 4,
+     "plusMinus": 3,
      "pim": 8,
      "team": "Henderson Silver Knights"
     },
@@ -2556,9 +2556,9 @@
     "season": {
      "gamesPlayed": 18,
      "goals": 6,
-     "assists": 12,
-     "points": 18,
-     "plusMinus": 8,
+     "assists": 13,
+     "points": 19,
+     "plusMinus": 9,
      "pim": 16,
      "team": "Tucson Roadrunners"
     },
@@ -3119,25 +3119,11 @@
    }
   },
   {
-   "playerId": 8482783,
-   "name": "Aleksei Kolosov",
    "team": "PHI",
-   "position": "G",
-   "shoots": "L",
-   "birthDate": "2002-01-04",
-   "sweater": 35,
-   "draft": {
-    "year": 2021,
-    "teamAbbrev": "PHI",
-    "round": 3,
-    "overallPick": 78
-   },
    "recalledOn": "2026-11-29",
    "from": "Lehigh Valley",
    "fromLeague": "AHL",
    "timesRecalled": 1,
-   "status": "up",
-   "sentDownOn": null,
    "events": [
     {
      "date": "2026-09-27",
@@ -3150,52 +3136,20 @@
      "club": "Lehigh Valley"
     }
    ],
+   "playerId": null,
+   "name": "Alexei Kolosov",
+   "position": "G",
+   "noProfile": true,
+   "status": "up",
+   "sentDownOn": null,
    "ahl": {
-    "season": {
-     "gamesPlayed": 14,
-     "wins": 3,
-     "losses": 10,
-     "otLosses": 0,
-     "shutouts": 2,
-     "goalsAgainst": 42,
-     "shotsAgainst": 356,
-     "team": "Lehigh Valley Phantoms",
-     "savePct": 0.882,
-     "gaa": 3.23
-    },
-    "last": {
-     "gamesPlayed": 38,
-     "wins": 15,
-     "losses": 21,
-     "otLosses": 1,
-     "shutouts": 2,
-     "goalsAgainst": 111,
-     "shotsAgainst": 1059,
-     "team": "Lehigh Valley Phantoms",
-     "savePct": 0.895,
-     "gaa": 2.98
-    }
+    "season": null,
+    "last": null
    },
    "nhl": {
     "season": null,
-    "last": {
-     "gamesPlayed": 4,
-     "goals": 0,
-     "assists": 0,
-     "pim": 0,
-     "wins": 0,
-     "losses": 2,
-     "otLosses": 0,
-     "shutouts": 0,
-     "goalsAgainst": 8,
-     "shotsAgainst": 47,
-     "team": "Philadelphia Flyers",
-     "savePct": 0.83,
-     "gaa": 4.0
-    },
-    "careerGp": 21,
-    "careerG": 0,
-    "careerP": null
+    "last": null,
+    "careerGp": 0
    }
   },
   {
@@ -4343,13 +4297,13 @@
      "gamesPlayed": 11,
      "wins": 5,
      "losses": 5,
-     "otLosses": 0,
+     "otLosses": 1,
      "shutouts": 0,
-     "goalsAgainst": 25,
-     "shotsAgainst": 282,
+     "goalsAgainst": 29,
+     "shotsAgainst": 324,
      "team": "San Diego Gulls",
-     "savePct": 0.911,
-     "gaa": 2.5
+     "savePct": 0.91,
+     "gaa": 2.67
     },
     "last": {
      "gamesPlayed": 28,
@@ -5350,7 +5304,7 @@
      "goals": 12,
      "assists": 5,
      "points": 17,
-     "plusMinus": 0,
+     "plusMinus": -1,
      "pim": 21,
      "team": "San Diego Gulls"
     },
@@ -6106,8 +6060,8 @@
     "season": {
      "gamesPlayed": 17,
      "goals": 8,
-     "assists": 12,
-     "points": 20,
+     "assists": 13,
+     "points": 21,
      "plusMinus": 5,
      "pim": 6,
      "team": "Colorado Eagles"
@@ -6493,10 +6447,10 @@
    "ahl": {
     "season": {
      "gamesPlayed": 5,
-     "goals": 1,
+     "goals": 2,
      "assists": 1,
-     "points": 2,
-     "plusMinus": 0,
+     "points": 3,
+     "plusMinus": 1,
      "pim": 8,
      "team": "Tucson Roadrunners"
     },
@@ -6847,7 +6801,7 @@
      "goals": 2,
      "assists": 3,
      "points": 5,
-     "plusMinus": 2,
+     "plusMinus": 3,
      "pim": 20,
      "team": "Colorado Eagles"
     },
@@ -7758,7 +7712,7 @@
      "goals": 2,
      "assists": 3,
      "points": 5,
-     "plusMinus": 1,
+     "plusMinus": 2,
      "pim": 9,
      "team": "Colorado Eagles"
     },
@@ -8568,9 +8522,9 @@
     "season": {
      "gamesPlayed": 22,
      "goals": 12,
-     "assists": 4,
-     "points": 16,
-     "plusMinus": -4,
+     "assists": 5,
+     "points": 17,
+     "plusMinus": -2,
      "pim": 8,
      "team": "Ontario Reign"
     },
@@ -9761,9 +9715,9 @@
     "season": {
      "gamesPlayed": 8,
      "goals": 1,
-     "assists": 3,
-     "points": 4,
-     "plusMinus": 8,
+     "assists": 4,
+     "points": 5,
+     "plusMinus": 9,
      "pim": 4,
      "team": "Tucson Roadrunners"
     },
@@ -10423,10 +10377,10 @@
    "ahl": {
     "season": {
      "gamesPlayed": 20,
-     "goals": 3,
+     "goals": 4,
      "assists": 6,
-     "points": 9,
-     "plusMinus": -4,
+     "points": 10,
+     "plusMinus": -2,
      "pim": 19,
      "team": "Ontario Reign"
     },
@@ -10835,11 +10789,11 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 19,
+     "gamesPlayed": 20,
      "goals": 1,
      "assists": 9,
      "points": 10,
-     "plusMinus": -1,
+     "plusMinus": -2,
      "pim": 14,
      "team": "Henderson Silver Knights"
     },
@@ -12568,7 +12522,7 @@
      "goals": 0,
      "assists": 3,
      "points": 3,
-     "plusMinus": 2,
+     "plusMinus": 1,
      "pim": 13,
      "team": "San Diego Gulls"
     },
