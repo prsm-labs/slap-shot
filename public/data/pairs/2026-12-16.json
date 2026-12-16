@@ -1,0 +1,5464 @@
+{
+ "_meta": {
+  "slateDate": "2026-12-16",
+  "lockedAt": "2026-12-16T23:45:00.237Z",
+  "firstPuck": "2026-12-17T00:30:00Z",
+  "firstGame": "NYR@PHI",
+  "firstGameOfficial": true,
+  "late": false,
+  "backfilled": false,
+  "gamesLocked": [
+   "NYR@PHI",
+   "NYI@COL",
+   "VAN@ANA",
+   "SJS@VGK"
+  ],
+  "teamsOfficial": [
+   "NYR",
+   "PHI"
+  ],
+  "lineupsLoaded": true,
+  "poolGenerated": "2026-12-16 17:31",
+  "oddsLoaded": true,
+  "note": "Locked Pairs (src/lib/pairs.js, every mode, no boost). Never recomputed after this file is written."
+ },
+ "modes": {
+  "balanced": [
+   {
+    "key": "8478403:goal|8483445:goal",
+    "section": "🚨 Goals",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 14.5,
+    "fair": 591,
+    "starRank": null,
+    "star": 0.917,
+    "parlay": {
+     "book": "DK",
+     "legs": [
+      -135,
+      140
+     ],
+     "american": 318,
+     "dec": 4.178
+    },
+    "evPct": -27.5,
+    "legs": [
+     {
+      "playerId": 8483445,
+      "name": "Cutter Gauthier",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 38.9,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": -135,
+       "bestBook": "DK",
+       "books": {
+        "DK": -135,
+        "MGM": -155,
+        "FD": -145,
+        "BR": -148,
+        "BOV": -141
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397997028%232406426616_13L42133Q1-312822071Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52625-5063683-8571177&type=Single",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634350061&selectionId=44992509",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410728?coupon={pickType}|4458421330|{wagerAmount}"
+       }
+      },
+      "edge": -18.5
+     },
+     {
+      "playerId": 8478403,
+      "name": "Jack Eichel",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 37.2,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": {
+       "best": 140,
+       "bestBook": "DK",
+       "books": {
+        "DK": 140,
+        "FD": 125,
+        "MGM": 135,
+        "BR": 118,
+        "BOV": 127
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406430452_13L42133Q1-515191351Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=12496383",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066315-8576870&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458427444|{wagerAmount}"
+       }
+      },
+      "edge": -4.5
+     }
+    ]
+   },
+   {
+    "key": "8484153:goal|8484801:goal",
+    "section": "🚨 Goals",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 11.7,
+    "fair": 755,
+    "starRank": null,
+    "star": 0.93,
+    "parlay": {
+     "book": "MGM",
+     "legs": [
+      200,
+      140
+     ],
+     "american": 620,
+     "dec": 7.2
+    },
+    "evPct": -15.3,
+    "legs": [
+     {
+      "playerId": 8484153,
+      "name": "Leo Carlsson",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 34.3,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": {
+       "best": 200,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 185,
+        "MGM": 200,
+        "FD": 170,
+        "BR": 145,
+        "BOV": 168
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397997028%232406426489_13L42133Q1-338491320Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52625-5063934-8571744&type=Single",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634350061&selectionId=51950508",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410728?coupon={pickType}|4458447640|{wagerAmount}"
+       }
+      },
+      "edge": 1
+     },
+     {
+      "playerId": 8484801,
+      "name": "Macklin Celebrini",
+      "team": "SJS",
+      "opp": "VGK",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 34.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "F",
+      "book": {
+       "best": 140,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 130,
+        "FD": 135,
+        "MGM": 140,
+        "BR": 140,
+        "BOV": 132
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406431006_13L42133Q11248174323Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=70664823",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066378-8576996&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458453252|{wagerAmount}"
+       }
+      },
+      "edge": -7.6
+     }
+    ]
+   },
+   {
+    "key": "8478445:goal|8480748:goal",
+    "section": "💰 Value",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 5.8,
+    "fair": 1634,
+    "starRank": null,
+    "star": 0.178,
+    "parlay": {
+     "book": "BR",
+     "legs": [
+      350,
+      460
+     ],
+     "american": 2420,
+     "dec": 25.2
+    },
+    "evPct": 9.7,
+    "legs": [
+     {
+      "playerId": 8478445,
+      "name": "Mathew Barzal",
+      "team": "NYI",
+      "opp": "COL",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 26.7,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "D",
+      "book": {
+       "best": 360,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 275,
+        "MGM": 360,
+        "FD": 320,
+        "BR": 350,
+        "BOV": 295
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397997668%232406427376_13L42133Q11265473560Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52623-5065672-8575445&type=Single",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634344580&selectionId=18568085",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410779?coupon={pickType}|4458447103|{wagerAmount}"
+       }
+      },
+      "edge": 5
+     },
+     {
+      "playerId": 8480748,
+      "name": "Kiefer Sherwood",
+      "team": "SJS",
+      "opp": "VGK",
+      "isHome": false,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 21.6,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "F",
+      "book": {
+       "best": 490,
+       "bestBook": "FD",
+       "books": {
+        "DK": 425,
+        "FD": 490,
+        "MGM": 425,
+        "BR": 460,
+        "BOV": 450
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406430946_13L42133Q1-1222277888Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=21751893",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066343-8576924&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458427460|{wagerAmount}"
+       }
+      },
+      "edge": 4.7
+     }
+    ]
+   },
+   {
+    "key": "8480039:point|8480069:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 56.1,
+    "fair": -128,
+    "starRank": 1,
+    "star": 0.997,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480069,
+      "name": "Cale Makar",
+      "team": "COL",
+      "opp": "NYI",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 71.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480039,
+      "name": "Martin Necas",
+      "team": "COL",
+      "opp": "NYI",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 69.9,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8475913:point|8478483:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 55.4,
+    "fair": -124,
+    "starRank": 2,
+    "star": 0.996,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478483,
+      "name": "Mitch Marner",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 71.8,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A+",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8475913,
+      "name": "Mark Stone",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 68.9,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8476448:goal|8484762:point",
+    "section": "🔥 Heating up",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 16.7,
+    "fair": 499,
+    "starRank": null,
+    "star": 0.637,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8476448,
+      "name": "William Karlsson",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 25.2,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 290,
+       "bestBook": "BR",
+       "books": {
+        "DK": 240,
+        "FD": 240,
+        "MGM": 270,
+        "BR": 290,
+        "BOV": 235
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406430627_13L42133Q1562291801Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=12857545",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066550-8577337&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458453227|{wagerAmount}"
+       }
+      },
+      "edge": -0.4
+     },
+     {
+      "playerId": 8484762,
+      "name": "Beckett Sennecke",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 66.2,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8475798:point|8477964:goal",
+    "section": "🔥 Heating up",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 13.7,
+    "fair": 630,
+    "starRank": null,
+    "star": 0.316,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8477964,
+      "name": "Ivan Barbashev",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 21.5,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 300,
+       "bestBook": "BR",
+       "books": {
+        "DK": 245,
+        "FD": 290,
+        "MGM": 250,
+        "BR": 300,
+        "BOV": 270
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406430728_13L42133Q1-140911207Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=12858526",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066280-8576816&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458436224|{wagerAmount}"
+       }
+      },
+      "edge": -3.5
+     },
+     {
+      "playerId": 8475798,
+      "name": "Mikael Granlund",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 63.7,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8475172:point|8475754:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 39.2,
+    "fair": 155,
+    "starRank": null,
+    "star": 0.838,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8475172,
+      "name": "Nazem Kadri",
+      "team": "COL",
+      "opp": "NYI",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 59.5,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8475754,
+      "name": "Brock Nelson",
+      "team": "COL",
+      "opp": "NYI",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 58.8,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8476459:sog3|8477500:sog3",
+    "section": "🏒 Shots",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 25,
+    "fair": 300,
+    "starRank": 3,
+    "star": 0.972,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8477500,
+      "name": "Bo Horvat",
+      "team": "NYI",
+      "opp": "COL",
+      "isHome": false,
+      "position": "C",
+      "prop": "sog3",
+      "chancePct": 56.3,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8476459,
+      "name": "Mika Zibanejad",
+      "team": "NYR",
+      "opp": "PHI",
+      "isHome": false,
+      "position": "C",
+      "prop": "sog3",
+      "chancePct": 44.4,
+      "grade": "A",
+      "lineupStatus": "dressed",
+      "softD": false,
+      "toughD": false,
+      "h2h": "A+",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "safest": [
+   {
+    "key": "8478403:point|8478483:point",
+    "section": "🛡️ Safest",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 60.5,
+    "fair": -153,
+    "starRank": 1,
+    "star": 1,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478403,
+      "name": "Jack Eichel",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 75.2,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8478483,
+      "name": "Mitch Marner",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 71.8,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A+",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8475913:point|8478403:point",
+    "section": "🛡️ Safest",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 58,
+    "fair": -138,
+    "starRank": 2,
+    "star": 0.999,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478403,
+      "name": "Jack Eichel",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 75.2,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8475913,
+      "name": "Mark Stone",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 68.9,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480039:point|8480069:point",
+    "section": "🛡️ Safest",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 56.1,
+    "fair": -128,
+    "starRank": 3,
+    "star": 0.997,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480069,
+      "name": "Cale Makar",
+      "team": "COL",
+      "opp": "NYI",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 71.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480039,
+      "name": "Martin Necas",
+      "team": "COL",
+      "opp": "NYI",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 69.9,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "due": [
+   {
+    "key": "8476448:goal|8478403:point",
+    "section": "🔥 Heating up",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 21.2,
+    "fair": 371,
+    "starRank": 1,
+    "star": 0.912,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8476448,
+      "name": "William Karlsson",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 25.2,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 290,
+       "bestBook": "BR",
+       "books": {
+        "DK": 240,
+        "FD": 240,
+        "MGM": 270,
+        "BR": 290,
+        "BOV": 235
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406430627_13L42133Q1562291801Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=12857545",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066550-8577337&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458453227|{wagerAmount}"
+       }
+      },
+      "edge": -0.4
+     },
+     {
+      "playerId": 8478403,
+      "name": "Jack Eichel",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 75.2,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8476448:goal|8478483:point",
+    "section": "🔥 Heating up",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 20.3,
+    "fair": 393,
+    "starRank": 2,
+    "star": 0.877,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8476448,
+      "name": "William Karlsson",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 25.2,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 290,
+       "bestBook": "BR",
+       "books": {
+        "DK": 240,
+        "FD": 240,
+        "MGM": 270,
+        "BR": 290,
+        "BOV": 235
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406430627_13L42133Q1562291801Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=12857545",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066550-8577337&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458453227|{wagerAmount}"
+       }
+      },
+      "edge": -0.4
+     },
+     {
+      "playerId": 8478483,
+      "name": "Mitch Marner",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 71.8,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A+",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8477964:goal|8478403:point",
+    "section": "🔥 Heating up",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 18.1,
+    "fair": 452,
+    "starRank": 3,
+    "star": 0.751,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8477964,
+      "name": "Ivan Barbashev",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 21.5,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 300,
+       "bestBook": "BR",
+       "books": {
+        "DK": 245,
+        "FD": 290,
+        "MGM": 250,
+        "BR": 300,
+        "BOV": 270
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406430728_13L42133Q1-140911207Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=12858526",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066280-8576816&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458436224|{wagerAmount}"
+       }
+      },
+      "edge": -3.5
+     },
+     {
+      "playerId": 8478403,
+      "name": "Jack Eichel",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 75.2,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "soft": [
+   {
+    "key": "8478403:point|8478483:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 60.5,
+    "fair": -153,
+    "starRank": 1,
+    "star": 1,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478403,
+      "name": "Jack Eichel",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 75.2,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8478483,
+      "name": "Mitch Marner",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 71.8,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A+",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8475913:point|8478403:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 58,
+    "fair": -138,
+    "starRank": 2,
+    "star": 0.999,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478403,
+      "name": "Jack Eichel",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 75.2,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8475913,
+      "name": "Mark Stone",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 68.9,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480039:point|8480069:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 56.1,
+    "fair": -128,
+    "starRank": 3,
+    "star": 0.997,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480069,
+      "name": "Cale Makar",
+      "team": "COL",
+      "opp": "NYI",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 71.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480039,
+      "name": "Martin Necas",
+      "team": "COL",
+      "opp": "NYI",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 69.9,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "stacks": [
+   {
+    "key": "8478403:point|8478483:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 60.5,
+    "fair": -153,
+    "starRank": 1,
+    "star": 1,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478403,
+      "name": "Jack Eichel",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 75.2,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8478483,
+      "name": "Mitch Marner",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 71.8,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A+",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8475913:point|8478403:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 58,
+    "fair": -138,
+    "starRank": 2,
+    "star": 0.999,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478403,
+      "name": "Jack Eichel",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 75.2,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8475913,
+      "name": "Mark Stone",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 68.9,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480039:point|8480069:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 56.1,
+    "fair": -128,
+    "starRank": 3,
+    "star": 0.997,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480069,
+      "name": "Cale Makar",
+      "team": "COL",
+      "opp": "NYI",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 71.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480039,
+      "name": "Martin Necas",
+      "team": "COL",
+      "opp": "NYI",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 69.9,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8475913:point|8478483:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 55.4,
+    "fair": -124,
+    "starRank": null,
+    "star": 0.996,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478483,
+      "name": "Mitch Marner",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 71.8,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A+",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8475913,
+      "name": "Mark Stone",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 68.9,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8483445:point|8484153:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 55.2,
+    "fair": -123,
+    "starRank": null,
+    "star": 0.995,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484153,
+      "name": "Leo Carlsson",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 70.3,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8483445,
+      "name": "Cutter Gauthier",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8484153:point|8484762:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 52.1,
+    "fair": -109,
+    "starRank": null,
+    "star": 0.988,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484153,
+      "name": "Leo Carlsson",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 70.3,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8484762,
+      "name": "Beckett Sennecke",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 66.2,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "balanced:goal": [
+   {
+    "key": "8478403:goal|8483445:goal",
+    "section": "🚨 Goals",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 14.5,
+    "fair": 591,
+    "starRank": 2,
+    "star": 0.917,
+    "parlay": {
+     "book": "DK",
+     "legs": [
+      -135,
+      140
+     ],
+     "american": 318,
+     "dec": 4.178
+    },
+    "evPct": -27.5,
+    "legs": [
+     {
+      "playerId": 8483445,
+      "name": "Cutter Gauthier",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 38.9,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": -135,
+       "bestBook": "DK",
+       "books": {
+        "DK": -135,
+        "MGM": -155,
+        "FD": -145,
+        "BR": -148,
+        "BOV": -141
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397997028%232406426616_13L42133Q1-312822071Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52625-5063683-8571177&type=Single",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634350061&selectionId=44992509",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410728?coupon={pickType}|4458421330|{wagerAmount}"
+       }
+      },
+      "edge": -18.5
+     },
+     {
+      "playerId": 8478403,
+      "name": "Jack Eichel",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 37.2,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": {
+       "best": 140,
+       "bestBook": "DK",
+       "books": {
+        "DK": 140,
+        "FD": 125,
+        "MGM": 135,
+        "BR": 118,
+        "BOV": 127
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406430452_13L42133Q1-515191351Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=12496383",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066315-8576870&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458427444|{wagerAmount}"
+       }
+      },
+      "edge": -4.5
+     }
+    ]
+   },
+   {
+    "key": "8484153:goal|8484801:goal",
+    "section": "🚨 Goals",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 11.7,
+    "fair": 755,
+    "starRank": 1,
+    "star": 0.93,
+    "parlay": {
+     "book": "MGM",
+     "legs": [
+      200,
+      140
+     ],
+     "american": 620,
+     "dec": 7.2
+    },
+    "evPct": -15.3,
+    "legs": [
+     {
+      "playerId": 8484153,
+      "name": "Leo Carlsson",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 34.3,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": {
+       "best": 200,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 185,
+        "MGM": 200,
+        "FD": 170,
+        "BR": 145,
+        "BOV": 168
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397997028%232406426489_13L42133Q1-338491320Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52625-5063934-8571744&type=Single",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634350061&selectionId=51950508",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410728?coupon={pickType}|4458447640|{wagerAmount}"
+       }
+      },
+      "edge": 1
+     },
+     {
+      "playerId": 8484801,
+      "name": "Macklin Celebrini",
+      "team": "SJS",
+      "opp": "VGK",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 34.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "F",
+      "book": {
+       "best": 140,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 130,
+        "FD": 135,
+        "MGM": 140,
+        "BR": 140,
+        "BOV": 132
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406431006_13L42133Q11248174323Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=70664823",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066378-8576996&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458453252|{wagerAmount}"
+       }
+      },
+      "edge": -7.6
+     }
+    ]
+   },
+   {
+    "key": "8480039:goal|8484762:goal",
+    "section": "🚨 Goals",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 11.4,
+    "fair": 775,
+    "starRank": 3,
+    "star": 0.899,
+    "parlay": {
+     "book": "MGM",
+     "legs": [
+      130,
+      175
+     ],
+     "american": 532,
+     "dec": 6.325
+    },
+    "evPct": -22,
+    "legs": [
+     {
+      "playerId": 8484762,
+      "name": "Beckett Sennecke",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 34,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 132,
+       "bestBook": "BR",
+       "books": {
+        "DK": 130,
+        "MGM": 130,
+        "FD": 130,
+        "BR": 132,
+        "BOV": 125
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397997028%232406426762_13L42133Q1-426961209Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52625-5063645-8571105&type=Single",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634350061&selectionId=70260728",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410728?coupon={pickType}|4458413207|{wagerAmount}"
+       }
+      },
+      "edge": -9.1
+     },
+     {
+      "playerId": 8480039,
+      "name": "Martin Necas",
+      "team": "COL",
+      "opp": "NYI",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 33.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 175,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 170,
+        "MGM": 175,
+        "FD": 165,
+        "BR": 163,
+        "BOV": 163
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397997668%232406427364_13L42133Q1-2054815757Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52623-5065647-8575391&type=Single",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634344580&selectionId=20852668",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410779?coupon={pickType}|4458447159|{wagerAmount}"
+       }
+      },
+      "edge": -2.8
+     }
+    ]
+   }
+  ],
+  "balanced:point": [
+   {
+    "key": "8478403:point|8478483:point",
+    "section": "🍎 Points",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 60.5,
+    "fair": -153,
+    "starRank": 1,
+    "star": 1,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478403,
+      "name": "Jack Eichel",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 75.2,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8478483,
+      "name": "Mitch Marner",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 71.8,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A+",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480039:point|8480069:point",
+    "section": "🍎 Points",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 56.1,
+    "fair": -128,
+    "starRank": 2,
+    "star": 0.997,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480069,
+      "name": "Cale Makar",
+      "team": "COL",
+      "opp": "NYI",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 71.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480039,
+      "name": "Martin Necas",
+      "team": "COL",
+      "opp": "NYI",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 69.9,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8483445:point|8484153:point",
+    "section": "🍎 Points",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 55.2,
+    "fair": -123,
+    "starRank": 3,
+    "star": 0.995,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484153,
+      "name": "Leo Carlsson",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 70.3,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8483445,
+      "name": "Cutter Gauthier",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "balanced:sog3": [
+   {
+    "key": "8478403:sog3|8483445:sog3",
+    "section": "🏒 Shots",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 41.5,
+    "fair": 141,
+    "starRank": 1,
+    "star": 1,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8483445,
+      "name": "Cutter Gauthier",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "L",
+      "prop": "sog3",
+      "chancePct": 67.7,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8478403,
+      "name": "Jack Eichel",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "sog3",
+      "chancePct": 61.3,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480069:sog3|8484801:sog3",
+    "section": "🏒 Shots",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 34.3,
+    "fair": 191,
+    "starRank": 2,
+    "star": 0.988,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480069,
+      "name": "Cale Makar",
+      "team": "COL",
+      "opp": "NYI",
+      "isHome": true,
+      "position": "D",
+      "prop": "sog3",
+      "chancePct": 59.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8484801,
+      "name": "Macklin Celebrini",
+      "team": "SJS",
+      "opp": "VGK",
+      "isHome": false,
+      "position": "C",
+      "prop": "sog3",
+      "chancePct": 57.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8477500:sog3|8484762:sog3",
+    "section": "🏒 Shots",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 28.4,
+    "fair": 252,
+    "starRank": 3,
+    "star": 0.958,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8477500,
+      "name": "Bo Horvat",
+      "team": "NYI",
+      "opp": "COL",
+      "isHome": false,
+      "position": "C",
+      "prop": "sog3",
+      "chancePct": 56.3,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8484762,
+      "name": "Beckett Sennecke",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "R",
+      "prop": "sog3",
+      "chancePct": 50.5,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "safe:balanced": [
+   {
+    "key": "8478403:point|8478483:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 60.5,
+    "fair": -153,
+    "starRank": 1,
+    "star": 1,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478403,
+      "name": "Jack Eichel",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 75.2,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8478483,
+      "name": "Mitch Marner",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 71.8,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A+",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480039:point|8480069:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 56.1,
+    "fair": -128,
+    "starRank": 2,
+    "star": 0.997,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480069,
+      "name": "Cale Makar",
+      "team": "COL",
+      "opp": "NYI",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 71.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480039,
+      "name": "Martin Necas",
+      "team": "COL",
+      "opp": "NYI",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 69.9,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8483445:point|8484153:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 55.2,
+    "fair": -123,
+    "starRank": 3,
+    "star": 0.995,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484153,
+      "name": "Leo Carlsson",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 70.3,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8483445,
+      "name": "Cutter Gauthier",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8477500:sog3|8484801:sog3",
+    "section": "🏒 Shots",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 32.4,
+    "fair": 208,
+    "starRank": null,
+    "star": 0.981,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484801,
+      "name": "Macklin Celebrini",
+      "team": "SJS",
+      "opp": "VGK",
+      "isHome": false,
+      "position": "C",
+      "prop": "sog3",
+      "chancePct": 57.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8477500,
+      "name": "Bo Horvat",
+      "team": "NYI",
+      "opp": "COL",
+      "isHome": false,
+      "position": "C",
+      "prop": "sog3",
+      "chancePct": 56.3,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "safe:safest": [
+   {
+    "key": "8478403:point|8478483:point",
+    "section": "🛡️ Safest",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 60.5,
+    "fair": -153,
+    "starRank": 1,
+    "star": 1,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478403,
+      "name": "Jack Eichel",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 75.2,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8478483,
+      "name": "Mitch Marner",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 71.8,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A+",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8475913:point|8478403:point",
+    "section": "🛡️ Safest",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 58,
+    "fair": -138,
+    "starRank": 2,
+    "star": 0.999,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478403,
+      "name": "Jack Eichel",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 75.2,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8475913,
+      "name": "Mark Stone",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 68.9,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480039:point|8480069:point",
+    "section": "🛡️ Safest",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 56.1,
+    "fair": -128,
+    "starRank": 3,
+    "star": 0.997,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480069,
+      "name": "Cale Makar",
+      "team": "COL",
+      "opp": "NYI",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 71.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480039,
+      "name": "Martin Necas",
+      "team": "COL",
+      "opp": "NYI",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 69.9,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "safe:due": [],
+  "safe:soft": [
+   {
+    "key": "8478403:point|8478483:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 60.5,
+    "fair": -153,
+    "starRank": 1,
+    "star": 1,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478403,
+      "name": "Jack Eichel",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 75.2,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8478483,
+      "name": "Mitch Marner",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 71.8,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A+",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8475913:point|8478403:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 58,
+    "fair": -138,
+    "starRank": 2,
+    "star": 0.999,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478403,
+      "name": "Jack Eichel",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 75.2,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8475913,
+      "name": "Mark Stone",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 68.9,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480039:point|8480069:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 56.1,
+    "fair": -128,
+    "starRank": 3,
+    "star": 0.997,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480069,
+      "name": "Cale Makar",
+      "team": "COL",
+      "opp": "NYI",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 71.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480039,
+      "name": "Martin Necas",
+      "team": "COL",
+      "opp": "NYI",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 69.9,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "safe:stacks": [
+   {
+    "key": "8478403:point|8478483:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 60.5,
+    "fair": -153,
+    "starRank": 1,
+    "star": 1,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478403,
+      "name": "Jack Eichel",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 75.2,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8478483,
+      "name": "Mitch Marner",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 71.8,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A+",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8475913:point|8478403:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 58,
+    "fair": -138,
+    "starRank": 2,
+    "star": 0.999,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478403,
+      "name": "Jack Eichel",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 75.2,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8475913,
+      "name": "Mark Stone",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 68.9,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480039:point|8480069:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 56.1,
+    "fair": -128,
+    "starRank": 3,
+    "star": 0.997,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480069,
+      "name": "Cale Makar",
+      "team": "COL",
+      "opp": "NYI",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 71.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480039,
+      "name": "Martin Necas",
+      "team": "COL",
+      "opp": "NYI",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 69.9,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8475913:point|8478483:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 55.4,
+    "fair": -124,
+    "starRank": null,
+    "star": 0.996,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478483,
+      "name": "Mitch Marner",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 71.8,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A+",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8475913,
+      "name": "Mark Stone",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 68.9,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8483445:point|8484153:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 55.2,
+    "fair": -123,
+    "starRank": null,
+    "star": 0.995,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484153,
+      "name": "Leo Carlsson",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 70.3,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8483445,
+      "name": "Cutter Gauthier",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8484153:point|8484762:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 52.1,
+    "fair": -109,
+    "starRank": null,
+    "star": 0.988,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484153,
+      "name": "Leo Carlsson",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 70.3,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8484762,
+      "name": "Beckett Sennecke",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 66.2,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "mid:balanced": [
+   {
+    "key": "8478397:point|8484803:point",
+    "section": "✨ Stars align: teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 25,
+    "fair": 300,
+    "starRank": null,
+    "star": 0.132,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484803,
+      "name": "Trevor Connelly",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 48,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": null,
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8478397,
+      "name": "Rasmus Andersson",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 46.5,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8475798:goal|8484153:point",
+    "section": "✨ Stars align: teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 25,
+    "fair": 301,
+    "starRank": 1,
+    "star": 0.981,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8475798,
+      "name": "Mikael Granlund",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 31.7,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": {
+       "best": 235,
+       "bestBook": "DK",
+       "books": {
+        "DK": 235,
+        "MGM": 220,
+        "FD": 200,
+        "BR": 210,
+        "BOV": 205
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397997028%232406425960_13L42133Q1442103846Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52625-5064002-8571880&type=Single",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634350061&selectionId=11133520",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410728?coupon={pickType}|4458421420|{wagerAmount}"
+       }
+      },
+      "edge": 1.8
+     },
+     {
+      "playerId": 8484153,
+      "name": "Leo Carlsson",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 70.3,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8478403:goal|8483445:goal",
+    "section": "🚨 Goals",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 14.5,
+    "fair": 591,
+    "starRank": 2,
+    "star": 0.917,
+    "parlay": {
+     "book": "DK",
+     "legs": [
+      -135,
+      140
+     ],
+     "american": 318,
+     "dec": 4.178
+    },
+    "evPct": -27.5,
+    "legs": [
+     {
+      "playerId": 8483445,
+      "name": "Cutter Gauthier",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 38.9,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": -135,
+       "bestBook": "DK",
+       "books": {
+        "DK": -135,
+        "MGM": -155,
+        "FD": -145,
+        "BR": -148,
+        "BOV": -141
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397997028%232406426616_13L42133Q1-312822071Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52625-5063683-8571177&type=Single",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634350061&selectionId=44992509",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410728?coupon={pickType}|4458421330|{wagerAmount}"
+       }
+      },
+      "edge": -18.5
+     },
+     {
+      "playerId": 8478403,
+      "name": "Jack Eichel",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 37.2,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": {
+       "best": 140,
+       "bestBook": "DK",
+       "books": {
+        "DK": 140,
+        "FD": 125,
+        "MGM": 135,
+        "BR": 118,
+        "BOV": 127
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406430452_13L42133Q1-515191351Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=12496383",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066315-8576870&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458427444|{wagerAmount}"
+       }
+      },
+      "edge": -4.5
+     }
+    ]
+   },
+   {
+    "key": "8484762:goal|8484801:goal",
+    "section": "🚨 Goals",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 11.6,
+    "fair": 763,
+    "starRank": null,
+    "star": 0.894,
+    "parlay": {
+     "book": "BR",
+     "legs": [
+      140,
+      132
+     ],
+     "american": 457,
+     "dec": 5.568
+    },
+    "evPct": -25.8,
+    "legs": [
+     {
+      "playerId": 8484801,
+      "name": "Macklin Celebrini",
+      "team": "SJS",
+      "opp": "VGK",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 34.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "F",
+      "book": {
+       "best": 140,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 130,
+        "FD": 135,
+        "MGM": 140,
+        "BR": 140,
+        "BOV": 132
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406431006_13L42133Q11248174323Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=70664823",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066378-8576996&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458453252|{wagerAmount}"
+       }
+      },
+      "edge": -7.6
+     },
+     {
+      "playerId": 8484762,
+      "name": "Beckett Sennecke",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 34,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 132,
+       "bestBook": "BR",
+       "books": {
+        "DK": 130,
+        "MGM": 130,
+        "FD": 130,
+        "BR": 132,
+        "BOV": 125
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397997028%232406426762_13L42133Q1-426961209Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52625-5063645-8571105&type=Single",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634350061&selectionId=70260728",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410728?coupon={pickType}|4458413207|{wagerAmount}"
+       }
+      },
+      "edge": -9.1
+     }
+    ]
+   },
+   {
+    "key": "8477447:point|8478109:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 24.6,
+    "fair": 307,
+    "starRank": null,
+    "star": 0.105,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478109,
+      "name": "Victor Olofsson",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 47.4,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8477447,
+      "name": "Shea Theodore",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 46.3,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8476448:point|8476455:point",
+    "section": "▲ Soft matchup",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 24.4,
+    "fair": 309,
+    "starRank": null,
+    "star": 0.095,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8476455,
+      "name": "Gabriel Landeskog",
+      "team": "COL",
+      "opp": "NYI",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 50.2,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8476448,
+      "name": "William Karlsson",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 48.7,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8477964:goal|8478483:point",
+    "section": "🔥 Heating up",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 17.3,
+    "fair": 478,
+    "starRank": null,
+    "star": 0.688,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8477964,
+      "name": "Ivan Barbashev",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 21.5,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 300,
+       "bestBook": "BR",
+       "books": {
+        "DK": 245,
+        "FD": 290,
+        "MGM": 250,
+        "BR": 300,
+        "BOV": 270
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406430728_13L42133Q1-140911207Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=12858526",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066280-8576816&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458436224|{wagerAmount}"
+       }
+      },
+      "edge": -3.5
+     },
+     {
+      "playerId": 8478483,
+      "name": "Mitch Marner",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 71.8,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A+",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8482159:point|8484387:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 24.6,
+    "fair": 307,
+    "starRank": null,
+    "star": 0.208,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484387,
+      "name": "Matvei Michkov",
+      "team": "PHI",
+      "opp": "NYR",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 47.2,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": false,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8482159,
+      "name": "Tyson Foerster",
+      "team": "PHI",
+      "opp": "NYR",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 46.5,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": false,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480069:sog3|8484227:sog3",
+    "section": "🏒 Shots",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 24.7,
+    "fair": 305,
+    "starRank": 3,
+    "star": 0.916,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480069,
+      "name": "Cale Makar",
+      "team": "COL",
+      "opp": "NYI",
+      "isHome": true,
+      "position": "D",
+      "prop": "sog3",
+      "chancePct": 59.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8484227,
+      "name": "Will Smith",
+      "team": "SJS",
+      "opp": "VGK",
+      "isHome": false,
+      "position": "C",
+      "prop": "sog3",
+      "chancePct": 41.4,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "mid:safest": [
+   {
+    "key": "8478397:point|8484803:point",
+    "section": "🛡️ Safest",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 25,
+    "fair": 300,
+    "starRank": 3,
+    "star": 0.132,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484803,
+      "name": "Trevor Connelly",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 48,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": null,
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8478397,
+      "name": "Rasmus Andersson",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 46.5,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8475798:goal|8484153:point",
+    "section": "🛡️ Safest",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 25,
+    "fair": 301,
+    "starRank": 1,
+    "star": 0.981,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8475798,
+      "name": "Mikael Granlund",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 31.7,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": {
+       "best": 235,
+       "bestBook": "DK",
+       "books": {
+        "DK": 235,
+        "MGM": 220,
+        "FD": 200,
+        "BR": 210,
+        "BOV": 205
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397997028%232406425960_13L42133Q1442103846Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52625-5064002-8571880&type=Single",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634350061&selectionId=11133520",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410728?coupon={pickType}|4458421420|{wagerAmount}"
+       }
+      },
+      "edge": 1.8
+     },
+     {
+      "playerId": 8484153,
+      "name": "Leo Carlsson",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 70.3,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480015:sog3|8484801:sog3",
+    "section": "🛡️ Safest",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 24.9,
+    "fair": 301,
+    "starRank": 2,
+    "star": 0.971,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484801,
+      "name": "Macklin Celebrini",
+      "team": "SJS",
+      "opp": "VGK",
+      "isHome": false,
+      "position": "C",
+      "prop": "sog3",
+      "chancePct": 57.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480015,
+      "name": "Owen Tippett",
+      "team": "PHI",
+      "opp": "NYR",
+      "isHome": true,
+      "position": "R",
+      "prop": "sog3",
+      "chancePct": 43.3,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": false,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "mid:due": [
+   {
+    "key": "8476448:goal|8478403:point",
+    "section": "🔥 Heating up",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 21.2,
+    "fair": 371,
+    "starRank": 1,
+    "star": 0.912,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8476448,
+      "name": "William Karlsson",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 25.2,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 290,
+       "bestBook": "BR",
+       "books": {
+        "DK": 240,
+        "FD": 240,
+        "MGM": 270,
+        "BR": 290,
+        "BOV": 235
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406430627_13L42133Q1562291801Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=12857545",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066550-8577337&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458453227|{wagerAmount}"
+       }
+      },
+      "edge": -0.4
+     },
+     {
+      "playerId": 8478403,
+      "name": "Jack Eichel",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 75.2,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8476448:goal|8478483:point",
+    "section": "🔥 Heating up",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 20.3,
+    "fair": 393,
+    "starRank": 2,
+    "star": 0.877,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8476448,
+      "name": "William Karlsson",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 25.2,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 290,
+       "bestBook": "BR",
+       "books": {
+        "DK": 240,
+        "FD": 240,
+        "MGM": 270,
+        "BR": 290,
+        "BOV": 235
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406430627_13L42133Q1562291801Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=12857545",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066550-8577337&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458453227|{wagerAmount}"
+       }
+      },
+      "edge": -0.4
+     },
+     {
+      "playerId": 8478483,
+      "name": "Mitch Marner",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 71.8,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A+",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8477964:goal|8478403:point",
+    "section": "🔥 Heating up",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 18.1,
+    "fair": 452,
+    "starRank": 3,
+    "star": 0.751,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8477964,
+      "name": "Ivan Barbashev",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 21.5,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 300,
+       "bestBook": "BR",
+       "books": {
+        "DK": 245,
+        "FD": 290,
+        "MGM": 250,
+        "BR": 300,
+        "BOV": 270
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406430728_13L42133Q1-140911207Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=12858526",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066280-8576816&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458436224|{wagerAmount}"
+       }
+      },
+      "edge": -3.5
+     },
+     {
+      "playerId": 8478403,
+      "name": "Jack Eichel",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 75.2,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "mid:soft": [
+   {
+    "key": "8478397:point|8484803:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 25,
+    "fair": 300,
+    "starRank": 2,
+    "star": 0.132,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484803,
+      "name": "Trevor Connelly",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 48,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": null,
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8478397,
+      "name": "Rasmus Andersson",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 46.5,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8475798:goal|8484153:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 25,
+    "fair": 301,
+    "starRank": 1,
+    "star": 0.981,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8475798,
+      "name": "Mikael Granlund",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 31.7,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": {
+       "best": 235,
+       "bestBook": "DK",
+       "books": {
+        "DK": 235,
+        "MGM": 220,
+        "FD": 200,
+        "BR": 210,
+        "BOV": 205
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397997028%232406425960_13L42133Q1442103846Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52625-5064002-8571880&type=Single",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634350061&selectionId=11133520",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410728?coupon={pickType}|4458421420|{wagerAmount}"
+       }
+      },
+      "edge": 1.8
+     },
+     {
+      "playerId": 8484153,
+      "name": "Leo Carlsson",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 70.3,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8477447:point|8484803:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 24.9,
+    "fair": 302,
+    "starRank": 3,
+    "star": 0.131,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484803,
+      "name": "Trevor Connelly",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 48,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": null,
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8477447,
+      "name": "Shea Theodore",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 46.3,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "mid:stacks": [
+   {
+    "key": "8478397:point|8484803:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 25,
+    "fair": 300,
+    "starRank": null,
+    "star": 0.132,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484803,
+      "name": "Trevor Connelly",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 48,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": null,
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8478397,
+      "name": "Rasmus Andersson",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 46.5,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8475798:goal|8484153:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 25,
+    "fair": 301,
+    "starRank": 1,
+    "star": 0.981,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8475798,
+      "name": "Mikael Granlund",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 31.7,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": {
+       "best": 235,
+       "bestBook": "DK",
+       "books": {
+        "DK": 235,
+        "MGM": 220,
+        "FD": 200,
+        "BR": 210,
+        "BOV": 205
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397997028%232406425960_13L42133Q1442103846Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52625-5064002-8571880&type=Single",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634350061&selectionId=11133520",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410728?coupon={pickType}|4458421420|{wagerAmount}"
+       }
+      },
+      "edge": 1.8
+     },
+     {
+      "playerId": 8484153,
+      "name": "Leo Carlsson",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 70.3,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8477447:point|8484803:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 24.9,
+    "fair": 302,
+    "starRank": null,
+    "star": 0.131,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484803,
+      "name": "Trevor Connelly",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 48,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": null,
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8477447,
+      "name": "Shea Theodore",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 46.3,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8475798:goal|8483445:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 24.9,
+    "fair": 302,
+    "starRank": 2,
+    "star": 0.981,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8475798,
+      "name": "Mikael Granlund",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 31.7,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": {
+       "best": 235,
+       "bestBook": "DK",
+       "books": {
+        "DK": 235,
+        "MGM": 220,
+        "FD": 200,
+        "BR": 210,
+        "BOV": 205
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397997028%232406425960_13L42133Q1442103846Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52625-5064002-8571880&type=Single",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634350061&selectionId=11133520",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410728?coupon={pickType}|4458421420|{wagerAmount}"
+       }
+      },
+      "edge": 1.8
+     },
+     {
+      "playerId": 8483445,
+      "name": "Cutter Gauthier",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8478109:point|8478397:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 24.7,
+    "fair": 305,
+    "starRank": null,
+    "star": 0.117,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478109,
+      "name": "Victor Olofsson",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 47.4,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8478397,
+      "name": "Rasmus Andersson",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 46.5,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8482159:point|8484387:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 24.6,
+    "fair": 307,
+    "starRank": 3,
+    "star": 0.208,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484387,
+      "name": "Matvei Michkov",
+      "team": "PHI",
+      "opp": "NYR",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 47.2,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": false,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8482159,
+      "name": "Tyson Foerster",
+      "team": "PHI",
+      "opp": "NYR",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 46.5,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": false,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "long:balanced": [
+   {
+    "key": "8476881:goal|8484153:goal",
+    "section": "🚨 Goals",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 9.9,
+    "fair": 905,
+    "starRank": 2,
+    "star": 0.833,
+    "parlay": {
+     "book": "DK",
+     "legs": [
+      185,
+      205
+     ],
+     "american": 769,
+     "dec": 8.692
+    },
+    "evPct": -16.4,
+    "legs": [
+     {
+      "playerId": 8484153,
+      "name": "Leo Carlsson",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 34.3,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": {
+       "best": 200,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 185,
+        "MGM": 200,
+        "FD": 170,
+        "BR": 145,
+        "BOV": 168
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397997028%232406426489_13L42133Q1-338491320Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52625-5063934-8571744&type=Single",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634350061&selectionId=51950508",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410728?coupon={pickType}|4458447640|{wagerAmount}"
+       }
+      },
+      "edge": 1
+     },
+     {
+      "playerId": 8476881,
+      "name": "Tomas Hertl",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 29,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A+",
+      "book": {
+       "best": 205,
+       "bestBook": "DK",
+       "books": {
+        "DK": 205,
+        "FD": 195,
+        "MGM": 185,
+        "BR": 195,
+        "BOV": 195
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406430547_13L42133Q1-1355410123Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=12456546",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066487-8577210&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458436216|{wagerAmount}"
+       }
+      },
+      "edge": -3.8
+     }
+    ]
+   },
+   {
+    "key": "8475913:goal|8480012:goal",
+    "section": "🚨 Goals",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 9.9,
+    "fair": 907,
+    "starRank": 1,
+    "star": 0.881,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8475913,
+      "name": "Mark Stone",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 33,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 155,
+       "bestBook": "FD",
+       "books": {
+        "DK": 145,
+        "FD": 155,
+        "MGM": 155,
+        "BR": 143,
+        "BOV": 147
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406430643_13L42133Q11815466653Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=12449403",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066404-8577048&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458427480|{wagerAmount}"
+       }
+      },
+      "edge": -6.2
+     },
+     {
+      "playerId": 8480012,
+      "name": "Elias Pettersson",
+      "team": "VAN",
+      "opp": "ANA",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 30.1,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8478445:goal|8480748:goal",
+    "section": "💰 Value",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 5.8,
+    "fair": 1634,
+    "starRank": null,
+    "star": 0.178,
+    "parlay": {
+     "book": "BR",
+     "legs": [
+      350,
+      460
+     ],
+     "american": 2420,
+     "dec": 25.2
+    },
+    "evPct": 9.7,
+    "legs": [
+     {
+      "playerId": 8478445,
+      "name": "Mathew Barzal",
+      "team": "NYI",
+      "opp": "COL",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 26.7,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "D",
+      "book": {
+       "best": 360,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 275,
+        "MGM": 360,
+        "FD": 320,
+        "BR": 350,
+        "BOV": 295
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397997668%232406427376_13L42133Q11265473560Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52623-5065672-8575445&type=Single",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634344580&selectionId=18568085",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410779?coupon={pickType}|4458447103|{wagerAmount}"
+       }
+      },
+      "edge": 5
+     },
+     {
+      "playerId": 8480748,
+      "name": "Kiefer Sherwood",
+      "team": "SJS",
+      "opp": "VGK",
+      "isHome": false,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 21.6,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "F",
+      "book": {
+       "best": 490,
+       "bestBook": "FD",
+       "books": {
+        "DK": 425,
+        "FD": 490,
+        "MGM": 425,
+        "BR": 460,
+        "BOV": 450
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406430946_13L42133Q1-1222277888Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=21751893",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066343-8576924&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458427460|{wagerAmount}"
+       }
+      },
+      "edge": 4.7
+     }
+    ]
+   },
+   {
+    "key": "8473986:goal|8478397:point",
+    "section": "▲ Soft matchup",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 9.9,
+    "fair": 910,
+    "starRank": null,
+    "star": 0.006,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8473986,
+      "name": "Alex Killorn",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 21.3,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 370,
+       "bestBook": "FD",
+       "books": {
+        "DK": 300,
+        "MGM": 250,
+        "FD": 370,
+        "BR": 360,
+        "BOV": 340
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397997028%232406425978_13L42133Q1-1817883070Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52625-5063613-8571042&type=Single",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634350061&selectionId=9552865",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410728?coupon={pickType}|4458413199|{wagerAmount}"
+       }
+      },
+      "edge": 0
+     },
+     {
+      "playerId": 8478397,
+      "name": "Rasmus Andersson",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 46.5,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8476448:goal|8483445:goal",
+    "section": "▲ Soft matchup",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 9.8,
+    "fair": 920,
+    "starRank": 3,
+    "star": 0.786,
+    "parlay": {
+     "book": "BR",
+     "legs": [
+      -148,
+      290
+     ],
+     "american": 554,
+     "dec": 6.535
+    },
+    "evPct": -26.8,
+    "legs": [
+     {
+      "playerId": 8483445,
+      "name": "Cutter Gauthier",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 38.9,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": -135,
+       "bestBook": "DK",
+       "books": {
+        "DK": -135,
+        "MGM": -155,
+        "FD": -145,
+        "BR": -148,
+        "BOV": -141
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397997028%232406426616_13L42133Q1-312822071Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52625-5063683-8571177&type=Single",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634350061&selectionId=44992509",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410728?coupon={pickType}|4458421330|{wagerAmount}"
+       }
+      },
+      "edge": -18.5
+     },
+     {
+      "playerId": 8476448,
+      "name": "William Karlsson",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 25.2,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 290,
+       "bestBook": "BR",
+       "books": {
+        "DK": 240,
+        "FD": 240,
+        "MGM": 270,
+        "BR": 290,
+        "BOV": 235
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406430627_13L42133Q1562291801Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=12857545",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066550-8577337&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458453227|{wagerAmount}"
+       }
+      },
+      "edge": -0.4
+     }
+    ]
+   },
+   {
+    "key": "8477964:goal|8482159:point",
+    "section": "🔥 Heating up",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 10,
+    "fair": 900,
+    "starRank": null,
+    "star": 0.058,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8477964,
+      "name": "Ivan Barbashev",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 21.5,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 300,
+       "bestBook": "BR",
+       "books": {
+        "DK": 245,
+        "FD": 290,
+        "MGM": 250,
+        "BR": 300,
+        "BOV": 270
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406430728_13L42133Q1-140911207Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=12858526",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066280-8576816&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458436224|{wagerAmount}"
+       }
+      },
+      "edge": -3.5
+     },
+     {
+      "playerId": 8482159,
+      "name": "Tyson Foerster",
+      "team": "PHI",
+      "opp": "NYR",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 46.5,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": false,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8482157:sog3|8484803:sog3",
+    "section": "🏒 Shots",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 10,
+    "fair": 902,
+    "starRank": null,
+    "star": 0.133,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8482157,
+      "name": "Will Cuylle",
+      "team": "NYR",
+      "opp": "PHI",
+      "isHome": false,
+      "position": "L",
+      "prop": "sog3",
+      "chancePct": 32.9,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": false,
+      "toughD": true,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8484803,
+      "name": "Trevor Connelly",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "L",
+      "prop": "sog3",
+      "chancePct": 30.4,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": null,
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "long:safest": [
+   {
+    "key": "8477964:goal|8482159:point",
+    "section": "🛡️ Safest",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 10,
+    "fair": 900,
+    "starRank": 2,
+    "star": 0.058,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8477964,
+      "name": "Ivan Barbashev",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 21.5,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 300,
+       "bestBook": "BR",
+       "books": {
+        "DK": 245,
+        "FD": 290,
+        "MGM": 250,
+        "BR": 300,
+        "BOV": 270
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406430728_13L42133Q1-140911207Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=12858526",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066280-8576816&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458436224|{wagerAmount}"
+       }
+      },
+      "edge": -3.5
+     },
+     {
+      "playerId": 8482159,
+      "name": "Tyson Foerster",
+      "team": "PHI",
+      "opp": "NYR",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 46.5,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": false,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8482159:sog3|8482476:sog3",
+    "section": "🛡️ Safest",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 10,
+    "fair": 901,
+    "starRank": 1,
+    "star": 0.134,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8482159,
+      "name": "Tyson Foerster",
+      "team": "PHI",
+      "opp": "NYR",
+      "isHome": true,
+      "position": "R",
+      "prop": "sog3",
+      "chancePct": 34.9,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": false,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8482476,
+      "name": "Emil Heineman",
+      "team": "NYI",
+      "opp": "COL",
+      "isHome": false,
+      "position": "L",
+      "prop": "sog3",
+      "chancePct": 28.6,
+      "grade": "C",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8477964:point|8480748:goal",
+    "section": "🛡️ Safest",
+    "rel": "opp",
+    "corr": 0.98,
+    "chancePct": 10,
+    "fair": 901,
+    "starRank": 3,
+    "star": 0.007,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480748,
+      "name": "Kiefer Sherwood",
+      "team": "SJS",
+      "opp": "VGK",
+      "isHome": false,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 21.6,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "F",
+      "book": {
+       "best": 490,
+       "bestBook": "FD",
+       "books": {
+        "DK": 425,
+        "FD": 490,
+        "MGM": 425,
+        "BR": 460,
+        "BOV": 450
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406430946_13L42133Q1-1222277888Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=21751893",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066343-8576924&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458427460|{wagerAmount}"
+       }
+      },
+      "edge": 4.7
+     },
+     {
+      "playerId": 8477964,
+      "name": "Ivan Barbashev",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 47.2,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "long:due": [
+   {
+    "key": "8477964:goal|8482159:point",
+    "section": "🔥 Heating up",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 10,
+    "fair": 900,
+    "starRank": 3,
+    "star": 0.058,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8477964,
+      "name": "Ivan Barbashev",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 21.5,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 300,
+       "bestBook": "BR",
+       "books": {
+        "DK": 245,
+        "FD": 290,
+        "MGM": 250,
+        "BR": 300,
+        "BOV": 270
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406430728_13L42133Q1-140911207Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=12858526",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066280-8576816&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458436224|{wagerAmount}"
+       }
+      },
+      "edge": -3.5
+     },
+     {
+      "playerId": 8482159,
+      "name": "Tyson Foerster",
+      "team": "PHI",
+      "opp": "NYR",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 46.5,
+      "grade": "B",
+      "lineupStatus": "dressed",
+      "softD": false,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8476448:goal|8483445:goal",
+    "section": "🔥 Heating up",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 9.8,
+    "fair": 920,
+    "starRank": 2,
+    "star": 0.786,
+    "parlay": {
+     "book": "BR",
+     "legs": [
+      -148,
+      290
+     ],
+     "american": 554,
+     "dec": 6.535
+    },
+    "evPct": -26.8,
+    "legs": [
+     {
+      "playerId": 8483445,
+      "name": "Cutter Gauthier",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 38.9,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": -135,
+       "bestBook": "DK",
+       "books": {
+        "DK": -135,
+        "MGM": -155,
+        "FD": -145,
+        "BR": -148,
+        "BOV": -141
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397997028%232406426616_13L42133Q1-312822071Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52625-5063683-8571177&type=Single",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634350061&selectionId=44992509",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410728?coupon={pickType}|4458421330|{wagerAmount}"
+       }
+      },
+      "edge": -18.5
+     },
+     {
+      "playerId": 8476448,
+      "name": "William Karlsson",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 25.2,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 290,
+       "bestBook": "BR",
+       "books": {
+        "DK": 240,
+        "FD": 240,
+        "MGM": 270,
+        "BR": 290,
+        "BOV": 235
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406430627_13L42133Q1562291801Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=12857545",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066550-8577337&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458453227|{wagerAmount}"
+       }
+      },
+      "edge": -0.4
+     }
+    ]
+   },
+   {
+    "key": "8476448:goal|8478403:goal",
+    "section": "🔥 Heating up",
+    "rel": "team",
+    "corr": 1,
+    "chancePct": 9.4,
+    "fair": 967,
+    "starRank": 1,
+    "star": 0.819,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478403,
+      "name": "Jack Eichel",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 37.2,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": {
+       "best": 140,
+       "bestBook": "DK",
+       "books": {
+        "DK": 140,
+        "FD": 125,
+        "MGM": 135,
+        "BR": 118,
+        "BOV": 127
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406430452_13L42133Q1-515191351Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=12496383",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066315-8576870&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458427444|{wagerAmount}"
+       }
+      },
+      "edge": -4.5
+     },
+     {
+      "playerId": 8476448,
+      "name": "William Karlsson",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 25.2,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 290,
+       "bestBook": "BR",
+       "books": {
+        "DK": 240,
+        "FD": 240,
+        "MGM": 270,
+        "BR": 290,
+        "BOV": 235
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406430627_13L42133Q1562291801Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=12857545",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066550-8577337&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458453227|{wagerAmount}"
+       }
+      },
+      "edge": -0.4
+     }
+    ]
+   }
+  ],
+  "long:soft": [
+   {
+    "key": "8476881:goal|8484153:goal",
+    "section": "▲ Soft matchup",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 9.9,
+    "fair": 905,
+    "starRank": 1,
+    "star": 0.833,
+    "parlay": {
+     "book": "DK",
+     "legs": [
+      185,
+      205
+     ],
+     "american": 769,
+     "dec": 8.692
+    },
+    "evPct": -16.4,
+    "legs": [
+     {
+      "playerId": 8484153,
+      "name": "Leo Carlsson",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 34.3,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": {
+       "best": 200,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 185,
+        "MGM": 200,
+        "FD": 170,
+        "BR": 145,
+        "BOV": 168
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397997028%232406426489_13L42133Q1-338491320Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52625-5063934-8571744&type=Single",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634350061&selectionId=51950508",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410728?coupon={pickType}|4458447640|{wagerAmount}"
+       }
+      },
+      "edge": 1
+     },
+     {
+      "playerId": 8476881,
+      "name": "Tomas Hertl",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 29,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A+",
+      "book": {
+       "best": 205,
+       "bestBook": "DK",
+       "books": {
+        "DK": 205,
+        "FD": 195,
+        "MGM": 185,
+        "BR": 195,
+        "BOV": 195
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406430547_13L42133Q1-1355410123Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=12456546",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066487-8577210&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458436216|{wagerAmount}"
+       }
+      },
+      "edge": -3.8
+     }
+    ]
+   },
+   {
+    "key": "8473986:goal|8478397:point",
+    "section": "▲ Soft matchup",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 9.9,
+    "fair": 910,
+    "starRank": 3,
+    "star": 0.006,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8473986,
+      "name": "Alex Killorn",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 21.3,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 370,
+       "bestBook": "FD",
+       "books": {
+        "DK": 300,
+        "MGM": 250,
+        "FD": 370,
+        "BR": 360,
+        "BOV": 340
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397997028%232406425978_13L42133Q1-1817883070Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52625-5063613-8571042&type=Single",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634350061&selectionId=9552865",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410728?coupon={pickType}|4458413199|{wagerAmount}"
+       }
+      },
+      "edge": 0
+     },
+     {
+      "playerId": 8478397,
+      "name": "Rasmus Andersson",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 46.5,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8475754:goal|8475913:goal",
+    "section": "▲ Soft matchup",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 9.9,
+    "fair": 913,
+    "starRank": 2,
+    "star": 0.81,
+    "parlay": {
+     "book": "FD",
+     "legs": [
+      155,
+      195
+     ],
+     "american": 652,
+     "dec": 7.523
+    },
+    "evPct": -21.4,
+    "legs": [
+     {
+      "playerId": 8475913,
+      "name": "Mark Stone",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 33,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 155,
+       "bestBook": "FD",
+       "books": {
+        "DK": 145,
+        "FD": 155,
+        "MGM": 155,
+        "BR": 143,
+        "BOV": 147
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406430643_13L42133Q11815466653Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=12449403",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066404-8577048&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458427480|{wagerAmount}"
+       }
+      },
+      "edge": -6.2
+     },
+     {
+      "playerId": 8475754,
+      "name": "Brock Nelson",
+      "team": "COL",
+      "opp": "NYI",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 29.9,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 200,
+       "bestBook": "BR",
+       "books": {
+        "DK": 195,
+        "MGM": 180,
+        "FD": 195,
+        "BR": 200,
+        "BOV": 190
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397997668%232406427361_13L42133Q12082714192Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52623-5065085-8574269&type=Single",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634344580&selectionId=12496418",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410779?coupon={pickType}|4458447186|{wagerAmount}"
+       }
+      },
+      "edge": -3.4
+     }
+    ]
+   }
+  ],
+  "long:stacks": [
+   {
+    "key": "8477964:point|8480748:goal",
+    "section": "⚔️ Opponents",
+    "rel": "opp",
+    "corr": 0.98,
+    "chancePct": 10,
+    "fair": 901,
+    "starRank": 2,
+    "star": 0.007,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480748,
+      "name": "Kiefer Sherwood",
+      "team": "SJS",
+      "opp": "VGK",
+      "isHome": false,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 21.6,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "F",
+      "book": {
+       "best": 490,
+       "bestBook": "FD",
+       "books": {
+        "DK": 425,
+        "FD": 490,
+        "MGM": 425,
+        "BR": 460,
+        "BOV": 450
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406430946_13L42133Q1-1222277888Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=21751893",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066343-8576924&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458427460|{wagerAmount}"
+       }
+      },
+      "edge": 4.7
+     },
+     {
+      "playerId": 8477964,
+      "name": "Ivan Barbashev",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 47.2,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480012:goal|8484153:goal",
+    "section": "⚔️ Opponents",
+    "rel": "opp",
+    "corr": 0.96,
+    "chancePct": 9.9,
+    "fair": 909,
+    "starRank": 1,
+    "star": 0.877,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484153,
+      "name": "Leo Carlsson",
+      "team": "ANA",
+      "opp": "VAN",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 34.3,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": {
+       "best": 200,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 185,
+        "MGM": 200,
+        "FD": 170,
+        "BR": 145,
+        "BOV": 168
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397997028%232406426489_13L42133Q1-338491320Q20",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52625-5063934-8571744&type=Single",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634350061&selectionId=51950508",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410728?coupon={pickType}|4458447640|{wagerAmount}"
+       }
+      },
+      "edge": 1
+     },
+     {
+      "playerId": 8480012,
+      "name": "Elias Pettersson",
+      "team": "VAN",
+      "opp": "ANA",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 30.1,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8478397:point|8478975:goal",
+    "section": "⚔️ Opponents",
+    "rel": "opp",
+    "corr": 0.98,
+    "chancePct": 9.9,
+    "fair": 911,
+    "starRank": 3,
+    "star": 0.004,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478975,
+      "name": "Mason Marchment",
+      "team": "SJS",
+      "opp": "VGK",
+      "isHome": false,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 21.7,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "F",
+      "book": {
+       "best": 370,
+       "bestBook": "BR",
+       "books": {
+        "DK": 295,
+        "FD": 350,
+        "MGM": 360,
+        "BR": 370,
+        "BOV": 325
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397998803%232406430951_13L42133Q1-1098340413Q20",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634358338&selectionId=38732463",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52626-5066424-8577088&type=Single",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410722?coupon={pickType}|4458453217|{wagerAmount}"
+       }
+      },
+      "edge": 0.4
+     },
+     {
+      "playerId": 8478397,
+      "name": "Rasmus Andersson",
+      "team": "VGK",
+      "opp": "SJS",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 46.5,
+      "grade": "B",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ]
+ }
+}
