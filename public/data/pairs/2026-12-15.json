@@ -1,0 +1,4860 @@
+{
+ "_meta": {
+  "slateDate": "2026-12-15",
+  "lockedAt": "2026-12-16T00:25:20.515Z",
+  "firstPuck": "2026-12-16T00:00:00Z",
+  "firstGame": "FLA@BOS",
+  "firstGameOfficial": false,
+  "late": true,
+  "backfilled": false,
+  "gamesLocked": [
+   "FLA@BOS",
+   "CGY@BUF",
+   "NYR@NJD",
+   "TBL@PIT",
+   "CAR@CBJ",
+   "LAK@DET",
+   "WPG@STL",
+   "SEA@NSH",
+   "TOR@MIN",
+   "NYI@UTA",
+   "WSH@DAL"
+  ],
+  "teamsOfficial": [],
+  "lineupsLoaded": false,
+  "poolGenerated": "2026-12-15 19:19",
+  "oddsLoaded": true,
+  "note": "Locked Pairs (src/lib/pairs.js, every mode, no boost). Never recomputed after this file is written."
+ },
+ "modes": {
+  "balanced": [
+   {
+    "key": "8478398:goal|8479420:goal",
+    "section": "🚨 Goals",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 14.1,
+    "fair": 611,
+    "starRank": 1,
+    "star": 1,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 37.7,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8478398,
+      "name": "Kyle Connor",
+      "team": "WPG",
+      "opp": "STL",
+      "isHome": false,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 37.3,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 115,
+       "bestBook": "FD",
+       "books": {
+        "DK": 100,
+        "BR": 114,
+        "BOV": 105,
+        "FD": 115,
+        "MGM": 115
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397850555%232405739624_13L42133Q1-1777575323Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410755?coupon={pickType}|4457261454|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634028695&selectionId=15710822",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52514-5052745-8548358&type=Single"
+       }
+      },
+      "edge": -9.2
+     }
+    ]
+   },
+   {
+    "key": "8476887:goal|8478864:goal",
+    "section": "🚨 Goals",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 13.9,
+    "fair": 619,
+    "starRank": 3,
+    "star": 0.995,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8476887,
+      "name": "Filip Forsberg",
+      "team": "NSH",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 37.3,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 145,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 135,
+        "BR": 138,
+        "FD": 140,
+        "BOV": 135,
+        "MGM": 145
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397827549%232405631891_13L42133Q1-1684754578Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410750?coupon={pickType}|4457291368|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634023562&selectionId=12496374",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52516-5052189-8547178&type=Single"
+       }
+      },
+      "edge": -3.5
+     },
+     {
+      "playerId": 8478864,
+      "name": "Kirill Kaprizov",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 37.3,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8477939:goal|8477942:goal",
+    "section": "💰 Value",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 8.5,
+    "fair": 1081,
+    "starRank": null,
+    "star": 0.032,
+    "parlay": {
+     "book": "FD",
+     "legs": [
+      350,
+      260
+     ],
+     "american": 1520,
+     "dec": 16.2
+    },
+    "evPct": 7.7,
+    "legs": [
+     {
+      "playerId": 8477942,
+      "name": "Kevin Fiala",
+      "team": "LAK",
+      "opp": "DET",
+      "isHome": false,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 29.4,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "B",
+      "book": {
+       "best": 350,
+       "bestBook": "FD",
+       "books": {
+        "DK": 280,
+        "BR": 300,
+        "FD": 350,
+        "BOV": 295,
+        "MGM": 300
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397837750%232405676627_13L42133Q11537290882Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410684?coupon={pickType}|4457279583|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633983378&selectionId=12862634",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52505-5051644-8545888&type=Single"
+       }
+      },
+      "edge": 7.2
+     },
+     {
+      "playerId": 8477939,
+      "name": "William Nylander",
+      "team": "TOR",
+      "opp": "MIN",
+      "isHome": false,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 28.8,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "A+",
+      "book": {
+       "best": 275,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 245,
+        "BR": 260,
+        "FD": 260,
+        "BOV": 250,
+        "MGM": 275
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397889313%232405983095_13L42133Q1-329168466Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410784?coupon={pickType}|4457299912|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634014331&selectionId=12449272",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52518-5051925-8546549&type=Single"
+       }
+      },
+      "edge": 2.1
+     }
+    ]
+   },
+   {
+    "key": "8480800:point|8481557:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 54.6,
+    "fair": -120,
+    "starRank": 2,
+    "star": 0.996,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8481557,
+      "name": "Matt Boldy",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480800,
+      "name": "Quinn Hughes",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 69.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480839:point|8482097:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 49.5,
+    "fair": 102,
+    "starRank": null,
+    "star": 0.949,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480839,
+      "name": "Rasmus Dahlin",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68.9,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8482097,
+      "name": "Jack Quinn",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "R",
+      "prop": "point",
+      "chancePct": 64.2,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8481559:point|8484145:goal",
+    "section": "🔥 Heating up",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 22.2,
+    "fair": 350,
+    "starRank": null,
+    "star": 0.677,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484145,
+      "name": "Zach Benson",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 30,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8481559,
+      "name": "Jack Hughes",
+      "team": "NJD",
+      "opp": "NYR",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 74.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "A+",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8477404:point|8478010:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 52.8,
+    "fair": -112,
+    "starRank": null,
+    "star": 0.99,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8477404,
+      "name": "Jake Guentzel",
+      "team": "TBL",
+      "opp": "PIT",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 71.7,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8478010,
+      "name": "Brayden Point",
+      "team": "TBL",
+      "opp": "PIT",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 65.8,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8479318:sog3|8479337:sog3",
+    "section": "🏒 Shots",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 42,
+    "fair": 138,
+    "starRank": null,
+    "star": 0.994,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8479337,
+      "name": "Alex DeBrincat",
+      "team": "DET",
+      "opp": "LAK",
+      "isHome": true,
+      "position": "R",
+      "prop": "sog3",
+      "chancePct": 66.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8479318,
+      "name": "Auston Matthews",
+      "team": "TOR",
+      "opp": "MIN",
+      "isHome": false,
+      "position": "C",
+      "prop": "sog3",
+      "chancePct": 63.6,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "safest": [
+   {
+    "key": "8478864:point|8481557:point",
+    "section": "🛡️ Safest",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 55.2,
+    "fair": -123,
+    "starRank": 1,
+    "star": 1,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478864,
+      "name": "Kirill Kaprizov",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8481557,
+      "name": "Matt Boldy",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8478864:point|8480800:point",
+    "section": "🛡️ Safest",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 54.9,
+    "fair": -122,
+    "starRank": 2,
+    "star": 0.999,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478864,
+      "name": "Kirill Kaprizov",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480800,
+      "name": "Quinn Hughes",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 69.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8474600:point|8476887:point",
+    "section": "🛡️ Safest",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 54.6,
+    "fair": -120,
+    "starRank": 3,
+    "star": 0.997,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8476887,
+      "name": "Filip Forsberg",
+      "team": "NSH",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 71.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8474600,
+      "name": "Roman Josi",
+      "team": "NSH",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68.3,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "due": [
+   {
+    "key": "8479420:point|8484145:goal",
+    "section": "🔥 Heating up",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 23.5,
+    "fair": 325,
+    "starRank": 1,
+    "star": 0.825,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484145,
+      "name": "Zach Benson",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 30,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 70,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480839:point|8484145:goal",
+    "section": "🔥 Heating up",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 23.2,
+    "fair": 332,
+    "starRank": 2,
+    "star": 0.793,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484145,
+      "name": "Zach Benson",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 30,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480839,
+      "name": "Rasmus Dahlin",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68.9,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "soft": [
+   {
+    "key": "8478864:point|8481557:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 55.2,
+    "fair": -123,
+    "starRank": 1,
+    "star": 1,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478864,
+      "name": "Kirill Kaprizov",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8481557,
+      "name": "Matt Boldy",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8478864:point|8480800:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 54.9,
+    "fair": -122,
+    "starRank": 2,
+    "star": 0.999,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478864,
+      "name": "Kirill Kaprizov",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480800,
+      "name": "Quinn Hughes",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 69.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8474600:point|8476887:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 54.6,
+    "fair": -120,
+    "starRank": 3,
+    "star": 0.997,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8476887,
+      "name": "Filip Forsberg",
+      "team": "NSH",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 71.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8474600,
+      "name": "Roman Josi",
+      "team": "NSH",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68.3,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "stacks": [
+   {
+    "key": "8478864:point|8481557:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 55.2,
+    "fair": -123,
+    "starRank": 1,
+    "star": 1,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478864,
+      "name": "Kirill Kaprizov",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8481557,
+      "name": "Matt Boldy",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8478864:point|8480800:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 54.9,
+    "fair": -122,
+    "starRank": 2,
+    "star": 0.999,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478864,
+      "name": "Kirill Kaprizov",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480800,
+      "name": "Quinn Hughes",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 69.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8474600:point|8476887:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 54.6,
+    "fair": -120,
+    "starRank": 3,
+    "star": 0.997,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8476887,
+      "name": "Filip Forsberg",
+      "team": "NSH",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 71.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8474600,
+      "name": "Roman Josi",
+      "team": "NSH",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68.3,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480800:point|8481557:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 54.6,
+    "fair": -120,
+    "starRank": null,
+    "star": 0.996,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8481557,
+      "name": "Matt Boldy",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480800,
+      "name": "Quinn Hughes",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 69.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8479420:point|8480839:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 54,
+    "fair": -117,
+    "starRank": null,
+    "star": 0.995,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 70,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480839,
+      "name": "Rasmus Dahlin",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68.9,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480002:point|8481559:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 53.2,
+    "fair": -114,
+    "starRank": null,
+    "star": 0.994,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8481559,
+      "name": "Jack Hughes",
+      "team": "NJD",
+      "opp": "NYR",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 74.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "A+",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480002,
+      "name": "Nico Hischier",
+      "team": "NJD",
+      "opp": "NYR",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 64.1,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "balanced:goal": [
+   {
+    "key": "8478398:goal|8479420:goal",
+    "section": "🚨 Goals",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 14.1,
+    "fair": 611,
+    "starRank": 1,
+    "star": 1,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 37.7,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8478398,
+      "name": "Kyle Connor",
+      "team": "WPG",
+      "opp": "STL",
+      "isHome": false,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 37.3,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 115,
+       "bestBook": "FD",
+       "books": {
+        "DK": 100,
+        "BR": 114,
+        "BOV": 105,
+        "FD": 115,
+        "MGM": 115
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397850555%232405739624_13L42133Q1-1777575323Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410755?coupon={pickType}|4457261454|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634028695&selectionId=15710822",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52514-5052745-8548358&type=Single"
+       }
+      },
+      "edge": -9.2
+     }
+    ]
+   },
+   {
+    "key": "8476887:goal|8478864:goal",
+    "section": "🚨 Goals",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 13.9,
+    "fair": 619,
+    "starRank": 2,
+    "star": 0.995,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8476887,
+      "name": "Filip Forsberg",
+      "team": "NSH",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 37.3,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 145,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 135,
+        "BR": 138,
+        "FD": 140,
+        "BOV": 135,
+        "MGM": 145
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397827549%232405631891_13L42133Q1-1684754578Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410750?coupon={pickType}|4457291368|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634023562&selectionId=12496374",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52516-5052189-8547178&type=Single"
+       }
+      },
+      "edge": -3.5
+     },
+     {
+      "playerId": 8478864,
+      "name": "Kirill Kaprizov",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 37.3,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8477404:goal|8481557:goal",
+    "section": "🚨 Goals",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 13.4,
+    "fair": 645,
+    "starRank": 3,
+    "star": 0.981,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8481557,
+      "name": "Matt Boldy",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 37,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": {
+       "best": 130,
+       "bestBook": "FD",
+       "books": {
+        "DK": 120,
+        "BR": 125,
+        "FD": 130,
+        "BOV": 123,
+        "MGM": 125
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397889313%232405982690_13L42133Q1-1917141696Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410784?coupon={pickType}|4457323722|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634014331&selectionId=40934206",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52518-5051915-8546537&type=Single"
+       }
+      },
+      "edge": -6.5
+     },
+     {
+      "playerId": 8477404,
+      "name": "Jake Guentzel",
+      "team": "TBL",
+      "opp": "PIT",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 36.3,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "balanced:point": [
+   {
+    "key": "8478864:point|8481557:point",
+    "section": "🍎 Points",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 55.2,
+    "fair": -123,
+    "starRank": 1,
+    "star": 1,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478864,
+      "name": "Kirill Kaprizov",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8481557,
+      "name": "Matt Boldy",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8474600:point|8476887:point",
+    "section": "🍎 Points",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 54.6,
+    "fair": -120,
+    "starRank": 2,
+    "star": 0.997,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8476887,
+      "name": "Filip Forsberg",
+      "team": "NSH",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 71.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8474600,
+      "name": "Roman Josi",
+      "team": "NSH",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68.3,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8479420:point|8480839:point",
+    "section": "🍎 Points",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 54,
+    "fair": -117,
+    "starRank": 3,
+    "star": 0.995,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 70,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480839,
+      "name": "Rasmus Dahlin",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68.9,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "balanced:sog3": [
+   {
+    "key": "8478398:sog3|8479337:sog3",
+    "section": "🏒 Shots",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 43.6,
+    "fair": 129,
+    "starRank": 1,
+    "star": 1,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478398,
+      "name": "Kyle Connor",
+      "team": "WPG",
+      "opp": "STL",
+      "isHome": false,
+      "position": "L",
+      "prop": "sog3",
+      "chancePct": 66.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8479337,
+      "name": "Alex DeBrincat",
+      "team": "DET",
+      "opp": "LAK",
+      "isHome": true,
+      "position": "R",
+      "prop": "sog3",
+      "chancePct": 66.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8481557:sog3|8481559:sog3",
+    "section": "🏒 Shots",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 40.2,
+    "fair": 149,
+    "starRank": 2,
+    "star": 0.982,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8481557,
+      "name": "Matt Boldy",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "sog3",
+      "chancePct": 64.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8481559,
+      "name": "Jack Hughes",
+      "team": "NJD",
+      "opp": "NYR",
+      "isHome": true,
+      "position": "C",
+      "prop": "sog3",
+      "chancePct": 62.8,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "A+",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8476887:sog3|8479318:sog3",
+    "section": "🏒 Shots",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 39.8,
+    "fair": 151,
+    "starRank": 3,
+    "star": 0.972,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8479318,
+      "name": "Auston Matthews",
+      "team": "TOR",
+      "opp": "MIN",
+      "isHome": false,
+      "position": "C",
+      "prop": "sog3",
+      "chancePct": 63.6,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8476887,
+      "name": "Filip Forsberg",
+      "team": "NSH",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "L",
+      "prop": "sog3",
+      "chancePct": 62.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "safe:balanced": [
+   {
+    "key": "8478864:point|8481557:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 55.2,
+    "fair": -123,
+    "starRank": 1,
+    "star": 1,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478864,
+      "name": "Kirill Kaprizov",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8481557,
+      "name": "Matt Boldy",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8474600:point|8476887:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 54.6,
+    "fair": -120,
+    "starRank": 3,
+    "star": 0.997,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8476887,
+      "name": "Filip Forsberg",
+      "team": "NSH",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 71.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8474600,
+      "name": "Roman Josi",
+      "team": "NSH",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68.3,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8479420:point|8480839:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 54,
+    "fair": -117,
+    "starRank": null,
+    "star": 0.995,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 70,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480839,
+      "name": "Rasmus Dahlin",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68.9,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8478398:sog3|8479337:sog3",
+    "section": "🏒 Shots",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 43.6,
+    "fair": 129,
+    "starRank": 2,
+    "star": 1,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478398,
+      "name": "Kyle Connor",
+      "team": "WPG",
+      "opp": "STL",
+      "isHome": false,
+      "position": "L",
+      "prop": "sog3",
+      "chancePct": 66.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8479337,
+      "name": "Alex DeBrincat",
+      "team": "DET",
+      "opp": "LAK",
+      "isHome": true,
+      "position": "R",
+      "prop": "sog3",
+      "chancePct": 66.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "safe:safest": [
+   {
+    "key": "8478864:point|8481557:point",
+    "section": "🛡️ Safest",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 55.2,
+    "fair": -123,
+    "starRank": 1,
+    "star": 1,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478864,
+      "name": "Kirill Kaprizov",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8481557,
+      "name": "Matt Boldy",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8478864:point|8480800:point",
+    "section": "🛡️ Safest",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 54.9,
+    "fair": -122,
+    "starRank": 2,
+    "star": 0.999,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478864,
+      "name": "Kirill Kaprizov",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480800,
+      "name": "Quinn Hughes",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 69.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8474600:point|8476887:point",
+    "section": "🛡️ Safest",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 54.6,
+    "fair": -120,
+    "starRank": 3,
+    "star": 0.997,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8476887,
+      "name": "Filip Forsberg",
+      "team": "NSH",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 71.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8474600,
+      "name": "Roman Josi",
+      "team": "NSH",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68.3,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "safe:due": [],
+  "safe:soft": [
+   {
+    "key": "8478864:point|8481557:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 55.2,
+    "fair": -123,
+    "starRank": 1,
+    "star": 1,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478864,
+      "name": "Kirill Kaprizov",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8481557,
+      "name": "Matt Boldy",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8478864:point|8480800:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 54.9,
+    "fair": -122,
+    "starRank": 2,
+    "star": 0.999,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478864,
+      "name": "Kirill Kaprizov",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480800,
+      "name": "Quinn Hughes",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 69.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8474600:point|8476887:point",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 54.6,
+    "fair": -120,
+    "starRank": 3,
+    "star": 0.997,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8476887,
+      "name": "Filip Forsberg",
+      "team": "NSH",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 71.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8474600,
+      "name": "Roman Josi",
+      "team": "NSH",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68.3,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "safe:stacks": [
+   {
+    "key": "8478864:point|8481557:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 55.2,
+    "fair": -123,
+    "starRank": 1,
+    "star": 1,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478864,
+      "name": "Kirill Kaprizov",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8481557,
+      "name": "Matt Boldy",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8478864:point|8480800:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 54.9,
+    "fair": -122,
+    "starRank": 2,
+    "star": 0.999,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478864,
+      "name": "Kirill Kaprizov",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480800,
+      "name": "Quinn Hughes",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 69.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8474600:point|8476887:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 54.6,
+    "fair": -120,
+    "starRank": 3,
+    "star": 0.997,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8476887,
+      "name": "Filip Forsberg",
+      "team": "NSH",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 71.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8474600,
+      "name": "Roman Josi",
+      "team": "NSH",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68.3,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480800:point|8481557:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 54.6,
+    "fair": -120,
+    "starRank": null,
+    "star": 0.996,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8481557,
+      "name": "Matt Boldy",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480800,
+      "name": "Quinn Hughes",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 69.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8479420:point|8480839:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 54,
+    "fair": -117,
+    "starRank": null,
+    "star": 0.995,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 70,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480839,
+      "name": "Rasmus Dahlin",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68.9,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480002:point|8481559:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 53.2,
+    "fair": -114,
+    "starRank": null,
+    "star": 0.994,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8481559,
+      "name": "Jack Hughes",
+      "team": "NJD",
+      "opp": "NYR",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 74.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "A+",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480002,
+      "name": "Nico Hischier",
+      "team": "NJD",
+      "opp": "NYR",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 64.1,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "mid:balanced": [
+   {
+    "key": "8476460:goal|8478398:point",
+    "section": "✨ Stars align: teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 25,
+    "fair": 300,
+    "starRank": 3,
+    "star": 0.927,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8476460,
+      "name": "Mark Scheifele",
+      "team": "WPG",
+      "opp": "STL",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 31.9,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 190,
+       "bestBook": "BR",
+       "books": {
+        "DK": 165,
+        "BR": 190,
+        "BOV": 158,
+        "FD": 160,
+        "MGM": 155
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397850555%232405739623_13L42133Q11720292865Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410755?coupon={pickType}|4457261503|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634028695&selectionId=12449347",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52514-5052829-8548524&type=Single"
+       }
+      },
+      "edge": -2.6
+     },
+     {
+      "playerId": 8478398,
+      "name": "Kyle Connor",
+      "team": "WPG",
+      "opp": "STL",
+      "isHome": false,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 69.9,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8478493:goal|8478864:point",
+    "section": "✨ Stars align: teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 24.7,
+    "fair": 305,
+    "starRank": null,
+    "star": 0.916,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478493,
+      "name": "Joel Eriksson Ek",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 31.3,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 170,
+       "bestBook": "DK",
+       "books": {
+        "DK": 170,
+        "BR": 155,
+        "FD": 165,
+        "BOV": 163,
+        "MGM": 150
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397889313%232405982237_13L42133Q11064216062Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410784?coupon={pickType}|4457262018|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634014331&selectionId=26341087",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52518-5052059-8546825&type=Single"
+       }
+      },
+      "edge": -5.7
+     },
+     {
+      "playerId": 8478864,
+      "name": "Kirill Kaprizov",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8476887:goal|8479420:goal",
+    "section": "🚨 Goals",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 14.1,
+    "fair": 611,
+    "starRank": 1,
+    "star": 1,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 37.7,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8476887,
+      "name": "Filip Forsberg",
+      "team": "NSH",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 37.3,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 145,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 135,
+        "BR": 138,
+        "FD": 140,
+        "BOV": 135,
+        "MGM": 145
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397827549%232405631891_13L42133Q1-1684754578Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410750?coupon={pickType}|4457291368|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634023562&selectionId=12496374",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52516-5052189-8547178&type=Single"
+       }
+      },
+      "edge": -3.5
+     }
+    ]
+   },
+   {
+    "key": "8477404:goal|8481557:goal",
+    "section": "🚨 Goals",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 13.4,
+    "fair": 645,
+    "starRank": 2,
+    "star": 0.981,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8481557,
+      "name": "Matt Boldy",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 37,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": {
+       "best": 130,
+       "bestBook": "FD",
+       "books": {
+        "DK": 120,
+        "BR": 125,
+        "FD": 130,
+        "BOV": 123,
+        "MGM": 125
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397889313%232405982690_13L42133Q1-1917141696Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410784?coupon={pickType}|4457323722|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634014331&selectionId=40934206",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52518-5051915-8546537&type=Single"
+       }
+      },
+      "edge": -6.5
+     },
+     {
+      "playerId": 8477404,
+      "name": "Jake Guentzel",
+      "team": "TBL",
+      "opp": "PIT",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 36.3,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8477942:goal|8479318:goal",
+    "section": "💰 Value",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 10.2,
+    "fair": 877,
+    "starRank": null,
+    "star": 0.407,
+    "parlay": {
+     "book": "FD",
+     "legs": [
+      160,
+      350
+     ],
+     "american": 1070,
+     "dec": 11.7
+    },
+    "evPct": 1.4,
+    "legs": [
+     {
+      "playerId": 8479318,
+      "name": "Auston Matthews",
+      "team": "TOR",
+      "opp": "MIN",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 34.8,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "A",
+      "book": {
+       "best": 165,
+       "bestBook": "DK",
+       "books": {
+        "DK": 165,
+        "BR": 160,
+        "FD": 160,
+        "BOV": 158,
+        "MGM": 150
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397889313%232405982973_13L42133Q11956455765Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410784?coupon={pickType}|4457299880|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634014331&selectionId=11133523",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52518-5051926-8546589&type=Single"
+       }
+      },
+      "edge": -2.9
+     },
+     {
+      "playerId": 8477942,
+      "name": "Kevin Fiala",
+      "team": "LAK",
+      "opp": "DET",
+      "isHome": false,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 29.4,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "B",
+      "book": {
+       "best": 350,
+       "bestBook": "FD",
+       "books": {
+        "DK": 280,
+        "BR": 300,
+        "FD": 350,
+        "BOV": 295,
+        "MGM": 300
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397837750%232405676627_13L42133Q11537290882Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410684?coupon={pickType}|4457279583|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633983378&selectionId=12862634",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52505-5051644-8545888&type=Single"
+       }
+      },
+      "edge": 7.2
+     }
+    ]
+   },
+   {
+    "key": "8480830:sog3|8480839:sog3",
+    "section": "▲ Soft matchup",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 24.9,
+    "fair": 301,
+    "starRank": null,
+    "star": 0.255,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480839,
+      "name": "Rasmus Dahlin",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "D",
+      "prop": "sog3",
+      "chancePct": 50.5,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480830,
+      "name": "Andrei Svechnikov",
+      "team": "CAR",
+      "opp": "CBJ",
+      "isHome": false,
+      "position": "R",
+      "prop": "sog3",
+      "chancePct": 49.4,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8477933:point|8480801:goal",
+    "section": "▲ Soft matchup",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 24.7,
+    "fair": 306,
+    "starRank": null,
+    "star": 0.916,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480801,
+      "name": "Brady Tkachuk",
+      "team": "FLA",
+      "opp": "BOS",
+      "isHome": false,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 33.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8477933,
+      "name": "Sam Reinhart",
+      "team": "FLA",
+      "opp": "BOS",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 65.9,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8481559:point|8484145:goal",
+    "section": "🔥 Heating up",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 22.2,
+    "fair": 350,
+    "starRank": null,
+    "star": 0.677,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484145,
+      "name": "Zach Benson",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 30,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8481559,
+      "name": "Jack Hughes",
+      "team": "NJD",
+      "opp": "NYR",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 74.1,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "A+",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8477960:goal|8478550:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 24.5,
+    "fair": 309,
+    "starRank": null,
+    "star": 0.899,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8477960,
+      "name": "Adrian Kempe",
+      "team": "LAK",
+      "opp": "DET",
+      "isHome": false,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 32.5,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "A",
+      "book": {
+       "best": 205,
+       "bestBook": "BR",
+       "books": {
+        "DK": 195,
+        "BR": 205,
+        "FD": 180,
+        "BOV": 180,
+        "MGM": 185
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397837750%232405676776_13L42133Q1-662104091Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410684?coupon={pickType}|4457274006|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633983378&selectionId=22827049",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52505-5051433-8545474&type=Single"
+       }
+      },
+      "edge": -0.3
+     },
+     {
+      "playerId": 8478550,
+      "name": "Artemi Panarin",
+      "team": "LAK",
+      "opp": "DET",
+      "isHome": false,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 67.2,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "A+",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8474564:sog3|8482155:sog3",
+    "section": "🏒 Shots",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 25,
+    "fair": 300,
+    "starRank": null,
+    "star": 0.263,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8482155,
+      "name": "Alex Laferriere",
+      "team": "LAK",
+      "opp": "DET",
+      "isHome": false,
+      "position": "R",
+      "prop": "sog3",
+      "chancePct": 57.2,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8474564,
+      "name": "Steven Stamkos",
+      "team": "NSH",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "C",
+      "prop": "sog3",
+      "chancePct": 43.7,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "mid:safest": [
+   {
+    "key": "8474564:sog3|8482155:sog3",
+    "section": "🛡️ Safest",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 25,
+    "fair": 300,
+    "starRank": 2,
+    "star": 0.263,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8482155,
+      "name": "Alex Laferriere",
+      "team": "LAK",
+      "opp": "DET",
+      "isHome": false,
+      "position": "R",
+      "prop": "sog3",
+      "chancePct": 57.2,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8474564,
+      "name": "Steven Stamkos",
+      "team": "NSH",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "C",
+      "prop": "sog3",
+      "chancePct": 43.7,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8479337:goal|8480800:point",
+    "section": "🛡️ Safest",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 25,
+    "fair": 300,
+    "starRank": 1,
+    "star": 0.929,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8479337,
+      "name": "Alex DeBrincat",
+      "team": "DET",
+      "opp": "LAK",
+      "isHome": true,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 35.9,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "B",
+      "book": {
+       "best": 165,
+       "bestBook": "DK",
+       "books": {
+        "DK": 165,
+        "BR": 155,
+        "FD": 155,
+        "BOV": 153,
+        "MGM": 160
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397837750%232405675955_13L42133Q1-647699450Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410684?coupon={pickType}|4457271091|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633983378&selectionId=25990450",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52505-5051531-8545664&type=Single"
+       }
+      },
+      "edge": -1.8
+     },
+     {
+      "playerId": 8480800,
+      "name": "Quinn Hughes",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 69.6,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480002:sog3|8482699:sog3",
+    "section": "🛡️ Safest",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 25,
+    "fair": 300,
+    "starRank": 3,
+    "star": 0.262,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8482699,
+      "name": "Dylan Guenther",
+      "team": "UTA",
+      "opp": "NYI",
+      "isHome": true,
+      "position": "R",
+      "prop": "sog3",
+      "chancePct": 55.6,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A+",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480002,
+      "name": "Nico Hischier",
+      "team": "NJD",
+      "opp": "NYR",
+      "isHome": true,
+      "position": "C",
+      "prop": "sog3",
+      "chancePct": 44.9,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "mid:due": [
+   {
+    "key": "8479420:point|8484145:goal",
+    "section": "🔥 Heating up",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 23.5,
+    "fair": 325,
+    "starRank": 1,
+    "star": 0.825,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484145,
+      "name": "Zach Benson",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 30,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 70,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8480839:point|8484145:goal",
+    "section": "🔥 Heating up",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 23.2,
+    "fair": 332,
+    "starRank": 2,
+    "star": 0.793,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8484145,
+      "name": "Zach Benson",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 30,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480839,
+      "name": "Rasmus Dahlin",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "D",
+      "prop": "point",
+      "chancePct": 68.9,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "mid:soft": [
+   {
+    "key": "8480830:sog3|8480839:sog3",
+    "section": "▲ Soft matchup",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 24.9,
+    "fair": 301,
+    "starRank": 2,
+    "star": 0.255,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480839,
+      "name": "Rasmus Dahlin",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "D",
+      "prop": "sog3",
+      "chancePct": 50.5,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480830,
+      "name": "Andrei Svechnikov",
+      "team": "CAR",
+      "opp": "CBJ",
+      "isHome": false,
+      "position": "R",
+      "prop": "sog3",
+      "chancePct": 49.4,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8474600:sog3|8480830:sog3",
+    "section": "▲ Soft matchup",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 24.9,
+    "fair": 302,
+    "starRank": 3,
+    "star": 0.249,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8474600,
+      "name": "Roman Josi",
+      "team": "NSH",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "D",
+      "prop": "sog3",
+      "chancePct": 50.4,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8480830,
+      "name": "Andrei Svechnikov",
+      "team": "CAR",
+      "opp": "CBJ",
+      "isHome": false,
+      "position": "R",
+      "prop": "sog3",
+      "chancePct": 49.4,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8477933:point|8479420:goal",
+    "section": "▲ Soft matchup",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 24.8,
+    "fair": 303,
+    "starRank": 1,
+    "star": 0.923,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 37.7,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8477933,
+      "name": "Sam Reinhart",
+      "team": "FLA",
+      "opp": "BOS",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 65.9,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "mid:stacks": [
+   {
+    "key": "8476460:goal|8478398:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 25,
+    "fair": 300,
+    "starRank": 1,
+    "star": 0.927,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8476460,
+      "name": "Mark Scheifele",
+      "team": "WPG",
+      "opp": "STL",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 31.9,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 190,
+       "bestBook": "BR",
+       "books": {
+        "DK": 165,
+        "BR": 190,
+        "BOV": 158,
+        "FD": 160,
+        "MGM": 155
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397850555%232405739623_13L42133Q11720292865Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410755?coupon={pickType}|4457261503|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634028695&selectionId=12449347",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52514-5052829-8548524&type=Single"
+       }
+      },
+      "edge": -2.6
+     },
+     {
+      "playerId": 8478398,
+      "name": "Kyle Connor",
+      "team": "WPG",
+      "opp": "STL",
+      "isHome": false,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 69.9,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8478493:goal|8478864:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 24.7,
+    "fair": 305,
+    "starRank": 2,
+    "star": 0.916,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478493,
+      "name": "Joel Eriksson Ek",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 31.3,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 170,
+       "bestBook": "DK",
+       "books": {
+        "DK": 170,
+        "BR": 155,
+        "FD": 165,
+        "BOV": 163,
+        "MGM": 150
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397889313%232405982237_13L42133Q11064216062Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410784?coupon={pickType}|4457262018|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634014331&selectionId=26341087",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52518-5052059-8546825&type=Single"
+       }
+      },
+      "edge": -5.7
+     },
+     {
+      "playerId": 8478864,
+      "name": "Kirill Kaprizov",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8477933:point|8480801:goal",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 24.7,
+    "fair": 306,
+    "starRank": 3,
+    "star": 0.916,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8480801,
+      "name": "Brady Tkachuk",
+      "team": "FLA",
+      "opp": "BOS",
+      "isHome": false,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 33.4,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "C",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8477933,
+      "name": "Sam Reinhart",
+      "team": "FLA",
+      "opp": "BOS",
+      "isHome": false,
+      "position": "C",
+      "prop": "point",
+      "chancePct": 65.9,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8478493:goal|8481557:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 24.5,
+    "fair": 308,
+    "starRank": null,
+    "star": 0.906,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478493,
+      "name": "Joel Eriksson Ek",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 31.3,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 170,
+       "bestBook": "DK",
+       "books": {
+        "DK": 170,
+        "BR": 155,
+        "FD": 165,
+        "BOV": 163,
+        "MGM": 150
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397889313%232405982237_13L42133Q11064216062Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410784?coupon={pickType}|4457262018|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634014331&selectionId=26341087",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52518-5052059-8546825&type=Single"
+       }
+      },
+      "edge": -5.7
+     },
+     {
+      "playerId": 8481557,
+      "name": "Matt Boldy",
+      "team": "MIN",
+      "opp": "TOR",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 70,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8477960:goal|8478550:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 24.5,
+    "fair": 309,
+    "starRank": null,
+    "star": 0.899,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8477960,
+      "name": "Adrian Kempe",
+      "team": "LAK",
+      "opp": "DET",
+      "isHome": false,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 32.5,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "A",
+      "book": {
+       "best": 205,
+       "bestBook": "BR",
+       "books": {
+        "DK": 195,
+        "BR": 205,
+        "FD": 180,
+        "BOV": 180,
+        "MGM": 185
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397837750%232405676776_13L42133Q1-662104091Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410684?coupon={pickType}|4457274006|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633983378&selectionId=22827049",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52505-5051433-8545474&type=Single"
+       }
+      },
+      "edge": -0.3
+     },
+     {
+      "playerId": 8478550,
+      "name": "Artemi Panarin",
+      "team": "LAK",
+      "opp": "DET",
+      "isHome": false,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 67.2,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "A+",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8479337:goal|8482078:point",
+    "section": "🔗 Teammates",
+    "rel": "team",
+    "corr": 1.12,
+    "chancePct": 24.4,
+    "fair": 310,
+    "starRank": null,
+    "star": 0.896,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8479337,
+      "name": "Alex DeBrincat",
+      "team": "DET",
+      "opp": "LAK",
+      "isHome": true,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 35.9,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "B",
+      "book": {
+       "best": 165,
+       "bestBook": "DK",
+       "books": {
+        "DK": 165,
+        "BR": 155,
+        "FD": 155,
+        "BOV": 153,
+        "MGM": 160
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397837750%232405675955_13L42133Q1-647699450Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410684?coupon={pickType}|4457271091|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633983378&selectionId=25990450",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52505-5051531-8545664&type=Single"
+       }
+      },
+      "edge": -1.8
+     },
+     {
+      "playerId": 8482078,
+      "name": "Lucas Raymond",
+      "team": "DET",
+      "opp": "LAK",
+      "isHome": true,
+      "position": "L",
+      "prop": "point",
+      "chancePct": 60.7,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "long:balanced": [
+   {
+    "key": "8478414:goal|8482093:goal",
+    "section": "🚨 Goals",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 10,
+    "fair": 902,
+    "starRank": 1,
+    "star": 0.325,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478414,
+      "name": "Timo Meier",
+      "team": "NJD",
+      "opp": "NYR",
+      "isHome": true,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 31.9,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8482093,
+      "name": "Seth Jarvis",
+      "team": "CAR",
+      "opp": "CBJ",
+      "isHome": false,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 31.3,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8474564:goal|8482155:goal",
+    "section": "🚨 Goals",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 10,
+    "fair": 902,
+    "starRank": null,
+    "star": 0.268,
+    "parlay": {
+     "book": "DK",
+     "legs": [
+      220,
+      140
+     ],
+     "american": 668,
+     "dec": 7.68
+    },
+    "evPct": -19,
+    "legs": [
+     {
+      "playerId": 8482155,
+      "name": "Alex Laferriere",
+      "team": "LAK",
+      "opp": "DET",
+      "isHome": false,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 31.9,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 220,
+       "bestBook": "DK",
+       "books": {
+        "DK": 220,
+        "BR": 210,
+        "FD": 210,
+        "BOV": 212,
+        "MGM": 195
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397837750%232405676824_13L42133Q1-1799164666Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410684?coupon={pickType}|4457279689|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633983378&selectionId=61592684",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52505-5051516-8545634&type=Single"
+       }
+      },
+      "edge": 0.7
+     },
+     {
+      "playerId": 8474564,
+      "name": "Steven Stamkos",
+      "team": "NSH",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 31.3,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 140,
+       "bestBook": "DK",
+       "books": {
+        "DK": 140,
+        "BR": 118,
+        "FD": 125,
+        "BOV": 130,
+        "MGM": 140
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397827549%232405631933_13L42133Q11663238825Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410750?coupon={pickType}|4457291394|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634023562&selectionId=9552860",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52516-5052255-8547314&type=Single"
+       }
+      },
+      "edge": -10.4
+     }
+    ]
+   },
+   {
+    "key": "8477939:goal|8477942:goal",
+    "section": "💰 Value",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 8.5,
+    "fair": 1081,
+    "starRank": null,
+    "star": 0.032,
+    "parlay": {
+     "book": "FD",
+     "legs": [
+      350,
+      260
+     ],
+     "american": 1520,
+     "dec": 16.2
+    },
+    "evPct": 7.7,
+    "legs": [
+     {
+      "playerId": 8477942,
+      "name": "Kevin Fiala",
+      "team": "LAK",
+      "opp": "DET",
+      "isHome": false,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 29.4,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "B",
+      "book": {
+       "best": 350,
+       "bestBook": "FD",
+       "books": {
+        "DK": 280,
+        "BR": 300,
+        "FD": 350,
+        "BOV": 295,
+        "MGM": 300
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397837750%232405676627_13L42133Q11537290882Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410684?coupon={pickType}|4457279583|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633983378&selectionId=12862634",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52505-5051644-8545888&type=Single"
+       }
+      },
+      "edge": 7.2
+     },
+     {
+      "playerId": 8477939,
+      "name": "William Nylander",
+      "team": "TOR",
+      "opp": "MIN",
+      "isHome": false,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 28.8,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "A+",
+      "book": {
+       "best": 275,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 245,
+        "BR": 260,
+        "FD": 260,
+        "BOV": 250,
+        "MGM": 275
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397889313%232405983095_13L42133Q1-329168466Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410784?coupon={pickType}|4457299912|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634014331&selectionId=12449272",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52518-5051925-8546549&type=Single"
+       }
+      },
+      "edge": 2.1
+     }
+    ]
+   },
+   {
+    "key": "8482699:goal|8484145:goal",
+    "section": "▲ Soft matchup",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 9.9,
+    "fair": 907,
+    "starRank": 2,
+    "star": 0.304,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8482699,
+      "name": "Dylan Guenther",
+      "team": "UTA",
+      "opp": "NYI",
+      "isHome": true,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 33.1,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A+",
+      "book": {
+       "best": 200,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 185,
+        "BR": 175,
+        "FD": 190,
+        "MGM": 200,
+        "BOV": 183
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397776588%232405362989_13L42133Q11152215140Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410777?coupon={pickType}|4457303855|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634029430&selectionId=40258487",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52504-5055669-8554700&type=Single"
+       }
+      },
+      "edge": -0.2
+     },
+     {
+      "playerId": 8484145,
+      "name": "Zach Benson",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 30,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8482097:goal|8483516:goal",
+    "section": "▲ Soft matchup",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 9.8,
+    "fair": 916,
+    "starRank": 3,
+    "star": 0.281,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8482097,
+      "name": "Jack Quinn",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 33.7,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8483516,
+      "name": "Jimmy Snuggerud",
+      "team": "STL",
+      "opp": "WPG",
+      "isHome": true,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 29.2,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": {
+       "best": 165,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 160,
+        "BR": 145,
+        "BOV": 150,
+        "FD": 145,
+        "MGM": 165
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397850555%232405739620_13L42133Q1-585492008Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410755?coupon={pickType}|4457299474|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634028695&selectionId=64280429",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52514-5052768-8548402&type=Single"
+       }
+      },
+      "edge": -8.5
+     }
+    ]
+   }
+  ],
+  "long:safest": [
+   {
+    "key": "8478414:goal|8482093:goal",
+    "section": "🛡️ Safest",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 10,
+    "fair": 902,
+    "starRank": 1,
+    "star": 0.325,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478414,
+      "name": "Timo Meier",
+      "team": "NJD",
+      "opp": "NYR",
+      "isHome": true,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 31.9,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8482093,
+      "name": "Seth Jarvis",
+      "team": "CAR",
+      "opp": "CBJ",
+      "isHome": false,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 31.3,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8474564:goal|8478414:goal",
+    "section": "🛡️ Safest",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 10,
+    "fair": 902,
+    "starRank": 2,
+    "star": 0.325,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8478414,
+      "name": "Timo Meier",
+      "team": "NJD",
+      "opp": "NYR",
+      "isHome": true,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 31.9,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "B",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8474564,
+      "name": "Steven Stamkos",
+      "team": "NSH",
+      "opp": "SEA",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 31.3,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 140,
+       "bestBook": "DK",
+       "books": {
+        "DK": 140,
+        "BR": 118,
+        "FD": 125,
+        "BOV": 130,
+        "MGM": 140
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397827549%232405631933_13L42133Q11663238825Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410750?coupon={pickType}|4457291394|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634023562&selectionId=9552860",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52516-5052255-8547314&type=Single"
+       }
+      },
+      "edge": -10.4
+     }
+    ]
+   },
+   {
+    "key": "8482093:goal|8482155:goal",
+    "section": "🛡️ Safest",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 10,
+    "fair": 902,
+    "starRank": 3,
+    "star": 0.325,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8482155,
+      "name": "Alex Laferriere",
+      "team": "LAK",
+      "opp": "DET",
+      "isHome": false,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 31.9,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "C",
+      "book": {
+       "best": 220,
+       "bestBook": "DK",
+       "books": {
+        "DK": 220,
+        "BR": 210,
+        "FD": 210,
+        "BOV": 212,
+        "MGM": 195
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397837750%232405676824_13L42133Q1-1799164666Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410684?coupon={pickType}|4457279689|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633983378&selectionId=61592684",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52505-5051516-8545634&type=Single"
+       }
+      },
+      "edge": 0.7
+     },
+     {
+      "playerId": 8482093,
+      "name": "Seth Jarvis",
+      "team": "CAR",
+      "opp": "CBJ",
+      "isHome": false,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 31.3,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "long:due": [
+   {
+    "key": "8482699:goal|8484145:goal",
+    "section": "🔥 Heating up",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 9.9,
+    "fair": 907,
+    "starRank": 1,
+    "star": 0.304,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8482699,
+      "name": "Dylan Guenther",
+      "team": "UTA",
+      "opp": "NYI",
+      "isHome": true,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 33.1,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A+",
+      "book": {
+       "best": 200,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 185,
+        "BR": 175,
+        "FD": 190,
+        "MGM": 200,
+        "BOV": 183
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397776588%232405362989_13L42133Q11152215140Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410777?coupon={pickType}|4457303855|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634029430&selectionId=40258487",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52504-5055669-8554700&type=Single"
+       }
+      },
+      "edge": -0.2
+     },
+     {
+      "playerId": 8484145,
+      "name": "Zach Benson",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 30,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8482740:goal|8484145:goal",
+    "section": "🔥 Heating up",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 9.9,
+    "fair": 910,
+    "starRank": 2,
+    "star": 0.295,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8482740,
+      "name": "Wyatt Johnston",
+      "team": "DAL",
+      "opp": "WSH",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 33,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "F",
+      "book": {
+       "best": 175,
+       "bestBook": "DK",
+       "books": {
+        "DK": 175,
+        "BR": 163,
+        "BOV": 163,
+        "FD": 165,
+        "MGM": 155
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397825449%232405620232_13L42133Q11626137145Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410775?coupon={pickType}|4457319367|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634033057&selectionId=48699547",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52520-5055260-8553806&type=Single"
+       }
+      },
+      "edge": -3.4
+     },
+     {
+      "playerId": 8484145,
+      "name": "Zach Benson",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 30,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "long:soft": [
+   {
+    "key": "8482699:goal|8484145:goal",
+    "section": "▲ Soft matchup",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 9.9,
+    "fair": 907,
+    "starRank": 1,
+    "star": 0.304,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8482699,
+      "name": "Dylan Guenther",
+      "team": "UTA",
+      "opp": "NYI",
+      "isHome": true,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 33.1,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A+",
+      "book": {
+       "best": 200,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 185,
+        "BR": 175,
+        "FD": 190,
+        "MGM": 200,
+        "BOV": 183
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397776588%232405362989_13L42133Q11152215140Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410777?coupon={pickType}|4457303855|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634029430&selectionId=40258487",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52504-5055669-8554700&type=Single"
+       }
+      },
+      "edge": -0.2
+     },
+     {
+      "playerId": 8484145,
+      "name": "Zach Benson",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 30,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8482097:goal|8483516:goal",
+    "section": "▲ Soft matchup",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 9.8,
+    "fair": 916,
+    "starRank": 2,
+    "star": 0.281,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8482097,
+      "name": "Jack Quinn",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 33.7,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8483516,
+      "name": "Jimmy Snuggerud",
+      "team": "STL",
+      "opp": "WPG",
+      "isHome": true,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 29.2,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "D",
+      "book": {
+       "best": 165,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 160,
+        "BR": 145,
+        "BOV": 150,
+        "FD": 145,
+        "MGM": 165
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397850555%232405739620_13L42133Q1-585492008Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410755?coupon={pickType}|4457299474|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634028695&selectionId=64280429",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52514-5052768-8548402&type=Single"
+       }
+      },
+      "edge": -8.5
+     }
+    ]
+   },
+   {
+    "key": "8477935:goal|8482097:goal",
+    "section": "▲ Soft matchup",
+    "rel": "diff",
+    "corr": 1,
+    "chancePct": 9.8,
+    "fair": 920,
+    "starRank": 3,
+    "star": 0.275,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8482097,
+      "name": "Jack Quinn",
+      "team": "BUF",
+      "opp": "CGY",
+      "isHome": true,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 33.7,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8477935,
+      "name": "Sam Bennett",
+      "team": "FLA",
+      "opp": "BOS",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 29.1,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   }
+  ],
+  "long:stacks": [
+   {
+    "key": "8477933:goal|8479987:goal",
+    "section": "⚔️ Opponents",
+    "rel": "opp",
+    "corr": 0.96,
+    "chancePct": 9.8,
+    "fair": 917,
+    "starRank": 1,
+    "star": 0.28,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8477933,
+      "name": "Sam Reinhart",
+      "team": "FLA",
+      "opp": "BOS",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 35.2,
+      "grade": "A+",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A",
+      "book": null,
+      "edge": null
+     },
+     {
+      "playerId": 8479987,
+      "name": "Morgan Geekie",
+      "team": "BOS",
+      "opp": "FLA",
+      "isHome": true,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 29.1,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "F",
+      "book": null,
+      "edge": null
+     }
+    ]
+   },
+   {
+    "key": "8477960:goal|8482078:goal",
+    "section": "⚔️ Opponents",
+    "rel": "opp",
+    "corr": 0.96,
+    "chancePct": 9.7,
+    "fair": 927,
+    "starRank": 2,
+    "star": 0.254,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8477960,
+      "name": "Adrian Kempe",
+      "team": "LAK",
+      "opp": "DET",
+      "isHome": false,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 32.5,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": false,
+      "h2h": "A",
+      "book": {
+       "best": 205,
+       "bestBook": "BR",
+       "books": {
+        "DK": 195,
+        "BR": 205,
+        "FD": 180,
+        "BOV": 180,
+        "MGM": 185
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397837750%232405676776_13L42133Q1-662104091Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410684?coupon={pickType}|4457274006|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633983378&selectionId=22827049",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52505-5051433-8545474&type=Single"
+       }
+      },
+      "edge": -0.3
+     },
+     {
+      "playerId": 8482078,
+      "name": "Lucas Raymond",
+      "team": "DET",
+      "opp": "LAK",
+      "isHome": true,
+      "position": "L",
+      "prop": "goal",
+      "chancePct": 31.2,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "F",
+      "book": {
+       "best": 200,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 175,
+        "BR": 180,
+        "FD": 190,
+        "BOV": 180,
+        "MGM": 200
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397837750%232405676343_13L42133Q1-455762834Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410684?coupon={pickType}|4457279687|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633983378&selectionId=36305280",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52505-5051654-8545908&type=Single"
+       }
+      },
+      "edge": -2.1
+     }
+    ]
+   },
+   {
+    "key": "8478445:goal|8482699:goal",
+    "section": "⚔️ Opponents",
+    "rel": "opp",
+    "corr": 0.96,
+    "chancePct": 9.7,
+    "fair": 932,
+    "starRank": 3,
+    "star": 0.234,
+    "parlay": null,
+    "evPct": null,
+    "legs": [
+     {
+      "playerId": 8482699,
+      "name": "Dylan Guenther",
+      "team": "UTA",
+      "opp": "NYI",
+      "isHome": true,
+      "position": "R",
+      "prop": "goal",
+      "chancePct": 33.1,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": true,
+      "toughD": false,
+      "h2h": "A+",
+      "book": {
+       "best": 200,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 185,
+        "BR": 175,
+        "FD": 190,
+        "MGM": 200,
+        "BOV": 183
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397776588%232405362989_13L42133Q11152215140Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410777?coupon={pickType}|4457303855|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634029430&selectionId=40258487",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52504-5055669-8554700&type=Single"
+       }
+      },
+      "edge": -0.2
+     },
+     {
+      "playerId": 8478445,
+      "name": "Mathew Barzal",
+      "team": "NYI",
+      "opp": "UTA",
+      "isHome": false,
+      "position": "C",
+      "prop": "goal",
+      "chancePct": 30.5,
+      "grade": "A",
+      "lineupStatus": null,
+      "softD": false,
+      "toughD": true,
+      "h2h": "C",
+      "book": {
+       "best": 270,
+       "bestBook": "MGM",
+       "books": {
+        "DK": 245,
+        "BR": 235,
+        "FD": 235,
+        "MGM": 270,
+        "BOV": 235
+       },
+       "links": {
+        "DK": "https://sportsbook.draftkings.com/?outcomes=0QA397776588%232405363036_13L42133Q11265473560Q20",
+        "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028410777?coupon={pickType}|4457292269|{wagerAmount}",
+        "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634029430&selectionId=18568085",
+        "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:52504-5055541-8554448&type=Single"
+       }
+      },
+      "edge": 3.5
+     }
+    ]
+   }
+  ]
+ }
+}
