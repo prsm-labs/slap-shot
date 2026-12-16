@@ -1,13 +1,132 @@
 {
  "_meta": {
-  "generated": "2026-12-16 12:05",
+  "generated": "2026-12-16 17:35",
   "since": "2026-09-01",
   "season": 20262027,
-  "count": 190,
-  "up": 75,
+  "count": 191,
+  "up": 73,
   "source": "ESPN NHL transactions (recalls / assignments), NHL rosters + player landing (AHL / NHL lines). build_callups.py"
  },
  "players": [
+  {
+   "playerId": 8486151,
+   "name": "Matthew DiMarsico",
+   "team": "COL",
+   "position": "C",
+   "shoots": "L",
+   "birthDate": "2004-01-07",
+   "sweater": 14,
+   "draft": null,
+   "recalledOn": "2026-12-16",
+   "from": "Colorado",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "up",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-12-16",
+     "type": "up",
+     "club": "Colorado"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 28,
+     "goals": 6,
+     "assists": 7,
+     "points": 13,
+     "plusMinus": 3,
+     "pim": 16,
+     "team": "Colorado Eagles"
+    },
+    "last": {
+     "gamesPlayed": 7,
+     "goals": 1,
+     "assists": 2,
+     "points": 3,
+     "plusMinus": -2,
+     "pim": 2,
+     "team": "Colorado Eagles"
+    }
+   },
+   "nhl": {
+    "season": null,
+    "last": null,
+    "careerGp": 0,
+    "careerG": null,
+    "careerP": null
+   }
+  },
+  {
+   "playerId": 8481720,
+   "name": "Nick Abruzzese",
+   "team": "TBL",
+   "position": "C",
+   "shoots": "L",
+   "birthDate": "1999-06-04",
+   "sweater": 80,
+   "draft": {
+    "year": 2019,
+    "teamAbbrev": "TOR",
+    "round": 4,
+    "overallPick": 124
+   },
+   "recalledOn": "2026-12-15",
+   "from": "Syracuse",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "down",
+   "sentDownOn": "2026-12-16",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "type": "up",
+     "club": "Syracuse"
+    },
+    {
+     "date": "2026-12-16",
+     "type": "down",
+     "club": "Syracuse"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 24,
+     "goals": 8,
+     "assists": 18,
+     "points": 26,
+     "plusMinus": 3,
+     "pim": 2,
+     "team": "Syracuse Crunch"
+    },
+    "last": {
+     "gamesPlayed": 56,
+     "goals": 15,
+     "assists": 36,
+     "points": 51,
+     "plusMinus": 11,
+     "pim": 8,
+     "team": "Syracuse Crunch"
+    }
+   },
+   "nhl": {
+    "season": {
+     "gamesPlayed": 1,
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 0,
+     "shots": 1,
+     "team": "Tampa Bay Lightning"
+    },
+    "last": null,
+    "careerGp": 12,
+    "careerG": 1,
+    "careerP": 3
+   }
+  },
   {
    "playerId": 8479550,
    "name": "Tanner Laczynski",
@@ -158,70 +277,6 @@
     "careerGp": 82,
     "careerG": 3,
     "careerP": 11
-   }
-  },
-  {
-   "playerId": 8481720,
-   "name": "Nick Abruzzese",
-   "team": "TBL",
-   "position": "C",
-   "shoots": "L",
-   "birthDate": "1999-06-04",
-   "sweater": 80,
-   "draft": {
-    "year": 2019,
-    "teamAbbrev": "TOR",
-    "round": 4,
-    "overallPick": 124
-   },
-   "recalledOn": "2026-12-15",
-   "from": "Syracuse",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "down",
-   "sentDownOn": null,
-   "events": [
-    {
-     "date": "2026-12-15",
-     "type": "up",
-     "club": "Syracuse"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 24,
-     "goals": 8,
-     "assists": 18,
-     "points": 26,
-     "plusMinus": 3,
-     "pim": 2,
-     "team": "Syracuse Crunch"
-    },
-    "last": {
-     "gamesPlayed": 56,
-     "goals": 15,
-     "assists": 36,
-     "points": 51,
-     "plusMinus": 11,
-     "pim": 8,
-     "team": "Syracuse Crunch"
-    }
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 1,
-     "goals": 0,
-     "assists": 0,
-     "points": 0,
-     "plusMinus": 0,
-     "pim": 0,
-     "shots": 1,
-     "team": "Tampa Bay Lightning"
-    },
-    "last": null,
-    "careerGp": 12,
-    "careerG": 1,
-    "careerP": 3
    }
   },
   {
@@ -2165,7 +2220,7 @@
    "from": "Utica",
    "fromLeague": "AHL",
    "timesRecalled": 1,
-   "status": "up",
+   "status": "down",
    "sentDownOn": null,
    "events": [
     {
@@ -2220,7 +2275,7 @@
    "from": "Utica",
    "fromLeague": "AHL",
    "timesRecalled": 1,
-   "status": "up",
+   "status": "down",
    "sentDownOn": null,
    "events": [
     {
@@ -2375,11 +2430,11 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 24,
-     "goals": 1,
+     "gamesPlayed": 25,
+     "goals": 2,
      "assists": 6,
-     "points": 7,
-     "plusMinus": -12,
+     "points": 8,
+     "plusMinus": -11,
      "pim": 25,
      "team": "Rockford IceHogs"
     },
@@ -2501,7 +2556,7 @@
    "from": "Springfield",
    "fromLeague": "AHL",
    "timesRecalled": 2,
-   "status": "up",
+   "status": "down",
    "sentDownOn": null,
    "events": [
     {
@@ -3962,6 +4017,84 @@
    }
   },
   {
+   "playerId": 8481592,
+   "name": "Jakob Pelletier",
+   "team": "TBL",
+   "position": "L",
+   "shoots": "L",
+   "birthDate": "2001-03-07",
+   "sweater": 22,
+   "draft": {
+    "year": 2019,
+    "teamAbbrev": "CGY",
+    "round": 1,
+    "overallPick": 26
+   },
+   "recalledOn": "2026-11-29",
+   "from": "Syracuse",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "down",
+   "sentDownOn": "2026-12-16",
+   "events": [
+    {
+     "date": "2026-11-29",
+     "type": "up",
+     "club": "Syracuse"
+    },
+    {
+     "date": "2026-12-16",
+     "type": "down",
+     "club": "Syracuse"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 13,
+     "goals": 9,
+     "assists": 5,
+     "points": 14,
+     "plusMinus": 3,
+     "pim": 22,
+     "team": "Syracuse Crunch"
+    },
+    "last": {
+     "gamesPlayed": 63,
+     "goals": 28,
+     "assists": 49,
+     "points": 77,
+     "plusMinus": 25,
+     "pim": 19,
+     "team": "Syracuse Crunch"
+    }
+   },
+   "nhl": {
+    "season": {
+     "gamesPlayed": 5,
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "plusMinus": 0,
+     "pim": 0,
+     "shots": 5,
+     "team": "Tampa Bay Lightning"
+    },
+    "last": {
+     "gamesPlayed": 5,
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": -1,
+     "pim": 0,
+     "shots": 4,
+     "team": "Tampa Bay Lightning"
+    },
+    "careerGp": 96,
+    "careerG": 12,
+    "careerP": 30
+   }
+  },
+  {
    "playerId": 8482759,
    "name": "Viljami Marjala",
    "team": "EDM",
@@ -4111,79 +4244,6 @@
     "careerGp": 4,
     "careerG": 1,
     "careerP": 1
-   }
-  },
-  {
-   "playerId": 8481592,
-   "name": "Jakob Pelletier",
-   "team": "TBL",
-   "position": "L",
-   "shoots": "L",
-   "birthDate": "2001-03-07",
-   "sweater": 22,
-   "draft": {
-    "year": 2019,
-    "teamAbbrev": "CGY",
-    "round": 1,
-    "overallPick": 26
-   },
-   "recalledOn": "2026-11-29",
-   "from": "Syracuse",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "down",
-   "sentDownOn": null,
-   "events": [
-    {
-     "date": "2026-11-29",
-     "type": "up",
-     "club": "Syracuse"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 13,
-     "goals": 9,
-     "assists": 5,
-     "points": 14,
-     "plusMinus": 3,
-     "pim": 22,
-     "team": "Syracuse Crunch"
-    },
-    "last": {
-     "gamesPlayed": 63,
-     "goals": 28,
-     "assists": 49,
-     "points": 77,
-     "plusMinus": 25,
-     "pim": 19,
-     "team": "Syracuse Crunch"
-    }
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 5,
-     "goals": 1,
-     "assists": 0,
-     "points": 1,
-     "plusMinus": 0,
-     "pim": 0,
-     "shots": 5,
-     "team": "Tampa Bay Lightning"
-    },
-    "last": {
-     "gamesPlayed": 5,
-     "goals": 0,
-     "assists": 0,
-     "points": 0,
-     "plusMinus": -1,
-     "pim": 0,
-     "shots": 4,
-     "team": "Tampa Bay Lightning"
-    },
-    "careerGp": 96,
-    "careerG": 12,
-    "careerP": 30
    }
   },
   {
@@ -6075,11 +6135,11 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 21,
-     "goals": 8,
-     "assists": 8,
-     "points": 16,
-     "plusMinus": -12,
+     "gamesPlayed": 22,
+     "goals": 10,
+     "assists": 9,
+     "points": 19,
+     "plusMinus": -9,
      "pim": 16,
      "team": "Rockford IceHogs"
     },
@@ -10447,11 +10507,11 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 24,
-     "goals": 4,
+     "gamesPlayed": 25,
+     "goals": 5,
      "assists": 6,
-     "points": 10,
-     "plusMinus": -9,
+     "points": 11,
+     "plusMinus": -11,
      "pim": 16,
      "team": "Chicago Wolves"
     },
@@ -11555,11 +11615,11 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 23,
+     "gamesPlayed": 24,
      "goals": 3,
-     "assists": 13,
-     "points": 16,
-     "plusMinus": -4,
+     "assists": 14,
+     "points": 17,
+     "plusMinus": -8,
      "pim": 16,
      "team": "Chicago Wolves"
     },
