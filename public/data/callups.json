@@ -1,13 +1,421 @@
 {
  "_meta": {
-  "generated": "2026-12-20 12:07",
+  "generated": "2026-12-20 17:35",
   "since": "2026-09-01",
   "season": 20262027,
-  "count": 197,
-  "up": 70,
+  "count": 196,
+  "up": 69,
   "source": "ESPN NHL transactions (recalls / assignments), NHL rosters + player landing (AHL / NHL lines). build_callups.py"
  },
  "players": [
+  {
+   "playerId": 8485251,
+   "name": "Kai Uchacz",
+   "team": "VGK",
+   "position": "C",
+   "shoots": "R",
+   "birthDate": "2003-06-24",
+   "sweater": 77,
+   "draft": null,
+   "recalledOn": "2026-12-20",
+   "from": "Henderson",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "down",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-12-20",
+     "type": "up",
+     "club": "Henderson"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 18,
+     "goals": 8,
+     "assists": 7,
+     "points": 15,
+     "plusMinus": 4,
+     "pim": 5,
+     "team": "Henderson Silver Knights"
+    },
+    "last": {
+     "gamesPlayed": 68,
+     "goals": 20,
+     "assists": 31,
+     "points": 51,
+     "plusMinus": 1,
+     "pim": 52,
+     "team": "Henderson Silver Knights"
+    }
+   },
+   "nhl": {
+    "season": null,
+    "last": {
+     "gamesPlayed": 3,
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": -1,
+     "pim": 5,
+     "shots": 2,
+     "team": "Vegas Golden Knights"
+    },
+    "careerGp": 3,
+    "careerG": 0,
+    "careerP": 0
+   }
+  },
+  {
+   "playerId": 8477480,
+   "name": "Eric Comrie",
+   "team": "SJS",
+   "position": "G",
+   "shoots": "L",
+   "birthDate": "1995-07-06",
+   "sweater": 1,
+   "draft": {
+    "year": 2013,
+    "teamAbbrev": "WPG",
+    "round": 2,
+    "overallPick": 59
+   },
+   "recalledOn": "2026-12-20",
+   "from": "San Jose",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "up",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-12-20",
+     "type": "up",
+     "club": "San Jose"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 17,
+     "wins": 7,
+     "losses": 9,
+     "otLosses": 1,
+     "shutouts": 0,
+     "goalsAgainst": 63,
+     "shotsAgainst": 479,
+     "team": "San Jose Barracuda",
+     "savePct": 0.868,
+     "gaa": 3.69
+    },
+    "last": null
+   },
+   "nhl": {
+    "season": null,
+    "last": {
+     "gamesPlayed": 25,
+     "goals": 0,
+     "assists": 0,
+     "pim": 0,
+     "wins": 12,
+     "losses": 11,
+     "otLosses": 1,
+     "shutouts": 0,
+     "goalsAgainst": 72,
+     "shotsAgainst": 654,
+     "team": "Winnipeg Jets",
+     "savePct": 0.89,
+     "gaa": 3.13
+    },
+    "careerGp": 102,
+    "careerG": 0,
+    "careerP": null
+   }
+  },
+  {
+   "playerId": 8481237,
+   "name": "Kyle MacLean",
+   "team": "NYI",
+   "position": "C",
+   "shoots": "L",
+   "birthDate": "1999-04-29",
+   "sweater": 32,
+   "draft": null,
+   "recalledOn": "2026-12-20",
+   "from": "Hamilton",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "up",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-12-20",
+     "type": "up",
+     "club": "Hamilton"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 12,
+     "goals": 1,
+     "assists": 2,
+     "points": 3,
+     "plusMinus": 0,
+     "pim": 6,
+     "team": "Hamilton Hammers"
+    },
+    "last": null
+   },
+   "nhl": {
+    "season": {
+     "gamesPlayed": 8,
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": -1,
+     "pim": 17,
+     "shots": 2,
+     "team": "New York Islanders"
+    },
+    "last": {
+     "gamesPlayed": 59,
+     "goals": 2,
+     "assists": 5,
+     "points": 7,
+     "plusMinus": -6,
+     "pim": 40,
+     "shots": 43,
+     "team": "New York Islanders"
+    },
+    "careerGp": 180,
+    "careerG": 10,
+    "careerP": 27
+   }
+  },
+  {
+   "playerId": 8483514,
+   "name": "Matthew Seminoff",
+   "team": "DAL",
+   "position": "R",
+   "shoots": "R",
+   "birthDate": "2003-12-27",
+   "sweater": 43,
+   "draft": {
+    "year": 2022,
+    "teamAbbrev": "DAL",
+    "round": 6,
+    "overallPick": 179
+   },
+   "recalledOn": "2026-12-20",
+   "from": "Texas",
+   "fromLeague": "AHL",
+   "timesRecalled": 2,
+   "status": "up",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-09-25",
+     "type": "down",
+     "club": "Texas"
+    },
+    {
+     "date": "2026-10-25",
+     "type": "up",
+     "club": "Texas"
+    },
+    {
+     "date": "2026-10-30",
+     "type": "down",
+     "club": "Texas"
+    },
+    {
+     "date": "2026-12-20",
+     "type": "up",
+     "club": "Texas"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 29,
+     "goals": 9,
+     "assists": 10,
+     "points": 19,
+     "plusMinus": -19,
+     "pim": 16,
+     "team": "Texas Stars"
+    },
+    "last": {
+     "gamesPlayed": 72,
+     "goals": 24,
+     "assists": 26,
+     "points": 50,
+     "plusMinus": 13,
+     "pim": 24,
+     "team": "Texas Stars"
+    }
+   },
+   "nhl": {
+    "season": {
+     "gamesPlayed": 3,
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": -2,
+     "pim": 0,
+     "shots": 4,
+     "team": "Dallas Stars"
+    },
+    "last": null,
+    "careerGp": 3,
+    "careerG": 0,
+    "careerP": 0
+   }
+  },
+  {
+   "playerId": 8484829,
+   "name": "Justin Hryckowian",
+   "team": "DAL",
+   "position": "C",
+   "shoots": "L",
+   "birthDate": "2001-02-23",
+   "sweater": 49,
+   "draft": null,
+   "recalledOn": "2026-12-20",
+   "from": "Texas",
+   "fromLeague": "AHL",
+   "timesRecalled": 2,
+   "status": "up",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-10-25",
+     "type": "up",
+     "club": "Texas"
+    },
+    {
+     "date": "2026-12-20",
+     "type": "up",
+     "club": "Texas"
+    }
+   ],
+   "ahl": {
+    "season": null,
+    "last": null
+   },
+   "nhl": {
+    "season": {
+     "gamesPlayed": 34,
+     "goals": 4,
+     "assists": 8,
+     "points": 12,
+     "plusMinus": -1,
+     "pim": 9,
+     "shots": 40,
+     "team": "Dallas Stars"
+    },
+    "last": {
+     "gamesPlayed": 81,
+     "goals": 14,
+     "assists": 16,
+     "points": 30,
+     "plusMinus": 1,
+     "pim": 43,
+     "shots": 83,
+     "team": "Dallas Stars"
+    },
+    "careerGp": 120,
+    "careerG": 18,
+    "careerP": 43
+   }
+  },
+  {
+   "playerId": 8477484,
+   "name": "Spencer Martin",
+   "team": "CHI",
+   "position": "G",
+   "shoots": "L",
+   "birthDate": "1995-06-08",
+   "sweater": 41,
+   "draft": {
+    "year": 2013,
+    "teamAbbrev": "COL",
+    "round": 3,
+    "overallPick": 63
+   },
+   "recalledOn": "2026-12-20",
+   "from": "Rockford",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "down",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-12-20",
+     "type": "up",
+     "club": "Rockford"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 4,
+     "wins": 2,
+     "losses": 1,
+     "otLosses": 1,
+     "shutouts": 0,
+     "goalsAgainst": 12,
+     "shotsAgainst": 109,
+     "team": "Hartford Wolf Pack",
+     "savePct": 0.89,
+     "gaa": 3.0
+    },
+    "last": {
+     "gamesPlayed": 22,
+     "wins": 3,
+     "losses": 13,
+     "otLosses": 3,
+     "shutouts": 2,
+     "goalsAgainst": 70,
+     "shotsAgainst": 553,
+     "team": "Hartford Wolf Pack",
+     "savePct": 0.873,
+     "gaa": 3.51
+    }
+   },
+   "nhl": {
+    "season": {
+     "gamesPlayed": 1,
+     "goals": 0,
+     "assists": 0,
+     "pim": 0,
+     "wins": 0,
+     "losses": 0,
+     "otLosses": 0,
+     "shutouts": 0,
+     "goalsAgainst": 3,
+     "shotsAgainst": 18,
+     "team": "New York Rangers",
+     "savePct": 0.833,
+     "gaa": 5.09
+    },
+    "last": {
+     "gamesPlayed": 6,
+     "goals": 0,
+     "assists": 0,
+     "pim": 0,
+     "wins": 1,
+     "losses": 3,
+     "otLosses": 0,
+     "shutouts": 0,
+     "goalsAgainst": 20,
+     "shotsAgainst": 147,
+     "team": "New York Rangers",
+     "savePct": 0.864,
+     "gaa": 4.13
+    },
+    "careerGp": 73,
+    "careerG": 0,
+    "careerP": null
+   }
+  },
   {
    "playerId": 8482763,
    "name": "Fabian Lysell",
@@ -224,7 +632,7 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 1,
+     "gamesPlayed": 2,
      "goals": 0,
      "assists": 0,
      "points": 0,
@@ -243,7 +651,7 @@
      "shots": 40,
      "team": "Boston Bruins"
     },
-    "careerGp": 449,
+    "careerGp": 450,
     "careerG": 21,
     "careerP": 112
    }
@@ -870,7 +1278,21 @@
     }
    },
    "nhl": {
-    "season": null,
+    "season": {
+     "gamesPlayed": 1,
+     "goals": 0,
+     "assists": 0,
+     "pim": 0,
+     "wins": 1,
+     "losses": 0,
+     "otLosses": 0,
+     "shutouts": 0,
+     "goalsAgainst": 1,
+     "shotsAgainst": 24,
+     "team": "Philadelphia Flyers",
+     "savePct": 0.958,
+     "gaa": 1.0
+    },
     "last": {
      "gamesPlayed": 4,
      "goals": 0,
@@ -886,7 +1308,7 @@
      "savePct": 0.83,
      "gaa": 4.0
     },
-    "careerGp": 21,
+    "careerGp": 22,
     "careerG": 0,
     "careerP": null
    }
@@ -1065,7 +1487,7 @@
    "from": "Wilkes-Barre/Scranton",
    "fromLeague": "AHL",
    "timesRecalled": 2,
-   "status": "up",
+   "status": "down",
    "sentDownOn": null,
    "events": [
     {
@@ -3148,11 +3570,11 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 4,
+     "gamesPlayed": 5,
      "goals": 0,
-     "assists": 0,
-     "points": 0,
-     "plusMinus": 0,
+     "assists": 1,
+     "points": 1,
+     "plusMinus": 1,
      "pim": 2,
      "shots": 4,
      "team": "Boston Bruins"
@@ -3167,9 +3589,9 @@
      "shots": 4,
      "team": "Colorado Avalanche"
     },
-    "careerGp": 53,
+    "careerGp": 54,
     "careerG": 5,
-    "careerP": 9
+    "careerP": 10
    }
   },
   {
@@ -3756,17 +4178,17 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 22,
+     "gamesPlayed": 23,
      "goals": 6,
      "assists": 6,
      "points": 12,
      "plusMinus": -2,
      "pim": 4,
-     "shots": 28,
+     "shots": 29,
      "team": "Philadelphia Flyers"
     },
     "last": null,
-    "careerGp": 22,
+    "careerGp": 23,
     "careerG": 6,
     "careerP": 12
    }
@@ -9543,12 +9965,12 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 17,
+     "gamesPlayed": 18,
      "goals": 3,
      "assists": 7,
      "points": 10,
-     "plusMinus": 1,
-     "pim": 8,
+     "plusMinus": 2,
+     "pim": 10,
      "team": "Springfield Thunderbirds"
     },
     "last": {
@@ -10252,80 +10674,6 @@
    }
   },
   {
-   "playerId": 8483514,
-   "name": "Matthew Seminoff",
-   "team": "DAL",
-   "position": "R",
-   "shoots": "R",
-   "birthDate": "2003-12-27",
-   "sweater": 43,
-   "draft": {
-    "year": 2022,
-    "teamAbbrev": "DAL",
-    "round": 6,
-    "overallPick": 179
-   },
-   "recalledOn": "2026-10-25",
-   "from": "Texas",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "down",
-   "sentDownOn": "2026-10-30",
-   "events": [
-    {
-     "date": "2026-09-25",
-     "type": "down",
-     "club": "Texas"
-    },
-    {
-     "date": "2026-10-25",
-     "type": "up",
-     "club": "Texas"
-    },
-    {
-     "date": "2026-10-30",
-     "type": "down",
-     "club": "Texas"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 29,
-     "goals": 9,
-     "assists": 10,
-     "points": 19,
-     "plusMinus": -19,
-     "pim": 16,
-     "team": "Texas Stars"
-    },
-    "last": {
-     "gamesPlayed": 72,
-     "goals": 24,
-     "assists": 26,
-     "points": 50,
-     "plusMinus": 13,
-     "pim": 24,
-     "team": "Texas Stars"
-    }
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 3,
-     "goals": 0,
-     "assists": 0,
-     "points": 0,
-     "plusMinus": -2,
-     "pim": 0,
-     "shots": 4,
-     "team": "Dallas Stars"
-    },
-    "last": null,
-    "careerGp": 3,
-    "careerG": 0,
-    "careerP": 0
-   }
-  },
-  {
    "playerId": 8486130,
    "name": "Dylan Hryckowian",
    "team": "DAL",
@@ -10392,58 +10740,6 @@
     "careerGp": 2,
     "careerG": 0,
     "careerP": 0
-   }
-  },
-  {
-   "playerId": 8484829,
-   "name": "Justin Hryckowian",
-   "team": "DAL",
-   "position": "C",
-   "shoots": "L",
-   "birthDate": "2001-02-23",
-   "sweater": 49,
-   "draft": null,
-   "recalledOn": "2026-10-25",
-   "from": "Texas",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "up",
-   "sentDownOn": null,
-   "events": [
-    {
-     "date": "2026-10-25",
-     "type": "up",
-     "club": "Texas"
-    }
-   ],
-   "ahl": {
-    "season": null,
-    "last": null
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 34,
-     "goals": 4,
-     "assists": 8,
-     "points": 12,
-     "plusMinus": -1,
-     "pim": 9,
-     "shots": 40,
-     "team": "Dallas Stars"
-    },
-    "last": {
-     "gamesPlayed": 81,
-     "goals": 14,
-     "assists": 16,
-     "points": 30,
-     "plusMinus": 1,
-     "pim": 43,
-     "shots": 83,
-     "team": "Dallas Stars"
-    },
-    "careerGp": 120,
-    "careerG": 18,
-    "careerP": 43
    }
   },
   {
@@ -12280,11 +12576,6 @@
    "timesRecalled": 1,
    "events": [
     {
-     "date": "2026-09-30",
-     "type": "down",
-     "club": "San Diego"
-    },
-    {
      "date": "2026-10-13",
      "type": "up",
      "club": "San Diego"
@@ -12328,15 +12619,10 @@
    "recalledOn": "2026-10-13",
    "from": "Rochester",
    "fromLeague": "AHL",
-   "timesRecalled": 2,
+   "timesRecalled": 1,
    "status": "down",
    "sentDownOn": "2026-11-01",
    "events": [
-    {
-     "date": "2026-10-01",
-     "type": "up",
-     "club": "Rochester"
-    },
     {
      "date": "2026-10-02",
      "type": "down",
@@ -12502,11 +12788,11 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 24,
+     "gamesPlayed": 25,
      "goals": 0,
      "assists": 2,
      "points": 2,
-     "plusMinus": 2,
+     "plusMinus": 3,
      "pim": 20,
      "team": "Springfield Thunderbirds"
     },
@@ -13334,304 +13620,6 @@
     "careerGp": 25,
     "careerG": 0,
     "careerP": null
-   }
-  },
-  {
-   "playerId": 8484938,
-   "name": "Arttu Hyry",
-   "team": "DAL",
-   "position": "R",
-   "shoots": "R",
-   "birthDate": "2001-04-06",
-   "sweater": 25,
-   "draft": null,
-   "recalledOn": "2026-10-01",
-   "from": "Texas",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "up",
-   "sentDownOn": null,
-   "events": [
-    {
-     "date": "2026-10-01",
-     "type": "up",
-     "club": "Texas"
-    }
-   ],
-   "ahl": {
-    "season": null,
-    "last": {
-     "gamesPlayed": 27,
-     "goals": 9,
-     "assists": 10,
-     "points": 19,
-     "plusMinus": -1,
-     "pim": 13,
-     "team": "Texas Stars"
-    }
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 34,
-     "goals": 7,
-     "assists": 6,
-     "points": 13,
-     "plusMinus": 0,
-     "pim": 11,
-     "shots": 58,
-     "team": "Dallas Stars"
-    },
-    "last": {
-     "gamesPlayed": 20,
-     "goals": 3,
-     "assists": 2,
-     "points": 5,
-     "plusMinus": 1,
-     "pim": 2,
-     "shots": 24,
-     "team": "Dallas Stars"
-    },
-    "careerGp": 59,
-    "careerG": 10,
-    "careerP": 19
-   }
-  },
-  {
-   "playerId": 8476278,
-   "name": "Colin Blackwell",
-   "team": "DAL",
-   "position": "C",
-   "shoots": "R",
-   "birthDate": "1993-03-28",
-   "sweater": 15,
-   "draft": {
-    "year": 2011,
-    "teamAbbrev": "SJS",
-    "round": 7,
-    "overallPick": 194
-   },
-   "recalledOn": "2026-10-01",
-   "from": "Texas",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "up",
-   "sentDownOn": null,
-   "events": [
-    {
-     "date": "2026-10-01",
-     "type": "up",
-     "club": "Texas"
-    }
-   ],
-   "ahl": {
-    "season": null,
-    "last": null
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 19,
-     "goals": 0,
-     "assists": 1,
-     "points": 1,
-     "plusMinus": -6,
-     "pim": 2,
-     "shots": 19,
-     "team": "Dallas Stars"
-    },
-    "last": {
-     "gamesPlayed": 70,
-     "goals": 4,
-     "assists": 11,
-     "points": 15,
-     "plusMinus": -2,
-     "pim": 40,
-     "shots": 61,
-     "team": "Dallas Stars"
-    },
-    "careerGp": 387,
-    "careerG": 45,
-    "careerP": 107
-   }
-  },
-  {
-   "playerId": 8483521,
-   "name": "Noah Warren",
-   "team": "ANA",
-   "position": "D",
-   "shoots": "R",
-   "birthDate": "2004-07-15",
-   "sweater": 47,
-   "draft": {
-    "year": 2022,
-    "teamAbbrev": "ANA",
-    "round": 2,
-    "overallPick": 42
-   },
-   "recalledOn": "2026-09-30",
-   "from": "San Diego",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "down",
-   "sentDownOn": "2026-11-24",
-   "events": [
-    {
-     "date": "2026-09-30",
-     "type": "up",
-     "club": "San Diego"
-    },
-    {
-     "date": "2026-11-24",
-     "type": "down",
-     "club": "San Diego"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 11,
-     "goals": 0,
-     "assists": 4,
-     "points": 4,
-     "plusMinus": 1,
-     "pim": 13,
-     "team": "San Diego Gulls"
-    },
-    "last": {
-     "gamesPlayed": 61,
-     "goals": 2,
-     "assists": 10,
-     "points": 12,
-     "plusMinus": 0,
-     "pim": 26,
-     "team": "San Diego Gulls"
-    }
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 23,
-     "goals": 0,
-     "assists": 6,
-     "points": 6,
-     "plusMinus": -3,
-     "pim": 21,
-     "shots": 15,
-     "team": "Anaheim Ducks"
-    },
-    "last": null,
-    "careerGp": 23,
-    "careerG": 0,
-    "careerP": 6
-   }
-  },
-  {
-   "playerId": 8480070,
-   "name": "Ian Mitchell",
-   "team": "ANA",
-   "position": "D",
-   "shoots": "R",
-   "birthDate": "1999-01-18",
-   "sweater": null,
-   "draft": {
-    "year": 2017,
-    "teamAbbrev": "CHI",
-    "round": 2,
-    "overallPick": 57
-   },
-   "recalledOn": "2026-09-30",
-   "from": "San Diego",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "down",
-   "sentDownOn": null,
-   "events": [
-    {
-     "date": "2026-09-30",
-     "type": "up",
-     "club": "San Diego"
-    }
-   ],
-   "ahl": {
-    "season": null,
-    "last": {
-     "gamesPlayed": 60,
-     "goals": 4,
-     "assists": 23,
-     "points": 27,
-     "plusMinus": 31,
-     "pim": 12,
-     "team": "Grand Rapids Griffins / Syracuse Crunch"
-    }
-   },
-   "nhl": {
-    "season": null,
-    "last": null,
-    "careerGp": 110,
-    "careerG": 4,
-    "careerP": 19
-   }
-  },
-  {
-   "playerId": 8483482,
-   "name": "Tristan Luneau",
-   "team": "ANA",
-   "position": "D",
-   "shoots": "R",
-   "birthDate": "2004-01-12",
-   "sweater": 67,
-   "draft": {
-    "year": 2022,
-    "teamAbbrev": "ANA",
-    "round": 2,
-    "overallPick": 53
-   },
-   "recalledOn": "2026-09-30",
-   "from": "San Diego",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "up",
-   "sentDownOn": null,
-   "events": [
-    {
-     "date": "2026-09-30",
-     "type": "up",
-     "club": "San Diego"
-    }
-   ],
-   "ahl": {
-    "season": null,
-    "last": {
-     "gamesPlayed": 70,
-     "goals": 10,
-     "assists": 31,
-     "points": 41,
-     "plusMinus": -4,
-     "pim": 29,
-     "team": "San Diego Gulls"
-    }
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 37,
-     "goals": 5,
-     "assists": 17,
-     "points": 22,
-     "plusMinus": 6,
-     "pim": 8,
-     "shots": 54,
-     "team": "Anaheim Ducks"
-    },
-    "last": {
-     "gamesPlayed": 1,
-     "goals": 1,
-     "assists": 0,
-     "points": 1,
-     "plusMinus": 2,
-     "pim": 0,
-     "shots": 2,
-     "team": "Anaheim Ducks"
-    },
-    "careerGp": 51,
-    "careerG": 7,
-    "careerP": 26
    }
   }
  ]
