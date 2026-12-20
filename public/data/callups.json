@@ -1,10 +1,10 @@
 {
  "_meta": {
-  "generated": "2026-12-20 07:50",
+  "generated": "2026-12-20 12:07",
   "since": "2026-09-01",
   "season": 20262027,
-  "count": 196,
-  "up": 71,
+  "count": 197,
+  "up": 70,
   "source": "ESPN NHL transactions (recalls / assignments), NHL rosters + player landing (AHL / NHL lines). build_callups.py"
  },
  "players": [
@@ -2225,7 +2225,7 @@
      "goals": 4,
      "assists": 3,
      "points": 7,
-     "plusMinus": -2,
+     "plusMinus": -3,
      "pim": 4,
      "team": "Coachella Valley Firebirds"
     },
@@ -4629,12 +4629,12 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 23,
-     "goals": 2,
-     "assists": 19,
-     "points": 21,
+     "gamesPlayed": 24,
+     "goals": 3,
+     "assists": 20,
+     "points": 23,
      "plusMinus": -4,
-     "pim": 16,
+     "pim": 18,
      "team": "Bakersfield Condors"
     },
     "last": {
@@ -4909,10 +4909,10 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 8,
+     "gamesPlayed": 9,
      "goals": 5,
-     "assists": 1,
-     "points": 6,
+     "assists": 4,
+     "points": 9,
      "plusMinus": -4,
      "pim": 2,
      "team": "Bakersfield Condors"
@@ -6499,12 +6499,12 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 22,
+     "gamesPlayed": 23,
      "goals": 1,
      "assists": 1,
      "points": 2,
-     "plusMinus": 0,
-     "pim": 13,
+     "plusMinus": -1,
+     "pim": 15,
      "team": "San Jose Barracuda"
     },
     "last": null
@@ -8282,19 +8282,19 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 7,
+     "gamesPlayed": 8,
      "goals": 0,
      "assists": 1,
      "pim": 0,
      "wins": 3,
-     "losses": 3,
+     "losses": 4,
      "otLosses": 0,
      "shutouts": 0,
-     "goalsAgainst": 14,
-     "shotsAgainst": 168,
+     "goalsAgainst": 18,
+     "shotsAgainst": 195,
      "team": "Chicago Blackhawks",
-     "savePct": 0.917,
-     "gaa": 2.28
+     "savePct": 0.908,
+     "gaa": 2.54
     },
     "last": {
      "gamesPlayed": 3,
@@ -8311,7 +8311,7 @@
      "savePct": 0.918,
      "gaa": 2.31
     },
-    "careerGp": 12,
+    "careerGp": 13,
     "careerG": 0,
     "careerP": null
    }
@@ -8936,7 +8936,7 @@
    "from": "Manitoba",
    "fromLeague": "AHL",
    "timesRecalled": 2,
-   "status": "up",
+   "status": "down",
    "sentDownOn": null,
    "events": [
     {
@@ -9945,11 +9945,11 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 17,
+     "gamesPlayed": 18,
      "goals": 8,
      "assists": 6,
      "points": 14,
-     "plusMinus": -17,
+     "plusMinus": -18,
      "pim": 8,
      "team": "San Jose Barracuda"
     },
@@ -10326,6 +10326,75 @@
    }
   },
   {
+   "playerId": 8486130,
+   "name": "Dylan Hryckowian",
+   "team": "DAL",
+   "position": "R",
+   "shoots": "R",
+   "birthDate": "2004-05-19",
+   "sweater": 46,
+   "draft": null,
+   "recalledOn": "2026-10-25",
+   "from": "Texas",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "down",
+   "sentDownOn": "2026-10-28",
+   "events": [
+    {
+     "date": "2026-09-24",
+     "type": "down",
+     "club": "Texas"
+    },
+    {
+     "date": "2026-10-25",
+     "type": "up",
+     "club": "Texas"
+    },
+    {
+     "date": "2026-10-28",
+     "type": "down",
+     "club": "Texas"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 30,
+     "goals": 10,
+     "assists": 10,
+     "points": 20,
+     "plusMinus": -7,
+     "pim": 20,
+     "team": "Texas Stars"
+    },
+    "last": {
+     "gamesPlayed": 12,
+     "goals": 3,
+     "assists": 3,
+     "points": 6,
+     "plusMinus": 2,
+     "pim": 8,
+     "team": "Texas Stars"
+    }
+   },
+   "nhl": {
+    "season": {
+     "gamesPlayed": 2,
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": -1,
+     "pim": 0,
+     "shots": 1,
+     "team": "Dallas Stars"
+    },
+    "last": null,
+    "careerGp": 2,
+    "careerG": 0,
+    "careerP": 0
+   }
+  },
+  {
    "playerId": 8484829,
    "name": "Justin Hryckowian",
    "team": "DAL",
@@ -10342,18 +10411,8 @@
    "sentDownOn": null,
    "events": [
     {
-     "date": "2026-09-24",
-     "type": "down",
-     "club": "Texas"
-    },
-    {
      "date": "2026-10-25",
      "type": "up",
-     "club": "Texas"
-    },
-    {
-     "date": "2026-10-28",
-     "type": "down",
      "club": "Texas"
     }
    ],
@@ -10489,7 +10548,7 @@
      "assists": 3,
      "points": 4,
      "plusMinus": 2,
-     "pim": 12,
+     "pim": 14,
      "team": "San Diego Gulls"
     },
     "last": {
