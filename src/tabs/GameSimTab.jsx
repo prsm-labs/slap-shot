@@ -77,8 +77,8 @@ export default function GameSimTab() {
         shooter is drawn from the skaters on the ice, goals depend on his finishing and the goalie, assists go to his linemates, the trailing
         team pulls its goalie late, and ties go to 3-on-3 overtime and a shootout. It's tuned so the 15,000-game averages match Slap Shot's own
         numbers -- each team's goals from the backtested game model (the win % shown is that model's), each skater's goals, assists and shots
-        from his grade-model chances -- so the sim adds the game itself, not new picks. The replay is the most typical of the 15,000 games: the
-        winner most of them pick, closest to the average score and the top shooters' usual shots. Simulated games, not predictions; each game
+        from his grade-model chances -- so the sim adds the game itself, not new picks. The replay is one of the favorite's wins, its score drawn in
+        proportion to how often each winning score came up (so it varies game to game), the run closest to that score's usual shots. Simulated games, not predictions; each game
         locks at puck drop.</p>
       {err && !index && <p className="empty-state">No simulations yet ({err}).</p>}
       {index && !games.length && <p className="empty-state">No simulations for tonight yet -- they're built with the slate and lock at each puck drop.</p>}
@@ -87,7 +87,7 @@ export default function GameSimTab() {
       {games.length > 0 && <div className="vp-row">
         <ViewPicker select compact label="Game" value={gid} onChange={setGid} options={games.map((g) => {
           const fv = g.homeWin >= 0.5 ? g.home : g.away
-          return [g.gameId, `${g.away} @ ${g.home} · ${fv} ${Math.round(100 * Math.max(g.homeWin, 1 - g.homeWin))}% · ${g.typical[1]}-${g.typical[0]}`]
+          return [g.gameId, `${g.away} @ ${g.home} · ${fv} ${Math.round(100 * Math.max(g.homeWin, 1 - g.homeWin))}% · ${g.avg ? `${g.avg[1].toFixed(1)}-${g.avg[0].toFixed(1)} goals` : `${g.typical[1]}-${g.typical[0]}`}`]
         })} />
       </div>}
       {sim && (

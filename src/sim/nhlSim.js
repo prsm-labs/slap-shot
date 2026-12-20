@@ -231,7 +231,13 @@ export function runMany(game, n, seed0 = 1, withTypical = true) {
     kinds[k].push(i)
     const key = `${H[i]}-${A[i]}-${OTf[i]}`; if (!byScore.has(key)) byScore.set(key, []); byScore.get(key).push(i)
   }
-  const idx = [...byScore.values()].sort((a, b) => b.length - a.length)[0] || []
+  // 2026-12-20 (user: every replay ended the same): the single most common winning score was 4-1 in nearly every game
+  // (and the favorite's average winning score rounds to 4-2 everywhere). Now one of the favorite's winning scores is drawn
+  // at random (seeded per game) in proportion to how often it came up, so replays look like real nights: 3-2, 4-1, 5-2, 2-1 OT ...
+  const groups = [...byScore.values()]
+  const tot = groups.reduce((t, a) => t + a.length, 0)
+  let pick = rng(seed0 + 7919)() * tot, idx = groups[0] || []
+  for (const a of groups) { if ((pick -= a.length) < 0) { idx = a; break } }
   const kind = idx.length ? kindOf(idx[0]) : 'by1'
   const avg = (arr) => idx.reduce((t, i) => t + arr[i], 0) / idx.length
   const mH = avg(H), mA = avg(A), mSH = avg(SH), mSA = avg(SA)

@@ -166,7 +166,7 @@ for (const gm of slate) {
   }
   const tg = res.typical
   const indexRow = { gameId: gm.gameId, slateDate: meta.slateDate, startTimeUTC: gm.startTimeUTC, home: gm.home, away: gm.away,
-    homeWin: Math.round(model.winHome * 100) / 100, typical: tg.score }
+    homeWin: Math.round(model.winHome * 100) / 100, typical: tg.score, avg: [r1(res.home.mean), r1(res.away.mean)] }
   const out = {
     gameId: gm.gameId, slateDate: meta.slateDate, home: gm.home, away: gm.away, startTimeUTC: gm.startTimeUTC, generated_at: new Date().toISOString(),
     n: N, frozen: false, indexRow, lineupKey,
