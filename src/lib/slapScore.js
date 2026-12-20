@@ -17,6 +17,7 @@
 
 import { dueHeatMap } from "./dueHeat.js";
 import { pointHeatMap } from "./pointHeat.js";
+import { GOALIE_COEF } from "./grades.js";
 export { MATCHUP_COEF } from "./grades.js"; // applied in gradeSlate; modelProbs arrive matchup-adjusted
 
 // 2+ goals tonight (2026-10-12; scratch multigoal_fit2.py): logistic on L = logit(grade-model goal chance)
@@ -66,6 +67,11 @@ function pctRank(rows, get) {
 // players: graded slate skaters (modelProbs from gradeSlate). Returns copies with slapScore, tier,
 // gGoal, anytimeGoalPct, anytimePointPct, pointPct (slate rank of point %) and oppSoftPct (slate
 // rank of the opponent's xGA allowed; 1 = softest).
+function withGoalie(p, z) {
+  if (p == null || !z || p <= 0 || p >= 1) return p;
+  return 1 / (1 + Math.exp(-(Math.log(p / (1 - p)) + GOALIE_COEF.point * z)));
+}
+
 export function applySlateScores(players) {
   const scored = players.filter((p) => p.modelProbs?.goal != null);
   // 🔥 Due + heating up (lib/dueHeat.js): x1.06 / x1.10 on the goal chance, backtested, non-stars only
@@ -80,7 +86,9 @@ export function applySlateScores(players) {
     const ptMult = ptDue.get(p.playerId)?.mult ?? 1;
     return [p.playerId, {
       // multi-point fit was on the pre-calibration point chance
-      pointUncal: Math.min(0.95, (p.modelProbs.uncal?.point ?? p.modelProbs.point) * ptMult),
+      // 2026-12-20: + the opposing starter (GOALIE_COEF.point x goalieZ), which uncal is taken before; held out
+      // 2023-26 it improves 2+ points every season (scratch softg/held.py), a soft-goalie switch adds nothing more.
+      pointUncal: Math.min(0.95, withGoalie(p.modelProbs.uncal?.point ?? p.modelProbs.point, p.modelProbs.goalieZ) * ptMult),
       goal: Math.min(0.95, p.modelProbs.goal * (due.get(p.playerId)?.mult ?? 1)),
       goalPre: Math.min(0.95, (p.modelProbs.goalPre ?? p.modelProbs.goal) * (due.get(p.playerId)?.mult ?? 1)),
       point: Math.min(0.95, p.modelProbs.point * ptMult),
