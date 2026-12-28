@@ -1,13 +1,176 @@
 {
  "_meta": {
-  "generated": "2026-12-28 12:05",
+  "generated": "2026-12-28 17:35",
   "since": "2026-09-01",
   "season": 20262027,
   "count": 213,
-  "up": 81,
+  "up": 82,
   "source": "ESPN NHL transactions (recalls / assignments), NHL rosters + player landing (AHL / NHL lines). build_callups.py"
  },
  "players": [
+  {
+   "playerId": 8483752,
+   "name": "Dominic James",
+   "team": "TBL",
+   "position": "C",
+   "shoots": "L",
+   "birthDate": "2002-07-03",
+   "sweater": 17,
+   "draft": {
+    "year": 2022,
+    "teamAbbrev": "CHI",
+    "round": 6,
+    "overallPick": 173
+   },
+   "recalledOn": "2026-12-28",
+   "from": "Syracuse",
+   "fromLeague": "AHL",
+   "timesRecalled": 2,
+   "status": "down",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-10-09",
+     "type": "down",
+     "club": "Syracuse"
+    },
+    {
+     "date": "2026-11-04",
+     "type": "down",
+     "club": "Syracuse"
+    },
+    {
+     "date": "2026-12-02",
+     "type": "up",
+     "club": "Syracuse"
+    },
+    {
+     "date": "2026-12-08",
+     "type": "down",
+     "club": "Syracuse"
+    },
+    {
+     "date": "2026-12-28",
+     "type": "up",
+     "club": "Syracuse"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 17,
+     "goals": 8,
+     "assists": 12,
+     "points": 20,
+     "plusMinus": 2,
+     "pim": 6,
+     "team": "Syracuse Crunch"
+    },
+    "last": {
+     "gamesPlayed": 4,
+     "goals": 3,
+     "assists": 2,
+     "points": 5,
+     "plusMinus": 3,
+     "pim": 0,
+     "team": "Syracuse Crunch"
+    }
+   },
+   "nhl": {
+    "season": {
+     "gamesPlayed": 9,
+     "goals": 0,
+     "assists": 2,
+     "points": 2,
+     "plusMinus": 0,
+     "pim": 4,
+     "shots": 12,
+     "team": "Tampa Bay Lightning"
+    },
+    "last": {
+     "gamesPlayed": 43,
+     "goals": 7,
+     "assists": 8,
+     "points": 15,
+     "plusMinus": 4,
+     "pim": 8,
+     "shots": 56,
+     "team": "Tampa Bay Lightning"
+    },
+    "careerGp": 52,
+    "careerG": 7,
+    "careerP": 17
+   }
+  },
+  {
+   "playerId": 8482922,
+   "name": "Kirill Kirsanov",
+   "team": "LAK",
+   "position": "D",
+   "shoots": "L",
+   "birthDate": "2002-09-19",
+   "sweater": 78,
+   "draft": {
+    "year": 2021,
+    "teamAbbrev": "LAK",
+    "round": 3,
+    "overallPick": 84
+   },
+   "recalledOn": "2026-12-28",
+   "from": "Ontario",
+   "fromLeague": "AHL",
+   "timesRecalled": 2,
+   "status": "up",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-09-24",
+     "type": "down",
+     "club": "Ontario"
+    },
+    {
+     "date": "2026-11-25",
+     "type": "up",
+     "club": "Ontario"
+    },
+    {
+     "date": "2026-12-02",
+     "type": "down",
+     "club": "Ontario"
+    },
+    {
+     "date": "2026-12-28",
+     "type": "up",
+     "club": "Ontario"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 30,
+     "goals": 3,
+     "assists": 15,
+     "points": 18,
+     "plusMinus": 6,
+     "pim": 16,
+     "team": "Ontario Reign"
+    },
+    "last": {
+     "gamesPlayed": 68,
+     "goals": 4,
+     "assists": 9,
+     "points": 13,
+     "plusMinus": 9,
+     "pim": 10,
+     "team": "Ontario Reign"
+    }
+   },
+   "nhl": {
+    "season": null,
+    "last": null,
+    "careerGp": 0,
+    "careerG": null,
+    "careerP": null
+   }
+  },
   {
    "playerId": 8483478,
    "name": "Rieger Lorenz",
@@ -72,13 +235,13 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 6,
-     "goals": 0,
+     "gamesPlayed": 7,
+     "goals": 1,
      "assists": 1,
-     "points": 1,
+     "points": 2,
      "plusMinus": -3,
      "pim": 15,
-     "shots": 2,
+     "shots": 3,
      "team": "Minnesota Wild"
     },
     "last": null,
@@ -693,6 +856,81 @@
    }
   },
   {
+   "playerId": 8486136,
+   "name": "Joshua Kotai",
+   "team": "NYI",
+   "position": "G",
+   "shoots": "R",
+   "birthDate": "2003-03-13",
+   "sweater": 60,
+   "draft": null,
+   "recalledOn": "2026-12-21",
+   "from": "Hamilton",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "down",
+   "sentDownOn": "2026-12-28",
+   "events": [
+    {
+     "date": "2026-12-21",
+     "type": "up",
+     "club": "Hamilton"
+    },
+    {
+     "date": "2026-12-28",
+     "type": "down",
+     "club": "Hamilton"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 19,
+     "wins": 7,
+     "losses": 10,
+     "otLosses": 1,
+     "shutouts": 1,
+     "goalsAgainst": 45,
+     "shotsAgainst": 517,
+     "team": "Hamilton Hammers",
+     "savePct": 0.913,
+     "gaa": 2.57
+    },
+    "last": {
+     "gamesPlayed": 1,
+     "wins": 0,
+     "losses": 0,
+     "otLosses": 0,
+     "shutouts": 0,
+     "goalsAgainst": 1,
+     "shotsAgainst": 11,
+     "team": "Bridgeport Islanders",
+     "savePct": 0.909,
+     "gaa": 1.39
+    }
+   },
+   "nhl": {
+    "season": {
+     "gamesPlayed": 1,
+     "goals": 0,
+     "assists": 0,
+     "pim": 0,
+     "wins": 0,
+     "losses": 0,
+     "otLosses": 0,
+     "shutouts": 0,
+     "goalsAgainst": 1,
+     "shotsAgainst": 6,
+     "team": "New York Islanders",
+     "savePct": 0.833,
+     "gaa": 3.55
+    },
+    "last": null,
+    "careerGp": 1,
+    "careerG": 0,
+    "careerP": null
+   }
+  },
+  {
    "playerId": 8484231,
    "name": "Charlie Stramel",
    "team": "MIN",
@@ -928,76 +1166,6 @@
     "careerGp": 159,
     "careerG": 8,
     "careerP": 30
-   }
-  },
-  {
-   "playerId": 8486136,
-   "name": "Joshua Kotai",
-   "team": "NYI",
-   "position": "G",
-   "shoots": "R",
-   "birthDate": "2003-03-13",
-   "sweater": 60,
-   "draft": null,
-   "recalledOn": "2026-12-21",
-   "from": "Hamilton",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "down",
-   "sentDownOn": null,
-   "events": [
-    {
-     "date": "2026-12-21",
-     "type": "up",
-     "club": "Hamilton"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 19,
-     "wins": 7,
-     "losses": 10,
-     "otLosses": 1,
-     "shutouts": 1,
-     "goalsAgainst": 45,
-     "shotsAgainst": 517,
-     "team": "Hamilton Hammers",
-     "savePct": 0.913,
-     "gaa": 2.57
-    },
-    "last": {
-     "gamesPlayed": 1,
-     "wins": 0,
-     "losses": 0,
-     "otLosses": 0,
-     "shutouts": 0,
-     "goalsAgainst": 1,
-     "shotsAgainst": 11,
-     "team": "Bridgeport Islanders",
-     "savePct": 0.909,
-     "gaa": 1.39
-    }
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 1,
-     "goals": 0,
-     "assists": 0,
-     "pim": 0,
-     "wins": 0,
-     "losses": 0,
-     "otLosses": 0,
-     "shutouts": 0,
-     "goalsAgainst": 1,
-     "shotsAgainst": 6,
-     "team": "New York Islanders",
-     "savePct": 0.833,
-     "gaa": 3.55
-    },
-    "last": null,
-    "careerGp": 1,
-    "careerG": 0,
-    "careerP": null
    }
   },
   {
@@ -2065,40 +2233,6 @@
    }
   },
   {
-   "team": "COL",
-   "recalledOn": "2026-12-16",
-   "from": "Colorado",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "events": [
-    {
-     "date": "2026-12-16",
-     "type": "up",
-     "club": "Colorado"
-    },
-    {
-     "date": "2026-12-17",
-     "type": "down",
-     "club": "Colorado"
-    }
-   ],
-   "playerId": null,
-   "name": "Matthew DiMarsico",
-   "position": "F",
-   "noProfile": true,
-   "status": "down",
-   "sentDownOn": "2026-12-17",
-   "ahl": {
-    "season": null,
-    "last": null
-   },
-   "nhl": {
-    "season": null,
-    "last": null,
-    "careerGp": 0
-   }
-  },
-  {
    "playerId": 8482873,
    "name": "Topias Vilen",
    "team": "NJD",
@@ -2117,11 +2251,16 @@
    "fromLeague": "AHL",
    "timesRecalled": 1,
    "status": "down",
-   "sentDownOn": null,
+   "sentDownOn": "2026-12-28",
    "events": [
     {
      "date": "2026-12-16",
      "type": "up",
+     "club": "Utica"
+    },
+    {
+     "date": "2026-12-28",
+     "type": "down",
      "club": "Utica"
     }
    ],
@@ -2160,6 +2299,40 @@
     "careerGp": 2,
     "careerG": 0,
     "careerP": 0
+   }
+  },
+  {
+   "team": "COL",
+   "recalledOn": "2026-12-16",
+   "from": "Colorado",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "events": [
+    {
+     "date": "2026-12-16",
+     "type": "up",
+     "club": "Colorado"
+    },
+    {
+     "date": "2026-12-17",
+     "type": "down",
+     "club": "Colorado"
+    }
+   ],
+   "playerId": null,
+   "name": "Matthew DiMarsico",
+   "position": "F",
+   "noProfile": true,
+   "status": "down",
+   "sentDownOn": "2026-12-17",
+   "ahl": {
+    "season": null,
+    "last": null
+   },
+   "nhl": {
+    "season": null,
+    "last": null,
+    "careerGp": 0
    }
   },
   {
@@ -2463,13 +2636,13 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 7,
+     "gamesPlayed": 8,
      "goals": 0,
      "assists": 1,
      "points": 1,
      "plusMinus": -1,
      "pim": 2,
-     "shots": 4,
+     "shots": 5,
      "team": "Vegas Golden Knights"
     },
     "last": {
@@ -3681,7 +3854,7 @@
    "fromLeague": "AHL",
    "timesRecalled": 1,
    "status": "down",
-   "sentDownOn": "2026-12-15",
+   "sentDownOn": "2026-12-28",
    "events": [
     {
      "date": "2026-11-29",
@@ -3695,6 +3868,11 @@
     },
     {
      "date": "2026-12-15",
+     "type": "down",
+     "club": "Springfield"
+    },
+    {
+     "date": "2026-12-28",
      "type": "down",
      "club": "Springfield"
     }
@@ -5399,94 +5577,6 @@
     "careerGp": 43,
     "careerG": 4,
     "careerP": 16
-   }
-  },
-  {
-   "playerId": 8483752,
-   "name": "Dominic James",
-   "team": "TBL",
-   "position": "C",
-   "shoots": "L",
-   "birthDate": "2002-07-03",
-   "sweater": 17,
-   "draft": {
-    "year": 2022,
-    "teamAbbrev": "CHI",
-    "round": 6,
-    "overallPick": 173
-   },
-   "recalledOn": "2026-12-02",
-   "from": "Syracuse",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "down",
-   "sentDownOn": "2026-12-08",
-   "events": [
-    {
-     "date": "2026-10-09",
-     "type": "down",
-     "club": "Syracuse"
-    },
-    {
-     "date": "2026-11-04",
-     "type": "down",
-     "club": "Syracuse"
-    },
-    {
-     "date": "2026-12-02",
-     "type": "up",
-     "club": "Syracuse"
-    },
-    {
-     "date": "2026-12-08",
-     "type": "down",
-     "club": "Syracuse"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 17,
-     "goals": 8,
-     "assists": 12,
-     "points": 20,
-     "plusMinus": 2,
-     "pim": 6,
-     "team": "Syracuse Crunch"
-    },
-    "last": {
-     "gamesPlayed": 4,
-     "goals": 3,
-     "assists": 2,
-     "points": 5,
-     "plusMinus": 3,
-     "pim": 0,
-     "team": "Syracuse Crunch"
-    }
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 9,
-     "goals": 0,
-     "assists": 2,
-     "points": 2,
-     "plusMinus": 0,
-     "pim": 4,
-     "shots": 12,
-     "team": "Tampa Bay Lightning"
-    },
-    "last": {
-     "gamesPlayed": 43,
-     "goals": 7,
-     "assists": 8,
-     "points": 15,
-     "plusMinus": 4,
-     "pim": 8,
-     "shots": 56,
-     "team": "Tampa Bay Lightning"
-    },
-    "careerGp": 52,
-    "careerG": 7,
-    "careerP": 17
    }
   },
   {
@@ -7522,71 +7612,6 @@
     },
     "careerGp": 149,
     "careerG": 0,
-    "careerP": null
-   }
-  },
-  {
-   "playerId": 8482922,
-   "name": "Kirill Kirsanov",
-   "team": "LAK",
-   "position": "D",
-   "shoots": "L",
-   "birthDate": "2002-09-19",
-   "sweater": 78,
-   "draft": {
-    "year": 2021,
-    "teamAbbrev": "LAK",
-    "round": 3,
-    "overallPick": 84
-   },
-   "recalledOn": "2026-11-25",
-   "from": "Ontario",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "down",
-   "sentDownOn": "2026-12-02",
-   "events": [
-    {
-     "date": "2026-09-24",
-     "type": "down",
-     "club": "Ontario"
-    },
-    {
-     "date": "2026-11-25",
-     "type": "up",
-     "club": "Ontario"
-    },
-    {
-     "date": "2026-12-02",
-     "type": "down",
-     "club": "Ontario"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 30,
-     "goals": 3,
-     "assists": 15,
-     "points": 18,
-     "plusMinus": 6,
-     "pim": 16,
-     "team": "Ontario Reign"
-    },
-    "last": {
-     "gamesPlayed": 68,
-     "goals": 4,
-     "assists": 9,
-     "points": 13,
-     "plusMinus": 9,
-     "pim": 10,
-     "team": "Ontario Reign"
-    }
-   },
-   "nhl": {
-    "season": null,
-    "last": null,
-    "careerGp": 0,
-    "careerG": null,
     "careerP": null
    }
   },
@@ -13964,12 +13989,12 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 26,
+     "gamesPlayed": 27,
      "goals": 1,
-     "assists": 4,
-     "points": 5,
-     "plusMinus": 17,
-     "pim": 4,
+     "assists": 6,
+     "points": 7,
+     "plusMinus": 18,
+     "pim": 6,
      "shots": 30,
      "team": "Minnesota Wild"
     },
