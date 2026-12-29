@@ -1,10 +1,10 @@
 {
  "_meta": {
-  "generated": "2026-12-28 17:35",
+  "generated": "2026-12-29 07:06",
   "since": "2026-09-01",
   "season": 20262027,
   "count": 213,
-  "up": 82,
+  "up": 81,
   "source": "ESPN NHL transactions (recalls / assignments), NHL rosters + player landing (AHL / NHL lines). build_callups.py"
  },
  "players": [
@@ -77,13 +77,13 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 9,
+     "gamesPlayed": 10,
      "goals": 0,
      "assists": 2,
      "points": 2,
      "plusMinus": 0,
      "pim": 4,
-     "shots": 12,
+     "shots": 15,
      "team": "Tampa Bay Lightning"
     },
     "last": {
@@ -96,7 +96,7 @@
      "shots": 56,
      "team": "Tampa Bay Lightning"
     },
-    "careerGp": 52,
+    "careerGp": 53,
     "careerG": 7,
     "careerP": 17
    }
@@ -189,8 +189,8 @@
    "from": "Iowa",
    "fromLeague": "AHL",
    "timesRecalled": 2,
-   "status": "up",
-   "sentDownOn": null,
+   "status": "down",
+   "sentDownOn": "2026-12-28",
    "events": [
     {
      "date": "2026-09-24",
@@ -210,6 +210,11 @@
     {
      "date": "2026-12-27",
      "type": "up",
+     "club": "Iowa"
+    },
+    {
+     "date": "2026-12-28",
+     "type": "down",
      "club": "Iowa"
     }
    ],
@@ -245,9 +250,9 @@
      "team": "Minnesota Wild"
     },
     "last": null,
-    "careerGp": 6,
-    "careerG": 0,
-    "careerP": 1
+    "careerGp": 7,
+    "careerG": 1,
+    "careerP": 2
    }
   },
   {
@@ -298,9 +303,18 @@
     }
    },
    "nhl": {
-    "season": null,
+    "season": {
+     "gamesPlayed": 1,
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": -1,
+     "pim": 0,
+     "shots": 1,
+     "team": "Vancouver Canucks"
+    },
     "last": null,
-    "careerGp": 26,
+    "careerGp": 27,
     "careerG": 4,
     "careerP": 6
    }
@@ -1100,10 +1114,24 @@
     }
    },
    "nhl": {
-    "season": null,
+    "season": {
+     "gamesPlayed": 1,
+     "goals": 0,
+     "assists": 0,
+     "pim": 2,
+     "wins": 0,
+     "losses": 0,
+     "otLosses": 0,
+     "shutouts": 0,
+     "goalsAgainst": 0,
+     "shotsAgainst": 10,
+     "team": "Winnipeg Jets",
+     "savePct": 1.0,
+     "gaa": 0.0
+    },
     "last": null,
-    "careerGp": 0,
-    "careerG": null,
+    "careerGp": 1,
+    "careerG": 0,
     "careerP": null
    }
   },
@@ -1341,11 +1369,11 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 18,
+     "gamesPlayed": 19,
      "goals": 8,
      "assists": 7,
      "points": 15,
-     "plusMinus": 4,
+     "plusMinus": 2,
      "pim": 5,
      "team": "Henderson Silver Knights"
     },
@@ -2468,11 +2496,11 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 14,
+     "gamesPlayed": 15,
      "goals": 5,
      "assists": 5,
      "points": 10,
-     "plusMinus": -1,
+     "plusMinus": -3,
      "pim": 12,
      "team": "Henderson Silver Knights"
     },
@@ -2655,7 +2683,7 @@
      "shots": 6,
      "team": "Vegas Golden Knights"
     },
-    "careerGp": 87,
+    "careerGp": 88,
     "careerG": 3,
     "careerP": 12
    }
@@ -2709,13 +2737,13 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 4,
+     "gamesPlayed": 5,
      "goals": 0,
      "assists": 1,
      "points": 1,
      "plusMinus": 1,
      "pim": 2,
-     "shots": 2,
+     "shots": 4,
      "team": "Edmonton Oilers"
     },
     "last": {
@@ -2728,7 +2756,7 @@
      "shots": 138,
      "team": "Edmonton Oilers"
     },
-    "careerGp": 91,
+    "careerGp": 92,
     "careerG": 18,
     "careerP": 39
    }
@@ -3815,22 +3843,22 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 8,
+     "gamesPlayed": 9,
      "goals": 0,
-     "assists": 0,
+     "assists": 1,
      "pim": 0,
-     "wins": 5,
+     "wins": 6,
      "losses": 1,
      "otLosses": 1,
      "shutouts": 1,
-     "goalsAgainst": 11,
-     "shotsAgainst": 178,
+     "goalsAgainst": 13,
+     "shotsAgainst": 207,
      "team": "Detroit Red Wings",
-     "savePct": 0.938,
-     "gaa": 1.64
+     "savePct": 0.937,
+     "gaa": 1.69
     },
     "last": null,
-    "careerGp": 8,
+    "careerGp": 9,
     "careerG": 0,
     "careerP": null
    }
@@ -4696,12 +4724,12 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 28,
+     "gamesPlayed": 29,
      "goals": 3,
      "assists": 7,
      "points": 10,
-     "plusMinus": -8,
-     "pim": 25,
+     "plusMinus": -11,
+     "pim": 27,
      "team": "Rockford IceHogs"
     },
     "last": {
@@ -4926,12 +4954,12 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 26,
+     "gamesPlayed": 27,
      "goals": 15,
      "assists": 9,
      "points": 24,
      "plusMinus": -9,
-     "pim": 12,
+     "pim": 14,
      "team": "Calgary Wranglers"
     },
     "last": {
@@ -5368,11 +5396,11 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 24,
+     "gamesPlayed": 25,
      "goals": 12,
      "assists": 14,
      "points": 26,
-     "plusMinus": 5,
+     "plusMinus": 4,
      "pim": 12,
      "team": "Henderson Silver Knights"
     },
@@ -6051,13 +6079,13 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 11,
+     "gamesPlayed": 12,
      "goals": 0,
      "assists": 1,
      "points": 1,
-     "plusMinus": 3,
+     "plusMinus": 2,
      "pim": 2,
-     "shots": 11,
+     "shots": 12,
      "team": "Vancouver Canucks"
     },
     "last": {
@@ -6070,7 +6098,7 @@
      "shots": 4,
      "team": "Vancouver Canucks"
     },
-    "careerGp": 16,
+    "careerGp": 17,
     "careerG": 0,
     "careerP": 3
    }
@@ -6773,17 +6801,17 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 12,
+     "gamesPlayed": 13,
      "goals": 0,
      "assists": 0,
      "points": 0,
      "plusMinus": -3,
      "pim": 17,
-     "shots": 9,
+     "shots": 10,
      "team": "Vancouver Canucks"
     },
     "last": null,
-    "careerGp": 12,
+    "careerGp": 13,
     "careerG": 0,
     "careerP": 0
    }
@@ -6837,19 +6865,19 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 10,
-     "goals": 1,
+     "gamesPlayed": 11,
+     "goals": 2,
      "assists": 0,
-     "points": 1,
+     "points": 2,
      "plusMinus": -3,
      "pim": 36,
-     "shots": 15,
+     "shots": 17,
      "team": "Tampa Bay Lightning"
     },
     "last": null,
-    "careerGp": 10,
-    "careerG": 1,
-    "careerP": 1
+    "careerGp": 11,
+    "careerG": 2,
+    "careerP": 2
    }
   },
   {
@@ -6961,11 +6989,11 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 21,
+     "gamesPlayed": 22,
      "goals": 4,
      "assists": 8,
      "points": 12,
-     "plusMinus": -3,
+     "plusMinus": -5,
      "pim": 6,
      "team": "Rockford IceHogs"
     },
@@ -7467,11 +7495,11 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 26,
+     "gamesPlayed": 27,
      "goals": 16,
      "assists": 11,
      "points": 27,
-     "plusMinus": 9,
+     "plusMinus": 11,
      "pim": 14,
      "team": "Calgary Wranglers"
     },
@@ -7861,11 +7889,11 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 31,
-     "goals": 4,
+     "gamesPlayed": 32,
+     "goals": 5,
      "assists": 5,
-     "points": 9,
-     "plusMinus": -2,
+     "points": 10,
+     "plusMinus": -1,
      "pim": 15,
      "team": "Calgary Wranglers"
     },
@@ -8451,13 +8479,13 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 16,
+     "gamesPlayed": 17,
      "goals": 0,
      "assists": 5,
      "points": 5,
-     "plusMinus": -3,
+     "plusMinus": -4,
      "pim": 2,
-     "shots": 12,
+     "shots": 14,
      "team": "Vancouver Canucks"
     },
     "last": {
@@ -8470,7 +8498,7 @@
      "shots": 2,
      "team": "Vancouver Canucks"
     },
-    "careerGp": 24,
+    "careerGp": 25,
     "careerG": 1,
     "careerP": 6
    }
@@ -8529,12 +8557,12 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 19,
+     "gamesPlayed": 20,
      "goals": 1,
      "assists": 4,
      "points": 5,
-     "plusMinus": -3,
-     "pim": 32,
+     "plusMinus": -5,
+     "pim": 37,
      "shots": 13,
      "team": "Vancouver Canucks"
     },
@@ -8548,31 +8576,17 @@
      "shots": 14,
      "team": "Toronto Maple Leafs"
     },
-    "careerGp": 43,
+    "careerGp": 44,
     "careerG": 2,
     "careerP": 8
    }
   },
   {
-   "playerId": 8482141,
-   "name": "Lukas Cormier",
    "team": "VGK",
-   "position": "D",
-   "shoots": "L",
-   "birthDate": "2002-03-27",
-   "sweater": 51,
-   "draft": {
-    "year": 2020,
-    "teamAbbrev": "VGK",
-    "round": 3,
-    "overallPick": 68
-   },
    "recalledOn": "2026-11-20",
    "from": "Henderson",
    "fromLeague": "AHL",
    "timesRecalled": 1,
-   "status": "down",
-   "sentDownOn": "2026-11-25",
    "events": [
     {
      "date": "2026-11-20",
@@ -8585,32 +8599,20 @@
      "club": "Henderson"
     }
    ],
+   "playerId": null,
+   "name": "Lukas Cormier",
+   "position": "D",
+   "noProfile": true,
+   "status": "down",
+   "sentDownOn": "2026-11-25",
    "ahl": {
-    "season": {
-     "gamesPlayed": 18,
-     "goals": 4,
-     "assists": 11,
-     "points": 15,
-     "plusMinus": 10,
-     "pim": 8,
-     "team": "Henderson Silver Knights"
-    },
-    "last": {
-     "gamesPlayed": 49,
-     "goals": 8,
-     "assists": 39,
-     "points": 47,
-     "plusMinus": 2,
-     "pim": 32,
-     "team": "Henderson Silver Knights"
-    }
+    "season": null,
+    "last": null
    },
    "nhl": {
     "season": null,
     "last": null,
-    "careerGp": 2,
-    "careerG": 0,
-    "careerP": 1
+    "careerGp": 0
    }
   },
   {
@@ -10006,11 +10008,11 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 29,
+     "gamesPlayed": 30,
      "goals": 13,
-     "assists": 10,
-     "points": 23,
-     "plusMinus": 2,
+     "assists": 14,
+     "points": 27,
+     "plusMinus": 3,
      "pim": 20,
      "team": "Charlotte Checkers"
     },
@@ -10713,13 +10715,13 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 13,
+     "gamesPlayed": 14,
      "goals": 1,
      "assists": 0,
      "points": 1,
      "plusMinus": -3,
      "pim": 4,
-     "shots": 11,
+     "shots": 13,
      "team": "Pittsburgh Penguins / Edmonton Oilers"
     },
     "last": {
@@ -10732,7 +10734,7 @@
      "shots": 104,
      "team": "Pittsburgh Penguins"
     },
-    "careerGp": 172,
+    "careerGp": 173,
     "careerG": 34,
     "careerP": 64
    }
@@ -11858,13 +11860,13 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 22,
+     "gamesPlayed": 23,
      "goals": 0,
      "assists": 5,
      "points": 5,
-     "plusMinus": -1,
+     "plusMinus": -3,
      "pim": 12,
-     "shots": 36,
+     "shots": 37,
      "team": "Winnipeg Jets"
     },
     "last": {
@@ -11877,7 +11879,7 @@
      "shots": 37,
      "team": "Winnipeg Jets"
     },
-    "careerGp": 54,
+    "careerGp": 55,
     "careerG": 1,
     "careerP": 10
    }
@@ -12482,16 +12484,16 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 16,
-     "wins": 8,
+     "gamesPlayed": 17,
+     "wins": 9,
      "losses": 7,
      "otLosses": 1,
      "shutouts": 1,
-     "goalsAgainst": 34,
-     "shotsAgainst": 389,
+     "goalsAgainst": 38,
+     "shotsAgainst": 414,
      "team": "Charlotte Checkers",
-     "savePct": 0.913,
-     "gaa": 2.24
+     "savePct": 0.908,
+     "gaa": 2.35
     },
     "last": {
      "gamesPlayed": 42,
@@ -13328,11 +13330,11 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 22,
+     "gamesPlayed": 23,
      "goals": 1,
      "assists": 10,
      "points": 11,
-     "plusMinus": 0,
+     "plusMinus": -1,
      "pim": 14,
      "team": "Henderson Silver Knights"
     },
@@ -14008,9 +14010,9 @@
      "shots": 4,
      "team": "Minnesota Wild"
     },
-    "careerGp": 71,
+    "careerGp": 72,
     "careerG": 3,
-    "careerP": 13
+    "careerP": 15
    }
   },
   {
@@ -14262,11 +14264,11 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 32,
-     "goals": 4,
-     "assists": 8,
-     "points": 12,
-     "plusMinus": 9,
+     "gamesPlayed": 33,
+     "goals": 5,
+     "assists": 9,
+     "points": 14,
+     "plusMinus": 10,
      "pim": 19,
      "team": "Charlotte Checkers"
     },
@@ -14408,11 +14410,11 @@
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 25,
-     "goals": 3,
+     "gamesPlayed": 26,
+     "goals": 4,
      "assists": 12,
-     "points": 15,
-     "plusMinus": -6,
+     "points": 16,
+     "plusMinus": -7,
      "pim": 10,
      "team": "Charlotte Checkers"
     },
