@@ -1,13 +1,131 @@
 {
  "_meta": {
-  "generated": "2026-12-30 12:05",
+  "generated": "2026-12-30 17:35",
   "since": "2026-09-01",
   "season": 20262027,
-  "count": 216,
-  "up": 85,
+  "count": 217,
+  "up": 86,
   "source": "ESPN NHL transactions (recalls / assignments), NHL rosters + player landing (AHL / NHL lines). build_callups.py"
  },
  "players": [
+  {
+   "playerId": 8483478,
+   "name": "Rieger Lorenz",
+   "team": "MIN",
+   "position": "L",
+   "shoots": "L",
+   "birthDate": "2004-03-30",
+   "sweater": 61,
+   "draft": {
+    "year": 2022,
+    "teamAbbrev": "MIN",
+    "round": 2,
+    "overallPick": 56
+   },
+   "recalledOn": "2026-12-30",
+   "from": "Iowa",
+   "fromLeague": "AHL",
+   "timesRecalled": 3,
+   "status": "down",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-09-24",
+     "type": "down",
+     "club": "Iowa"
+    },
+    {
+     "date": "2026-10-09",
+     "type": "up",
+     "club": "Iowa"
+    },
+    {
+     "date": "2026-10-26",
+     "type": "down",
+     "club": "Iowa"
+    },
+    {
+     "date": "2026-12-27",
+     "type": "up",
+     "club": "Iowa"
+    },
+    {
+     "date": "2026-12-28",
+     "type": "down",
+     "club": "Iowa"
+    },
+    {
+     "date": "2026-12-30",
+     "type": "up",
+     "club": "Iowa"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 20,
+     "goals": 5,
+     "assists": 4,
+     "points": 9,
+     "plusMinus": -4,
+     "pim": 21,
+     "team": "Iowa Wild"
+    },
+    "last": {
+     "gamesPlayed": 3,
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": -4,
+     "pim": 4,
+     "team": "Iowa Wild"
+    }
+   },
+   "nhl": {
+    "season": {
+     "gamesPlayed": 7,
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "plusMinus": -3,
+     "pim": 15,
+     "shots": 3,
+     "team": "Minnesota Wild"
+    },
+    "last": null,
+    "careerGp": 7,
+    "careerG": 1,
+    "careerP": 2
+   }
+  },
+  {
+   "team": "EDM",
+   "recalledOn": "2026-12-30",
+   "from": "Bakersfield",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "events": [
+    {
+     "date": "2026-12-30",
+     "type": "up",
+     "club": "Bakersfield"
+    }
+   ],
+   "playerId": null,
+   "name": "Josh Brown",
+   "position": "D",
+   "noProfile": true,
+   "status": "up",
+   "sentDownOn": null,
+   "ahl": {
+    "season": null,
+    "last": null
+   },
+   "nhl": {
+    "season": null,
+    "last": null,
+    "careerGp": 0
+   }
+  },
   {
    "playerId": 8483696,
    "name": "Cole O'Hara",
@@ -612,87 +730,83 @@
    }
   },
   {
-   "playerId": 8483478,
-   "name": "Rieger Lorenz",
-   "team": "MIN",
-   "position": "L",
+   "playerId": 8477990,
+   "name": "Brandon Halverson",
+   "team": "DAL",
+   "position": "G",
    "shoots": "L",
-   "birthDate": "2004-03-30",
-   "sweater": 61,
+   "birthDate": "1996-03-29",
+   "sweater": 33,
    "draft": {
-    "year": 2022,
-    "teamAbbrev": "MIN",
+    "year": 2014,
+    "teamAbbrev": "NYR",
     "round": 2,
-    "overallPick": 56
+    "overallPick": 59
    },
    "recalledOn": "2026-12-27",
-   "from": "Iowa",
+   "from": "Texas",
    "fromLeague": "AHL",
-   "timesRecalled": 2,
+   "timesRecalled": 1,
    "status": "down",
-   "sentDownOn": "2026-12-28",
+   "sentDownOn": "2026-12-30",
    "events": [
-    {
-     "date": "2026-09-24",
-     "type": "down",
-     "club": "Iowa"
-    },
-    {
-     "date": "2026-10-09",
-     "type": "up",
-     "club": "Iowa"
-    },
-    {
-     "date": "2026-10-26",
-     "type": "down",
-     "club": "Iowa"
-    },
     {
      "date": "2026-12-27",
      "type": "up",
-     "club": "Iowa"
+     "club": "Texas"
     },
     {
-     "date": "2026-12-28",
+     "date": "2026-12-30",
      "type": "down",
-     "club": "Iowa"
+     "club": "Texas"
     }
    ],
    "ahl": {
     "season": {
-     "gamesPlayed": 20,
-     "goals": 5,
-     "assists": 4,
-     "points": 9,
-     "plusMinus": -4,
-     "pim": 21,
-     "team": "Iowa Wild"
+     "gamesPlayed": 19,
+     "wins": 5,
+     "losses": 9,
+     "otLosses": 3,
+     "shutouts": 0,
+     "goalsAgainst": 59,
+     "shotsAgainst": 521,
+     "team": "Texas Stars",
+     "savePct": 0.887,
+     "gaa": 3.24
     },
     "last": {
-     "gamesPlayed": 3,
-     "goals": 0,
-     "assists": 0,
-     "points": 0,
-     "plusMinus": -4,
-     "pim": 4,
-     "team": "Iowa Wild"
+     "gamesPlayed": 43,
+     "wins": 24,
+     "losses": 11,
+     "otLosses": 6,
+     "shutouts": 6,
+     "goalsAgainst": 101,
+     "shotsAgainst": 1065,
+     "team": "Syracuse Crunch",
+     "savePct": 0.905,
+     "gaa": 2.42
     }
    },
    "nhl": {
-    "season": {
-     "gamesPlayed": 7,
-     "goals": 1,
-     "assists": 1,
-     "points": 2,
-     "plusMinus": -3,
-     "pim": 15,
-     "shots": 3,
-     "team": "Minnesota Wild"
+    "season": null,
+    "last": {
+     "gamesPlayed": 2,
+     "goals": 0,
+     "assists": 0,
+     "pim": 0,
+     "wins": 0,
+     "losses": 1,
+     "otLosses": 0,
+     "shutouts": 0,
+     "goalsAgainst": 4,
+     "shotsAgainst": 21,
+     "team": "Tampa Bay Lightning",
+     "savePct": 0.81,
+     "gaa": 4.22
     },
-    "last": null,
-    "careerGp": 7,
-    "careerG": 1,
-    "careerP": 2
+    "careerGp": 4,
+    "careerG": 0,
+    "careerP": null
    }
   },
   {
@@ -850,81 +964,6 @@
     "careerGp": 52,
     "careerG": 6,
     "careerP": 11
-   }
-  },
-  {
-   "playerId": 8477990,
-   "name": "Brandon Halverson",
-   "team": "DAL",
-   "position": "G",
-   "shoots": "L",
-   "birthDate": "1996-03-29",
-   "sweater": 33,
-   "draft": {
-    "year": 2014,
-    "teamAbbrev": "NYR",
-    "round": 2,
-    "overallPick": 59
-   },
-   "recalledOn": "2026-12-27",
-   "from": "Texas",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "down",
-   "sentDownOn": null,
-   "events": [
-    {
-     "date": "2026-12-27",
-     "type": "up",
-     "club": "Texas"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 19,
-     "wins": 5,
-     "losses": 9,
-     "otLosses": 3,
-     "shutouts": 0,
-     "goalsAgainst": 59,
-     "shotsAgainst": 521,
-     "team": "Texas Stars",
-     "savePct": 0.887,
-     "gaa": 3.24
-    },
-    "last": {
-     "gamesPlayed": 43,
-     "wins": 24,
-     "losses": 11,
-     "otLosses": 6,
-     "shutouts": 6,
-     "goalsAgainst": 101,
-     "shotsAgainst": 1065,
-     "team": "Syracuse Crunch",
-     "savePct": 0.905,
-     "gaa": 2.42
-    }
-   },
-   "nhl": {
-    "season": null,
-    "last": {
-     "gamesPlayed": 2,
-     "goals": 0,
-     "assists": 0,
-     "pim": 0,
-     "wins": 0,
-     "losses": 1,
-     "otLosses": 0,
-     "shutouts": 0,
-     "goalsAgainst": 4,
-     "shotsAgainst": 21,
-     "team": "Tampa Bay Lightning",
-     "savePct": 0.81,
-     "gaa": 4.22
-    },
-    "careerGp": 4,
-    "careerG": 0,
-    "careerP": null
    }
   },
   {
@@ -3245,6 +3284,94 @@
    }
   },
   {
+   "playerId": 8484759,
+   "name": "Carter Yakemchuk",
+   "team": "OTT",
+   "position": "D",
+   "shoots": "R",
+   "birthDate": "2005-09-29",
+   "sweater": 26,
+   "draft": {
+    "year": 2024,
+    "teamAbbrev": "OTT",
+    "round": 1,
+    "overallPick": 7
+   },
+   "recalledOn": "2026-12-14",
+   "from": "Belleville",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "down",
+   "sentDownOn": "2026-12-30",
+   "events": [
+    {
+     "date": "2026-11-24",
+     "type": "down",
+     "club": "Belleville"
+    },
+    {
+     "date": "2026-12-10",
+     "type": "down",
+     "club": "Belleville"
+    },
+    {
+     "date": "2026-12-14",
+     "type": "up",
+     "club": "Belleville"
+    },
+    {
+     "date": "2026-12-30",
+     "type": "down",
+     "club": "Belleville"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 7,
+     "goals": 1,
+     "assists": 7,
+     "points": 8,
+     "plusMinus": -5,
+     "pim": 18,
+     "team": "Belleville Senators"
+    },
+    "last": {
+     "gamesPlayed": 54,
+     "goals": 10,
+     "assists": 30,
+     "points": 40,
+     "plusMinus": -31,
+     "pim": 36,
+     "team": "Belleville Senators"
+    }
+   },
+   "nhl": {
+    "season": {
+     "gamesPlayed": 16,
+     "goals": 1,
+     "assists": 2,
+     "points": 3,
+     "plusMinus": -5,
+     "pim": 6,
+     "shots": 23,
+     "team": "Ottawa Senators"
+    },
+    "last": {
+     "gamesPlayed": 4,
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "plusMinus": -1,
+     "pim": 2,
+     "shots": 5,
+     "team": "Ottawa Senators"
+    },
+    "careerGp": 20,
+    "careerG": 2,
+    "careerP": 5
+   }
+  },
+  {
    "playerId": 8483435,
    "name": "Jorian Donovan",
    "team": "OTT",
@@ -3467,89 +3594,6 @@
     "careerGp": 48,
     "careerG": 1,
     "careerP": 12
-   }
-  },
-  {
-   "playerId": 8484759,
-   "name": "Carter Yakemchuk",
-   "team": "OTT",
-   "position": "D",
-   "shoots": "R",
-   "birthDate": "2005-09-29",
-   "sweater": 26,
-   "draft": {
-    "year": 2024,
-    "teamAbbrev": "OTT",
-    "round": 1,
-    "overallPick": 7
-   },
-   "recalledOn": "2026-12-14",
-   "from": "Belleville",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "down",
-   "sentDownOn": null,
-   "events": [
-    {
-     "date": "2026-11-24",
-     "type": "down",
-     "club": "Belleville"
-    },
-    {
-     "date": "2026-12-10",
-     "type": "down",
-     "club": "Belleville"
-    },
-    {
-     "date": "2026-12-14",
-     "type": "up",
-     "club": "Belleville"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 7,
-     "goals": 1,
-     "assists": 7,
-     "points": 8,
-     "plusMinus": -5,
-     "pim": 18,
-     "team": "Belleville Senators"
-    },
-    "last": {
-     "gamesPlayed": 54,
-     "goals": 10,
-     "assists": 30,
-     "points": 40,
-     "plusMinus": -31,
-     "pim": 36,
-     "team": "Belleville Senators"
-    }
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 16,
-     "goals": 1,
-     "assists": 2,
-     "points": 3,
-     "plusMinus": -5,
-     "pim": 6,
-     "shots": 23,
-     "team": "Ottawa Senators"
-    },
-    "last": {
-     "gamesPlayed": 4,
-     "goals": 1,
-     "assists": 1,
-     "points": 2,
-     "plusMinus": -1,
-     "pim": 2,
-     "shots": 5,
-     "team": "Ottawa Senators"
-    },
-    "careerGp": 20,
-    "careerG": 2,
-    "careerP": 5
    }
   },
   {
@@ -10158,11 +10202,20 @@
    }
   },
   {
+   "playerId": 8483012,
+   "name": "Logan Morrison",
    "team": "SEA",
+   "position": "C",
+   "shoots": "R",
+   "birthDate": "2002-07-09",
+   "sweater": 96,
+   "draft": null,
    "recalledOn": "2026-11-08",
    "from": "Coachella Valley",
    "fromLeague": "AHL",
    "timesRecalled": 1,
+   "status": "down",
+   "sentDownOn": "2026-11-14",
    "events": [
     {
      "date": "2026-11-08",
@@ -10175,20 +10228,32 @@
      "club": "Coachella Valley"
     }
    ],
-   "playerId": null,
-   "name": "Logan Morrison",
-   "position": "C",
-   "noProfile": true,
-   "status": "down",
-   "sentDownOn": "2026-11-14",
    "ahl": {
-    "season": null,
-    "last": null
+    "season": {
+     "gamesPlayed": 27,
+     "goals": 8,
+     "assists": 20,
+     "points": 28,
+     "plusMinus": 1,
+     "pim": 4,
+     "team": "Coachella Valley Firebirds"
+    },
+    "last": {
+     "gamesPlayed": 68,
+     "goals": 29,
+     "assists": 32,
+     "points": 61,
+     "plusMinus": 23,
+     "pim": 42,
+     "team": "Coachella Valley Firebirds"
+    }
    },
    "nhl": {
     "season": null,
     "last": null,
-    "careerGp": 0
+    "careerGp": 4,
+    "careerG": 0,
+    "careerP": 0
    }
   },
   {
