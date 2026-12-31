@@ -132,7 +132,7 @@ export default function LampLabTab() {
 
       <PositionFilter />
       <ListFilters shown={filtered.length} total={merged?.length ?? 0} base={filterPositions(filterPlayers(merged, selected), position)}
-        ctx={{ slate: live?.players, signal: "goal", h2h: h2hGrades.skaters, picks: pickSets, meta: live?.meta }} />
+        ctx={{ slate: live?.players, prop: "goal", signal: "goal", h2h: h2hGrades.skaters, picks: pickSets, meta: live?.meta }} />
       <MatchupFilter />
       <div className="card" style={{ display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap" }}>
         <div style={{ flex: 1 }} />

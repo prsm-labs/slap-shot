@@ -6,8 +6,17 @@ import { usePosition } from "../lib/positionFilter.js";
 // 2026-11-06 🔒 Locked in (user): effective grade A+ to C + one of the 10 softest defenses (xGA), one tap. Tested first (2023-26 held
 // out, 16.6k skater-nights): 17.9% hit vs 16.6% said on rows scored WITHOUT the opponent; the soft-D lift (~+1.2 pts) is about what the
 // live matchup factor (0.114 / SD of opp xGA) already adds, so on the app's own % they hit about what it says. H2H added nothing, left out.
-const LOCKED_IN = [{ key: "locked", label: "🔒 Locked in", set: { grades: ["A+", "A", "B", "C"], oppd: ["soft"] },
-  title: "Grade A+ to C facing one of the league's 10 softest defenses — the strong skaters in good spots. The soft defense is already in our %, so trust the chance shown — this is a shortcut, not an extra edge." },
+// 2026-12-31 (user: Locked in should land on the buckets that actually deliver + the soft spot, and filter out the rest): Locked in =
+// this page's sweet-spot bucket (goal 30%+ / point 60%+ / assist 50%+; All Matchups + Risk Slider: any of them) AND 🥅 Soft spot (soft D +
+// weak starter). 10/02-12/29 (84 nights): point 60%+ 76% hit vs 68% said (6 a night), assist 50%+ 63% vs 59 (4), goal 30%+ 37% vs 35 (7);
+// old version (grade A+..C + 10 softest D) hit 42% = what it said. 2022-26 the soft-spot lift for top skaters was mixed (3 of 5 seasons up).
+const LOCK_TEXT = { goal: "Goal 30%+ facing a soft defense AND a weak starting goalie. This season: 37% scored (said 35%), about 7 a night.",
+  point: "Point 60%+ facing a soft defense AND a weak starting goalie. This season: 76% got a point (we said 68%), about 6 a night.",
+  assist: "Assist 50%+ facing a soft defense AND a weak starting goalie. This season: 63% got an assist (we said 59%), about 4 a night." };
+const lockedFor = (prop) => ({ key: "locked", label: "🔒 Locked in", set: { spot: prop ? [prop] : ["goal", "point", "assist"], find: ["softspot"], grades: [], oppd: [] },
+  title: `${prop ? LOCK_TEXT[prop] : "The sweet spots (goal 30%+, point 60%+ or assist 50%+) facing a soft defense AND a weak starting goalie. This season: points 76%, assists 63%, goals 37%."} Ran above our % all season; mixed in 2022-26, so it is tracked, not added to the %.` });
+const LOCKED_IN = [
+  // (2026-11-06 original 🔒 Locked in = grade A+ to C + 10 softest D; replaced 2026-12-31 above)
   // 2026-11-12 (user: one-tap buttons that show those players in the table, not another card): the tested lists, one each
   { key: "radar", label: "🔦 Under the radar", set: { find: ["radar"] }, title: "Lines he rarely clears that the model likes tonight — beats the players' own rates (graded nightly; Cheat Sheets has the record)." },
   { key: "multi", label: "🎯 Multi-point", set: { find: ["multi"] }, title: "2+ points beyond what he usually does (graded nightly)." },
@@ -27,7 +36,7 @@ export default function ListFilters({ shown, total, base, ctx }) {
   const pos = usePosition();
   // 2026-10-28 🔔 Alert me: saves this filter (+ position) as an alert, checked by components/SavedFilterAlerts.jsx
   return (
-    <FilterPanel groups={withCounts(buildGroups(ctx), base)} value={f} shown={shown} total={total} noun="skaters" presets={LOCKED_IN}
+    <FilterPanel groups={withCounts(buildGroups(ctx), base)} value={f} shown={shown} total={total} noun="skaters" presets={[lockedFor(ctx?.prop), ...LOCKED_IN]}
       onChange={setListFilter} onClear={clearListFilters}
       onSave={(name) => saveFilter(`${name}${pos ? ` · ${pos}` : ""}`, { ...f, search: "" }, { pos, signal: ctx?.signal || "goal" })} />
   );

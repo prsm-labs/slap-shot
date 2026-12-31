@@ -193,7 +193,7 @@ export default function AssistLabTab() {
 
       <PositionFilter />
       <ListFilters shown={filtered.length} total={rows?.length ?? 0} base={filterPositions(filterPlayers(rows, selected), position)}
-        ctx={{ slate: live?.players, signal: "point", h2h: h2hGrades.skaters, picks: pickSets, meta: live?.meta }} />
+        ctx={{ slate: live?.players, prop: "assist", signal: "point", h2h: h2hGrades.skaters, picks: pickSets, meta: live?.meta }} />
       <MatchupFilter />
       <div className="card" style={{ display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap" }}>
         <div style={{ flex: 1 }} />

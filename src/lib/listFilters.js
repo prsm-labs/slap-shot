@@ -24,10 +24,21 @@ export const TIER_OPTIONS = [
   { key: "value", label: "Value +", min: 50 },
 ];
 export const GOAL_OPTIONS = [null, 10, 20, 30];
+// 2026-12-31 sweet-spot buckets per prop (see buildGroups "spot")
+export const SPOT_OPTIONS = [{ v: "goal", label: "🚨 Goal 30%+", title: "Anytime goal 30%+ -- about 1 in 3 scored this season" },
+  { v: "point", label: "🍎 Point 60%+", title: "Anytime point 60%+ -- 2 in 3 got a point this season" },
+  { v: "assist", label: "🅰️ Assist 50%+", title: "Assist 50%+ -- more than half got an assist this season" }];
+export function spotKeys(p) {
+  const v = [], a = p.modelProbs?.assist != null ? p.modelProbs.assist * 100 : p.modelAssistPct;
+  if ((p.anytimeGoalPct ?? p.modelGoalPct ?? 0) >= 30) v.push("goal");
+  if ((p.anytimePointPct ?? p.modelPointPct ?? 0) >= 60) v.push("point");
+  if ((a ?? 0) >= 50) v.push("assist");
+  return v;
+}
 const LETTERS = ["A+", "A", "B", "C", "D", "F"];
 
 // `soft` stays readable / settable on its own (First Goal's soft-defense pill) -- it's the "soft" tag underneath
-const DEFAULTS = { style: [], tier: null, minGoal: null, tags: [], tagsNot: [], tagsMode: "all", edge: [], edgeNot: [], edgeMode: "all", top: [], prism: [], find: [], grades: [], h2h: [], oppd: [], search: "" };
+const DEFAULTS = { style: [], tier: null, minGoal: null, tags: [], tagsNot: [], tagsMode: "all", edge: [], edgeNot: [], edgeMode: "all", top: [], prism: [], find: [], grades: [], h2h: [], oppd: [], spot: [], search: "" };
 const withSoft = (s) => ({ ...s, soft: s.tags.includes("soft") });
 let state = withSoft({ ...DEFAULTS });
 const listeners = new Set();
@@ -148,6 +159,11 @@ export function buildGroups(ctx = {}) {
         { v: "goalie", label: "🧤 Soft goalie", title: "Facing a starter clearly below average by goals saved above expected; already in the %" },
         { v: "softspot", label: "🥅 Soft spot", title: "Soft defense AND a weak starting goalie tonight (both in tonight's worst third). For points / assists: top 3 a night by assist chance got an assist 68.6% this season (plain top 3: 63.9%). Both are already in the %; the pairing ran above it this season, not in 2022-26" },
         { v: "fav", label: "⭐ Favorites", title: "His team is 60%+ to win tonight (game model). Since 12/3 the win chance is in the point / assist %; this season their top 3 a night got a point 81.8% / an assist 68.9%" }] },
+    // 2026-12-31 sweet spots (user: the buckets that actually deliver, per prop; season review REPORT_SlapShot_SeasonReview_2026-12-31.md).
+    // With 🥅 Soft spot (soft D + weak starter) 10/02-12/29: point 60%+ 76% hit (said 68; 74 / 78 / 77 by month), assist 50%+ 63% (said 59),
+    // goal 30%+ 37% (said 35). Used by 🔒 Locked in (components/ListFilters.jsx).
+    { key: "spot", label: "Sweet spot", chip: "Spot", type: "multi", get: spotKeys, options: SPOT_OPTIONS,
+      hint: "The chance buckets that deliver most often: goal 30%+ (about 1 in 3 scored), point 60%+ (2 in 3), assist 50%+ (more than half)" },
     // 2026-11-17 style (user): playmaker / pure shooter by assist share of his points vs his position (lib/calibration.js assistShare)
     { key: "style", label: "Style", chip: "", type: "multi", get: (p) => (p.modelProbs?.aSpec ?? assistShare(p))?.kind || null,
       options: [{ v: "playmaker", label: "🅰️ Playmaker", title: "Assists are a big share of his points (top third of his position) -- his assist chance is nudged up above 30%" },

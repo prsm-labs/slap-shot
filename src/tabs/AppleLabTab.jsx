@@ -163,7 +163,7 @@ export default function AppleLabTab() {
 
       <PositionFilter />
       <ListFilters shown={filtered.length} total={merged?.length ?? 0} base={filterPositions(filterPlayers(merged, selected), position)}
-        ctx={{ slate: live?.players, signal: "point", h2h: h2hGrades.skaters, picks: pickSets, meta: live?.meta }} />
+        ctx={{ slate: live?.players, prop: "point", signal: "point", h2h: h2hGrades.skaters, picks: pickSets, meta: live?.meta }} />
       <MatchupFilter />
       <div className="card" style={{ display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap" }}>
         <div style={{ flex: 1 }} />
