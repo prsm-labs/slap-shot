@@ -1,0 +1,61 @@
+{
+ "_meta": {
+  "slateDate": "2026-12-31",
+  "lockedAt": "2026-12-31T22:36:12.066Z",
+  "poolGenerated": "2026-12-31 17:32",
+  "eligible": 118,
+  "confirmed": 42,
+  "lineupsLoaded": true,
+  "note": "Locked Top 3 (src/lib/top3.js). Never recomputed after this file is written."
+ },
+ "picks": [
+  {
+   "tier": "chalk",
+   "fallback": false,
+   "why": "Top 1% of tonight's slate by the grade model (47.1% to score), facing CGY (#1 softest defense of 6 tonight, 3.5 expected goals allowed a game). Matchup-adjusted chance 39.3%.",
+   "playerId": 8478398,
+   "name": "Kyle Connor",
+   "team": "WPG",
+   "opp": "CGY",
+   "position": "L",
+   "isHome": false,
+   "opponentGoalie": "Dustin Wolf",
+   "opponentGoalieId": 8481692,
+   "goalieGrade": "C",
+   "grade": "A+",
+   "lineupStatus": null,
+   "modelGoalPct": 47.1,
+   "adjGoalPct": 39.3,
+   "oppXga": 3.5,
+   "softRank": 1,
+   "sogL5": 3.6,
+   "sogPg": 3.5
+  },
+  {
+   "tier": "mid",
+   "fallback": false,
+   "why": "2.8 shots a game over the last 5 games vs 1.8 on the season, into WPG (#2 softest defense of 6 tonight, 3.3 expected goals allowed a game) — the combination that scored 14-24% above the model last season. 24.8% to score.",
+   "playerId": 8481068,
+   "name": "Yegor Sharangovich",
+   "team": "CGY",
+   "opp": "WPG",
+   "position": "C",
+   "isHome": true,
+   "opponentGoalie": "Stuart Skinner",
+   "opponentGoalieId": 8479973,
+   "goalieGrade": "C",
+   "grade": "B",
+   "lineupStatus": null,
+   "modelGoalPct": 20.9,
+   "adjGoalPct": 24.8,
+   "oppXga": 3.3,
+   "softRank": 2,
+   "sogL5": 2.8,
+   "sogPg": 1.8
+  },
+  {
+   "tier": "breakout",
+   "player": null
+  }
+ ]
+}

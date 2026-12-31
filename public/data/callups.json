@@ -1,13 +1,230 @@
 {
  "_meta": {
-  "generated": "2026-12-31 12:06",
+  "generated": "2026-12-31 17:36",
   "since": "2026-09-01",
   "season": 20262027,
-  "count": 217,
-  "up": 85,
+  "count": 219,
+  "up": 83,
   "source": "ESPN NHL transactions (recalls / assignments), NHL rosters + player landing (AHL / NHL lines). build_callups.py"
  },
  "players": [
+  {
+   "playerId": 8482125,
+   "name": "Alexander Holtz",
+   "team": "VGK",
+   "position": "R",
+   "shoots": "R",
+   "birthDate": "2002-01-23",
+   "sweater": 10,
+   "draft": {
+    "year": 2020,
+    "teamAbbrev": "NJD",
+    "round": 1,
+    "overallPick": 7
+   },
+   "recalledOn": "2026-12-31",
+   "from": "Henderson",
+   "fromLeague": "AHL",
+   "timesRecalled": 3,
+   "status": "up",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-10-21",
+     "type": "up",
+     "club": "Henderson"
+    },
+    {
+     "date": "2026-10-26",
+     "type": "down",
+     "club": "Henderson"
+    },
+    {
+     "date": "2026-12-03",
+     "type": "up",
+     "club": "Henderson"
+    },
+    {
+     "date": "2026-12-06",
+     "type": "down",
+     "club": "Henderson"
+    },
+    {
+     "date": "2026-12-31",
+     "type": "up",
+     "club": "Henderson"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 25,
+     "goals": 12,
+     "assists": 14,
+     "points": 26,
+     "plusMinus": 4,
+     "pim": 12,
+     "team": "Henderson Silver Knights"
+    },
+    "last": {
+     "gamesPlayed": 13,
+     "goals": 2,
+     "assists": 7,
+     "points": 9,
+     "plusMinus": 1,
+     "pim": 2,
+     "team": "Henderson Silver Knights"
+    }
+   },
+   "nhl": {
+    "season": {
+     "gamesPlayed": 3,
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "plusMinus": -1,
+     "pim": 0,
+     "shots": 6,
+     "team": "Vegas Golden Knights"
+    },
+    "last": {
+     "gamesPlayed": 28,
+     "goals": 3,
+     "assists": 6,
+     "points": 9,
+     "plusMinus": -1,
+     "pim": 10,
+     "shots": 30,
+     "team": "Vegas Golden Knights"
+    },
+    "careerGp": 194,
+    "careerG": 26,
+    "careerP": 56
+   }
+  },
+  {
+   "playerId": 8479550,
+   "name": "Tanner Laczynski",
+   "team": "VGK",
+   "position": "C",
+   "shoots": "R",
+   "birthDate": "1997-06-01",
+   "sweater": 28,
+   "draft": {
+    "year": 2016,
+    "teamAbbrev": "PHI",
+    "round": 6,
+    "overallPick": 169
+   },
+   "recalledOn": "2026-12-31",
+   "from": "Henderson",
+   "fromLeague": "AHL",
+   "timesRecalled": 2,
+   "status": "down",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-12-15",
+     "type": "up",
+     "club": "Henderson"
+    },
+    {
+     "date": "2026-12-19",
+     "type": "down",
+     "club": "Henderson"
+    },
+    {
+     "date": "2026-12-31",
+     "type": "up",
+     "club": "Henderson"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 15,
+     "goals": 5,
+     "assists": 5,
+     "points": 10,
+     "plusMinus": -3,
+     "pim": 12,
+     "team": "Henderson Silver Knights"
+    },
+    "last": {
+     "gamesPlayed": 62,
+     "goals": 22,
+     "assists": 42,
+     "points": 64,
+     "plusMinus": 37,
+     "pim": 35,
+     "team": "Henderson Silver Knights"
+    }
+   },
+   "nhl": {
+    "season": null,
+    "last": {
+     "gamesPlayed": 10,
+     "goals": 0,
+     "assists": 5,
+     "points": 5,
+     "plusMinus": 0,
+     "pim": 4,
+     "shots": 12,
+     "team": "Vegas Golden Knights"
+    },
+    "careerGp": 56,
+    "careerG": 3,
+    "careerP": 10
+   }
+  },
+  {
+   "playerId": 8485012,
+   "name": "Kirill Zarubin",
+   "team": "CGY",
+   "position": "G",
+   "shoots": "L",
+   "birthDate": "2005-09-20",
+   "sweater": 40,
+   "draft": {
+    "year": 2024,
+    "teamAbbrev": "CGY",
+    "round": 3,
+    "overallPick": 84
+   },
+   "recalledOn": "2026-12-31",
+   "from": "Calgary",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "up",
+   "sentDownOn": null,
+   "events": [
+    {
+     "date": "2026-12-31",
+     "type": "up",
+     "club": "Calgary"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 16,
+     "wins": 7,
+     "losses": 6,
+     "otLosses": 1,
+     "shutouts": 0,
+     "goalsAgainst": 38,
+     "shotsAgainst": 390,
+     "team": "Calgary Wranglers",
+     "savePct": 0.903,
+     "gaa": 2.69
+    },
+    "last": null
+   },
+   "nhl": {
+    "season": null,
+    "last": null,
+    "careerGp": 0,
+    "careerG": null,
+    "careerP": null
+   }
+  },
   {
    "playerId": 8483478,
    "name": "Rieger Lorenz",
@@ -124,6 +341,85 @@
     "season": null,
     "last": null,
     "careerGp": 0
+   }
+  },
+  {
+   "playerId": 8481720,
+   "name": "Nick Abruzzese",
+   "team": "TBL",
+   "position": "C",
+   "shoots": "L",
+   "birthDate": "1999-06-04",
+   "sweater": 80,
+   "draft": {
+    "year": 2019,
+    "teamAbbrev": "TOR",
+    "round": 4,
+    "overallPick": 124
+   },
+   "recalledOn": "2026-12-29",
+   "from": "Syracuse",
+   "fromLeague": "AHL",
+   "timesRecalled": 2,
+   "status": "down",
+   "sentDownOn": "2026-12-31",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "type": "up",
+     "club": "Syracuse"
+    },
+    {
+     "date": "2026-12-16",
+     "type": "down",
+     "club": "Syracuse"
+    },
+    {
+     "date": "2026-12-29",
+     "type": "up",
+     "club": "Syracuse"
+    },
+    {
+     "date": "2026-12-31",
+     "type": "down",
+     "club": "Syracuse"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 28,
+     "goals": 8,
+     "assists": 21,
+     "points": 29,
+     "plusMinus": 1,
+     "pim": 4,
+     "team": "Syracuse Crunch"
+    },
+    "last": {
+     "gamesPlayed": 56,
+     "goals": 15,
+     "assists": 36,
+     "points": 51,
+     "plusMinus": 11,
+     "pim": 8,
+     "team": "Syracuse Crunch"
+    }
+   },
+   "nhl": {
+    "season": {
+     "gamesPlayed": 2,
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": -2,
+     "pim": 0,
+     "shots": 1,
+     "team": "Tampa Bay Lightning"
+    },
+    "last": null,
+    "careerGp": 13,
+    "careerG": 1,
+    "careerP": 3
    }
   },
   {
@@ -259,7 +555,7 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 7,
+     "gamesPlayed": 8,
      "goals": 1,
      "assists": 0,
      "points": 1,
@@ -281,90 +577,6 @@
     "careerGp": 98,
     "careerG": 12,
     "careerP": 30
-   }
-  },
-  {
-   "playerId": 8481720,
-   "name": "Nick Abruzzese",
-   "team": "TBL",
-   "position": "C",
-   "shoots": "L",
-   "birthDate": "1999-06-04",
-   "sweater": 80,
-   "draft": {
-    "year": 2019,
-    "teamAbbrev": "TOR",
-    "round": 4,
-    "overallPick": 124
-   },
-   "recalledOn": "2026-12-29",
-   "from": "Syracuse",
-   "fromLeague": "AHL",
-   "timesRecalled": 3,
-   "status": "up",
-   "sentDownOn": null,
-   "events": [
-    {
-     "date": "2026-12-02",
-     "type": "up",
-     "club": "Syracuse"
-    },
-    {
-     "date": "2026-12-03",
-     "type": "down",
-     "club": "Syracuse"
-    },
-    {
-     "date": "2026-12-15",
-     "type": "up",
-     "club": "Syracuse"
-    },
-    {
-     "date": "2026-12-16",
-     "type": "down",
-     "club": "Syracuse"
-    },
-    {
-     "date": "2026-12-29",
-     "type": "up",
-     "club": "Syracuse"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 28,
-     "goals": 8,
-     "assists": 21,
-     "points": 29,
-     "plusMinus": 1,
-     "pim": 4,
-     "team": "Syracuse Crunch"
-    },
-    "last": {
-     "gamesPlayed": 56,
-     "goals": 15,
-     "assists": 36,
-     "points": 51,
-     "plusMinus": 11,
-     "pim": 8,
-     "team": "Syracuse Crunch"
-    }
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 2,
-     "goals": 0,
-     "assists": 0,
-     "points": 0,
-     "plusMinus": -2,
-     "pim": 0,
-     "shots": 1,
-     "team": "Tampa Bay Lightning"
-    },
-    "last": null,
-    "careerGp": 13,
-    "careerG": 1,
-    "careerP": 3
    }
   },
   {
@@ -473,13 +685,13 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 40,
+     "gamesPlayed": 41,
      "goals": 1,
-     "assists": 4,
-     "points": 5,
-     "plusMinus": -3,
+     "assists": 5,
+     "points": 6,
+     "plusMinus": -1,
      "pim": 63,
-     "shots": 39,
+     "shots": 41,
      "team": "Montr\u00e9al Canadiens"
     },
     "last": {
@@ -635,13 +847,13 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 11,
+     "gamesPlayed": 12,
      "goals": 0,
      "assists": 2,
      "points": 2,
-     "plusMinus": -2,
+     "plusMinus": -3,
      "pim": 4,
-     "shots": 17,
+     "shots": 19,
      "team": "Tampa Bay Lightning"
     },
     "last": {
@@ -942,13 +1154,13 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 4,
+     "gamesPlayed": 5,
      "goals": 0,
      "assists": 1,
      "points": 1,
      "plusMinus": 1,
      "pim": 0,
-     "shots": 2,
+     "shots": 3,
      "team": "Montr\u00e9al Canadiens"
     },
     "last": {
@@ -964,6 +1176,71 @@
     "careerGp": 52,
     "careerG": 6,
     "careerP": 11
+   }
+  },
+  {
+   "playerId": 8485138,
+   "name": "Viliam Kmec",
+   "team": "VGK",
+   "position": "D",
+   "shoots": "R",
+   "birthDate": "2004-01-02",
+   "sweater": 74,
+   "draft": null,
+   "recalledOn": "2026-12-26",
+   "from": "Henderson",
+   "fromLeague": "AHL",
+   "timesRecalled": 2,
+   "status": "down",
+   "sentDownOn": "2026-12-31",
+   "events": [
+    {
+     "date": "2026-11-01",
+     "type": "up",
+     "club": "Henderson"
+    },
+    {
+     "date": "2026-11-04",
+     "type": "down",
+     "club": "Henderson"
+    },
+    {
+     "date": "2026-12-26",
+     "type": "up",
+     "club": "Henderson"
+    },
+    {
+     "date": "2026-12-31",
+     "type": "down",
+     "club": "Henderson"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 29,
+     "goals": 1,
+     "assists": 6,
+     "points": 7,
+     "plusMinus": 4,
+     "pim": 14,
+     "team": "Henderson Silver Knights"
+    },
+    "last": {
+     "gamesPlayed": 65,
+     "goals": 4,
+     "assists": 12,
+     "points": 16,
+     "plusMinus": 12,
+     "pim": 27,
+     "team": "Henderson Silver Knights"
+    }
+   },
+   "nhl": {
+    "season": null,
+    "last": null,
+    "careerGp": 0,
+    "careerG": null,
+    "careerP": null
    }
   },
   {
@@ -1024,66 +1301,6 @@
     "careerGp": 149,
     "careerG": 6,
     "careerP": 20
-   }
-  },
-  {
-   "playerId": 8485138,
-   "name": "Viliam Kmec",
-   "team": "VGK",
-   "position": "D",
-   "shoots": "R",
-   "birthDate": "2004-01-02",
-   "sweater": 74,
-   "draft": null,
-   "recalledOn": "2026-12-26",
-   "from": "Henderson",
-   "fromLeague": "AHL",
-   "timesRecalled": 2,
-   "status": "up",
-   "sentDownOn": null,
-   "events": [
-    {
-     "date": "2026-11-01",
-     "type": "up",
-     "club": "Henderson"
-    },
-    {
-     "date": "2026-11-04",
-     "type": "down",
-     "club": "Henderson"
-    },
-    {
-     "date": "2026-12-26",
-     "type": "up",
-     "club": "Henderson"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 29,
-     "goals": 1,
-     "assists": 6,
-     "points": 7,
-     "plusMinus": 4,
-     "pim": 14,
-     "team": "Henderson Silver Knights"
-    },
-    "last": {
-     "gamesPlayed": 65,
-     "goals": 4,
-     "assists": 12,
-     "points": 16,
-     "plusMinus": 12,
-     "pim": 27,
-     "team": "Henderson Silver Knights"
-    }
-   },
-   "nhl": {
-    "season": null,
-    "last": null,
-    "careerGp": 0,
-    "careerG": null,
-    "careerP": null
    }
   },
   {
@@ -2236,6 +2453,75 @@
    }
   },
   {
+   "playerId": 8484857,
+   "name": "Carter George",
+   "team": "LAK",
+   "position": "G",
+   "shoots": "L",
+   "birthDate": "2006-05-20",
+   "sweater": 70,
+   "draft": {
+    "year": 2024,
+    "teamAbbrev": "LAK",
+    "round": 2,
+    "overallPick": 57
+   },
+   "recalledOn": "2026-12-18",
+   "from": "Ontario",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "status": "down",
+   "sentDownOn": "2026-12-31",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "type": "up",
+     "club": "Ontario"
+    },
+    {
+     "date": "2026-12-31",
+     "type": "down",
+     "club": "Ontario"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 11,
+     "wins": 6,
+     "losses": 3,
+     "otLosses": 2,
+     "shutouts": 1,
+     "goalsAgainst": 27,
+     "shotsAgainst": 304,
+     "team": "Ontario Reign",
+     "savePct": 0.911,
+     "gaa": 2.41
+    },
+    "last": null
+   },
+   "nhl": {
+    "season": {
+     "gamesPlayed": 1,
+     "goals": 0,
+     "assists": 0,
+     "pim": 0,
+     "wins": 0,
+     "losses": 1,
+     "otLosses": 0,
+     "shutouts": 0,
+     "goalsAgainst": 3,
+     "shotsAgainst": 29,
+     "team": "Los Angeles Kings",
+     "savePct": 0.897,
+     "gaa": 3.06
+    },
+    "last": null,
+    "careerGp": 1,
+    "careerG": 0,
+    "careerP": null
+   }
+  },
+  {
    "playerId": 8482763,
    "name": "Fabian Lysell",
    "team": "COL",
@@ -2345,7 +2631,7 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 4,
+     "gamesPlayed": 5,
      "goals": 0,
      "assists": 2,
      "points": 2,
@@ -2358,70 +2644,6 @@
     "careerGp": 4,
     "careerG": 0,
     "careerP": 2
-   }
-  },
-  {
-   "playerId": 8484857,
-   "name": "Carter George",
-   "team": "LAK",
-   "position": "G",
-   "shoots": "L",
-   "birthDate": "2006-05-20",
-   "sweater": 70,
-   "draft": {
-    "year": 2024,
-    "teamAbbrev": "LAK",
-    "round": 2,
-    "overallPick": 57
-   },
-   "recalledOn": "2026-12-18",
-   "from": "Ontario",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "up",
-   "sentDownOn": null,
-   "events": [
-    {
-     "date": "2026-12-18",
-     "type": "up",
-     "club": "Ontario"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 11,
-     "wins": 6,
-     "losses": 3,
-     "otLosses": 2,
-     "shutouts": 1,
-     "goalsAgainst": 27,
-     "shotsAgainst": 304,
-     "team": "Ontario Reign",
-     "savePct": 0.911,
-     "gaa": 2.41
-    },
-    "last": null
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 1,
-     "goals": 0,
-     "assists": 0,
-     "pim": 0,
-     "wins": 0,
-     "losses": 1,
-     "otLosses": 0,
-     "shutouts": 0,
-     "goalsAgainst": 3,
-     "shotsAgainst": 29,
-     "team": "Los Angeles Kings",
-     "savePct": 0.897,
-     "gaa": 3.06
-    },
-    "last": null,
-    "careerGp": 1,
-    "careerG": 0,
-    "careerP": null
    }
   },
   {
@@ -2846,6 +3068,99 @@
    }
   },
   {
+   "playerId": 8480007,
+   "name": "Jonas Rondbjerg",
+   "team": "VGK",
+   "position": "R",
+   "shoots": "L",
+   "birthDate": "1999-03-31",
+   "sweater": 46,
+   "draft": {
+    "year": 2017,
+    "teamAbbrev": "VGK",
+    "round": 3,
+    "overallPick": 65
+   },
+   "recalledOn": "2026-12-15",
+   "from": "Henderson",
+   "fromLeague": "AHL",
+   "timesRecalled": 3,
+   "status": "down",
+   "sentDownOn": "2026-12-31",
+   "events": [
+    {
+     "date": "2026-10-26",
+     "type": "up",
+     "club": "Henderson"
+    },
+    {
+     "date": "2026-10-30",
+     "type": "up",
+     "club": "Henderson"
+    },
+    {
+     "date": "2026-11-04",
+     "type": "down",
+     "club": "Henderson"
+    },
+    {
+     "date": "2026-12-15",
+     "type": "up",
+     "club": "Henderson"
+    },
+    {
+     "date": "2026-12-31",
+     "type": "down",
+     "club": "Henderson"
+    }
+   ],
+   "ahl": {
+    "season": {
+     "gamesPlayed": 20,
+     "goals": 4,
+     "assists": 5,
+     "points": 9,
+     "plusMinus": -2,
+     "pim": 6,
+     "team": "Henderson Silver Knights"
+    },
+    "last": {
+     "gamesPlayed": 43,
+     "goals": 13,
+     "assists": 13,
+     "points": 26,
+     "plusMinus": 16,
+     "pim": 12,
+     "team": "Henderson Silver Knights"
+    }
+   },
+   "nhl": {
+    "season": {
+     "gamesPlayed": 9,
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "plusMinus": 1,
+     "pim": 2,
+     "shots": 7,
+     "team": "Vegas Golden Knights"
+    },
+    "last": {
+     "gamesPlayed": 4,
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "plusMinus": -2,
+     "pim": 0,
+     "shots": 6,
+     "team": "Vegas Golden Knights"
+    },
+    "careerGp": 89,
+    "careerG": 5,
+    "careerP": 14
+   }
+  },
+  {
    "playerId": 8482783,
    "name": "Aleksei Kolosov",
    "team": "PHI",
@@ -2942,163 +3257,6 @@
     "careerGp": 22,
     "careerG": 0,
     "careerP": null
-   }
-  },
-  {
-   "playerId": 8479550,
-   "name": "Tanner Laczynski",
-   "team": "VGK",
-   "position": "C",
-   "shoots": "R",
-   "birthDate": "1997-06-01",
-   "sweater": 28,
-   "draft": {
-    "year": 2016,
-    "teamAbbrev": "PHI",
-    "round": 6,
-    "overallPick": 169
-   },
-   "recalledOn": "2026-12-15",
-   "from": "Henderson",
-   "fromLeague": "AHL",
-   "timesRecalled": 1,
-   "status": "down",
-   "sentDownOn": "2026-12-19",
-   "events": [
-    {
-     "date": "2026-12-15",
-     "type": "up",
-     "club": "Henderson"
-    },
-    {
-     "date": "2026-12-19",
-     "type": "down",
-     "club": "Henderson"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 15,
-     "goals": 5,
-     "assists": 5,
-     "points": 10,
-     "plusMinus": -3,
-     "pim": 12,
-     "team": "Henderson Silver Knights"
-    },
-    "last": {
-     "gamesPlayed": 62,
-     "goals": 22,
-     "assists": 42,
-     "points": 64,
-     "plusMinus": 37,
-     "pim": 35,
-     "team": "Henderson Silver Knights"
-    }
-   },
-   "nhl": {
-    "season": null,
-    "last": {
-     "gamesPlayed": 10,
-     "goals": 0,
-     "assists": 5,
-     "points": 5,
-     "plusMinus": 0,
-     "pim": 4,
-     "shots": 12,
-     "team": "Vegas Golden Knights"
-    },
-    "careerGp": 56,
-    "careerG": 3,
-    "careerP": 10
-   }
-  },
-  {
-   "playerId": 8480007,
-   "name": "Jonas Rondbjerg",
-   "team": "VGK",
-   "position": "R",
-   "shoots": "L",
-   "birthDate": "1999-03-31",
-   "sweater": 46,
-   "draft": {
-    "year": 2017,
-    "teamAbbrev": "VGK",
-    "round": 3,
-    "overallPick": 65
-   },
-   "recalledOn": "2026-12-15",
-   "from": "Henderson",
-   "fromLeague": "AHL",
-   "timesRecalled": 3,
-   "status": "up",
-   "sentDownOn": null,
-   "events": [
-    {
-     "date": "2026-10-26",
-     "type": "up",
-     "club": "Henderson"
-    },
-    {
-     "date": "2026-10-30",
-     "type": "up",
-     "club": "Henderson"
-    },
-    {
-     "date": "2026-11-04",
-     "type": "down",
-     "club": "Henderson"
-    },
-    {
-     "date": "2026-12-15",
-     "type": "up",
-     "club": "Henderson"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 20,
-     "goals": 4,
-     "assists": 5,
-     "points": 9,
-     "plusMinus": -2,
-     "pim": 6,
-     "team": "Henderson Silver Knights"
-    },
-    "last": {
-     "gamesPlayed": 43,
-     "goals": 13,
-     "assists": 13,
-     "points": 26,
-     "plusMinus": 16,
-     "pim": 12,
-     "team": "Henderson Silver Knights"
-    }
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 9,
-     "goals": 2,
-     "assists": 1,
-     "points": 3,
-     "plusMinus": 1,
-     "pim": 2,
-     "shots": 7,
-     "team": "Vegas Golden Knights"
-    },
-    "last": {
-     "gamesPlayed": 4,
-     "goals": 0,
-     "assists": 1,
-     "points": 1,
-     "plusMinus": -2,
-     "pim": 0,
-     "shots": 6,
-     "team": "Vegas Golden Knights"
-    },
-    "careerGp": 89,
-    "careerG": 5,
-    "careerP": 14
    }
   },
   {
@@ -4217,19 +4375,19 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 9,
+     "gamesPlayed": 10,
      "goals": 0,
      "assists": 1,
      "pim": 0,
      "wins": 6,
-     "losses": 1,
+     "losses": 2,
      "otLosses": 1,
      "shutouts": 1,
-     "goalsAgainst": 13,
-     "shotsAgainst": 207,
+     "goalsAgainst": 17,
+     "shotsAgainst": 241,
      "team": "Detroit Red Wings",
-     "savePct": 0.937,
-     "gaa": 1.69
+     "savePct": 0.929,
+     "gaa": 1.96
     },
     "last": null,
     "careerGp": 9,
@@ -5727,94 +5885,6 @@
    }
   },
   {
-   "playerId": 8482125,
-   "name": "Alexander Holtz",
-   "team": "VGK",
-   "position": "R",
-   "shoots": "R",
-   "birthDate": "2002-01-23",
-   "sweater": 10,
-   "draft": {
-    "year": 2020,
-    "teamAbbrev": "NJD",
-    "round": 1,
-    "overallPick": 7
-   },
-   "recalledOn": "2026-12-03",
-   "from": "Henderson",
-   "fromLeague": "AHL",
-   "timesRecalled": 2,
-   "status": "down",
-   "sentDownOn": "2026-12-06",
-   "events": [
-    {
-     "date": "2026-10-21",
-     "type": "up",
-     "club": "Henderson"
-    },
-    {
-     "date": "2026-10-26",
-     "type": "down",
-     "club": "Henderson"
-    },
-    {
-     "date": "2026-12-03",
-     "type": "up",
-     "club": "Henderson"
-    },
-    {
-     "date": "2026-12-06",
-     "type": "down",
-     "club": "Henderson"
-    }
-   ],
-   "ahl": {
-    "season": {
-     "gamesPlayed": 25,
-     "goals": 12,
-     "assists": 14,
-     "points": 26,
-     "plusMinus": 4,
-     "pim": 12,
-     "team": "Henderson Silver Knights"
-    },
-    "last": {
-     "gamesPlayed": 13,
-     "goals": 2,
-     "assists": 7,
-     "points": 9,
-     "plusMinus": 1,
-     "pim": 2,
-     "team": "Henderson Silver Knights"
-    }
-   },
-   "nhl": {
-    "season": {
-     "gamesPlayed": 3,
-     "goals": 0,
-     "assists": 1,
-     "points": 1,
-     "plusMinus": -1,
-     "pim": 0,
-     "shots": 6,
-     "team": "Vegas Golden Knights"
-    },
-    "last": {
-     "gamesPlayed": 28,
-     "goals": 3,
-     "assists": 6,
-     "points": 9,
-     "plusMinus": -1,
-     "pim": 10,
-     "shots": 30,
-     "team": "Vegas Golden Knights"
-    },
-    "careerGp": 194,
-    "careerG": 26,
-    "careerP": 56
-   }
-  },
-  {
    "playerId": 8483787,
    "name": "Cole Knuble",
    "team": "PHI",
@@ -6039,6 +6109,40 @@
     "careerGp": 0,
     "careerG": null,
     "careerP": null
+   }
+  },
+  {
+   "team": "TBL",
+   "recalledOn": "2026-12-02",
+   "from": "Syracuse",
+   "fromLeague": "AHL",
+   "timesRecalled": 1,
+   "events": [
+    {
+     "date": "2026-12-02",
+     "type": "up",
+     "club": "Syracuse"
+    },
+    {
+     "date": "2026-12-03",
+     "type": "down",
+     "club": "Syracuse"
+    }
+   ],
+   "playerId": null,
+   "name": "Nicholas Abruzzese",
+   "position": "F",
+   "noProfile": true,
+   "status": "down",
+   "sentDownOn": "2026-12-03",
+   "ahl": {
+    "season": null,
+    "last": null
+   },
+   "nhl": {
+    "season": null,
+    "last": null,
+    "careerGp": 0
    }
   },
   {
@@ -7122,13 +7226,13 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 12,
+     "gamesPlayed": 13,
      "goals": 4,
      "assists": 0,
      "points": 4,
-     "plusMinus": 0,
+     "plusMinus": -2,
      "pim": 36,
-     "shots": 19,
+     "shots": 21,
      "team": "Tampa Bay Lightning"
     },
     "last": null,
@@ -8093,13 +8197,13 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 13,
-     "goals": 0,
+     "gamesPlayed": 14,
+     "goals": 1,
      "assists": 4,
-     "points": 4,
-     "plusMinus": 3,
+     "points": 5,
+     "plusMinus": 4,
      "pim": 4,
-     "shots": 12,
+     "shots": 13,
      "team": "Montr\u00e9al Canadiens"
     },
     "last": {
@@ -8239,13 +8343,13 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 17,
+     "gamesPlayed": 18,
      "goals": 1,
      "assists": 2,
      "points": 3,
-     "plusMinus": -1,
+     "plusMinus": -2,
      "pim": 0,
-     "shots": 14,
+     "shots": 15,
      "team": "Columbus Blue Jackets"
     },
     "last": {
@@ -10458,13 +10562,13 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 23,
+     "gamesPlayed": 24,
      "goals": 6,
-     "assists": 6,
-     "points": 12,
-     "plusMinus": -1,
+     "assists": 7,
+     "points": 13,
+     "plusMinus": -2,
      "pim": 15,
-     "shots": 30,
+     "shots": 32,
      "team": "Pittsburgh Penguins"
     },
     "last": {
@@ -12474,12 +12578,12 @@
    },
    "nhl": {
     "season": {
-     "gamesPlayed": 25,
+     "gamesPlayed": 26,
      "goals": 2,
      "assists": 4,
      "points": 6,
      "plusMinus": 2,
-     "pim": 13,
+     "pim": 15,
      "shots": 23,
      "team": "Montr\u00e9al Canadiens"
     },
