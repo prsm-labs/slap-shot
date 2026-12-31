@@ -12,7 +12,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { scorePlayerPool } from "../src/scoring.js";
-import { computeGoalieGrades, gradeSlate, teamWinMap } from "../src/lib/grades.js";
+import { computeGoalieGrades, gradeSlate, restMap, teamWinMap } from "../src/lib/grades.js";
 import { applyLineups } from "../src/lib/slateOverlay.js";
 import { eligibleForTop3, pickRecord, selectTop3 } from "../src/lib/top3.js";
 import { buildLineups } from "../api/lineups.js";
@@ -47,7 +47,7 @@ const scored = scorePlayerPool(active);
 const ratingsFile = path.join(root, "public/data/team_ratings.json");
 const ratingsAll = fs.existsSync(ratingsFile) ? JSON.parse(fs.readFileSync(ratingsFile, "utf8")) : null;
 const goalieRatings = ratingsAll?.goalies || null;
-const grades = gradeSlate(scored, goalieRatings, teamWinMap(ratingsAll, meta.slate));
+const grades = gradeSlate(scored, goalieRatings, teamWinMap(ratingsAll, meta.slate), restMap(pool._meta));
 const graded = scored.map((p) => {
   const g = grades.get(p.playerId);
   return { ...p, effectiveGrade: g, modelProbs: g?.probs ?? null, goalieGrade: p.opponentGoalieId != null ? goalieGrades[p.opponentGoalieId] : null };

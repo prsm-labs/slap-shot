@@ -106,6 +106,13 @@ export function usePickSets(pool) {
 
 // ctx: { slate: every eligible skater tonight (Breakout Watch), signal: "goal" | "point" (what "Signals" means on this page),
 //        h2h: Map playerId -> H2H grade (lib/h2h.js), picks: usePickSets(), meta: the pool's meta (B2B teams) }
+// 2026-12-31 filter trim (user: way too many options; season review section 4). Options that hit exactly the chance already shown
+// (shortcuts) or showed nothing vs it (noise) are hidden; the code stays so any of them can come back. Badges / columns unchanged.
+const TRIM_GROUPS = new Set(["minGoal", "style", "grades", "h2h"]);
+const TRIM_OPTS = { find: ["goalie", "fav"], tags: ["b2bnext", "limited", "signal", "first", "streak"], edge: ["restedge", "homefav", "altb2b", "streak"],
+  line: ["L1", "L2", "L3", "L4", "D1", "D2", "D3"] };
+const trim = (groups) => groups.filter((g) => !TRIM_GROUPS.has(g.key))
+  .map((g) => (TRIM_OPTS[g.key] ? { ...g, options: g.options.filter((o) => !TRIM_OPTS[g.key].includes(o.v)) } : g));
 export function buildGroups(ctx = {}) {
   const { slate, signal = "goal", h2h, picks, meta } = ctx;
   const breakoutIds = slate ? new Set(breakoutBoard(slate).list.map((p) => p.playerId)) : new Set();
@@ -131,7 +138,7 @@ export function buildGroups(ctx = {}) {
     return t;
   };
   const tops = [...new Set([...(picks?.values() || [])].flatMap((e) => e.top))];
-  return [
+  return trim([
     { key: "tier", label: "Slap Score", chip: "", type: "one", test: (p, v) => (p.slapScore ?? 0) >= TIER_OPTIONS.find((t) => t.key === v).min,
       anyLabel: "All tiers", options: TIER_OPTIONS.filter((t) => t.key).map((t) => ({ v: t.key, label: t.label })) },
     { key: "minGoal", label: "Goal %", chip: "", type: "one", test: (p, v) => (p.anytimeGoalPct ?? 0) >= v, anyLabel: "Any goal %",
@@ -198,7 +205,7 @@ export function buildGroups(ctx = {}) {
       hint: "Projected forward line / defense pair (DailyFaceoff) and power-play unit (RotoWire, else DailyFaceoff), shown before lineups are confirmed (tap twice = without; Match all for e.g. L1 + PP1); the badge turns solid once he's in the official lineup. Context only: line spot and PP time are already in his chances through ice time" },
     { key: "oppd", label: "Opponent defense", chip: "Opp D", type: "multi", get: (p) => oppDefOf(p, meta).tier, options: DEF_TIERS,
       hint: "Tonight's opponent among the league's defenses by expected goals allowed — Soft = 10 softest, Tough = 10 stingiest" },
-  ];
+  ]);
 }
 
 // list: the skaters to show; ctx: see buildGroups

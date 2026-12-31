@@ -4,7 +4,7 @@
 import { streakCheck } from "./edges.js";
 import { useSyncExternalStore } from "react";
 import { scorePlayerPool } from "../scoring.js";
-import { computeGoalieGrades, gradeSlate, teamWinMap } from "./grades.js";
+import { computeGoalieGrades, gradeSlate, restMap, teamWinMap } from "./grades.js";
 import { applySlateScores } from "./slapScore.js";
 import { estimatedToi, ppToiPerGame } from "./toi.js";
 import { last120 } from "./last120.js";
@@ -61,7 +61,7 @@ function build() {
   const goalieGrades = computeGoalieGrades(raw.goalies);
   // 2026-12-03 team win chance feeds the point / assist chances (lib/grades.js TEAM_WIN_COEF); same map as p.teamWin below
   const win = teamWinMap(teamRatings, meta.slate);
-  const grades = gradeSlate(scored, goalieRatings, win);
+  const grades = gradeSlate(scored, goalieRatings, win, restMap(raw._meta));
   const graded = scored.map((p) => {
     const goalieGrade = p.opponentGoalieId != null ? goalieGrades[p.opponentGoalieId] : null;
     // One grade per skater (lib/grades.js gradeSlate); baseGrade kept as an alias for older views.

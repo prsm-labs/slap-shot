@@ -111,6 +111,15 @@ export const GOALIE_GSAX = { mean: 0.00292, sd: 0.00618 };
 // .12 / .12 both halves (favorites 60%+ got 41.3% points vs 39.2 shown, underdogs 30.3 vs 32.0). History 2022-26 (team offense, held out):
 // points 3 of 4, assists 3 of 4 (game environment 4 of 4). Goals +0.05 too small to use; 3+ SOG unstable.
 export const TEAM_WIN_COEF = { point: 0.12, assist: 0.12 };
+// 2026-12-31 season review (REPORT_SlapShot_SeasonReview_2026-12-31.md):
+// B2B_COEF = his team played yesterday (second night of a back-to-back). Live 10/02-12/29 points ran 3.3 pts under the shown chance
+// (z -4.0, every month), assists -1.9, goals -1.2; leave-one-month-out better every month; 2022-26 held out by season the same sign all 5
+// seasons -> the smaller history-fitted logit sizes. PP_COEF = season power-play minutes a game, z across tonight's slate, points only:
+// leave-one-month-out -47 / -54 / -50e-5 log loss with the same +0.07 each month (live only; history can't replay the app's chance).
+export const B2B_COEF = { goal: -0.08, point: -0.10, assist: -0.09, sog3: -0.07 };
+export const PP_COEF = { point: 0.07 };
+// rest days by team for this slate (build_player_pool.py _meta.b2b.rest), or null when the meta is for another day
+export function restMap(meta) { return meta?.b2b?.rest && meta.b2b.date === meta.slateDate ? meta.b2b.rest : null; }
 // team -> win chance for tonight's slate (meta.slate games; ratings = the whole team_ratings.json)
 export function teamWinMap(ratings, slate) {
   const out = {};
@@ -200,7 +209,11 @@ export function matchupText(m) {
 
 // Grade every skater in a slate. Returns Map playerId -> { letter, score (0-100 slate
 // percentile), probs, tooltip }.
-export function gradeSlate(players, goalies = null, teamWin = null) {
+export function gradeSlate(players, goalies = null, teamWin = null, rest = null) {
+  const ppOf = (p) => (p.games_played >= 5 && p.ppIcetime != null ? p.ppIcetime / p.games_played / 60 : null);
+  const pps = players.map(ppOf).filter((v) => v != null);
+  const ppMean = pps.reduce((a, b) => a + b, 0) / Math.max(pps.length, 1);
+  const ppSd = Math.sqrt(pps.reduce((a, b) => a + (b - ppMean) ** 2, 0) / Math.max(pps.length, 1)) || 1;
   const xs = players.map((p) => p.opponentTeamxGA60).filter((v) => v != null);
   const mean = xs.reduce((a, b) => a + b, 0) / Math.max(xs.length, 1);
   const sd = Math.sqrt(xs.reduce((a, b) => a + (b - mean) ** 2, 0) / Math.max(xs.length, 1)) || 1;
@@ -227,6 +240,12 @@ export function gradeSlate(players, goalies = null, teamWin = null) {
     for (const [k, c] of Object.entries(GOALIE_COEF)) {
       if (probs[k] != null && probs.goalieZ) probs[k] = 1 / (1 + Math.exp(-(Math.log(probs[k] / (1 - probs[k])) + c * probs.goalieZ)));
     }
+    // 2026-12-31 own back-to-back + power-play time (B2B_COEF / PP_COEF above)
+    const nudge = (k, d) => { if (probs[k] != null && d) probs[k] = 1 / (1 + Math.exp(-(Math.log(probs[k] / (1 - probs[k])) + d))); };
+    probs.b2b = rest?.[p.team] === 1;
+    if (probs.b2b) for (const [k, c] of Object.entries(B2B_COEF)) nudge(k, c);
+    const pp = ppOf(p); probs.ppZ = pp != null ? Math.max(-3, Math.min(3, (pp - ppMean) / ppSd)) : 0;
+    for (const [k, c] of Object.entries(PP_COEF)) nudge(k, c * probs.ppZ);
     // 2026-11-08 top-end goal fix (calibration.js GOAL_TOP); goalPre = the chance before it, for the line ladders
     probs.goalPre = probs.goal;
     probs.goal = goalTop(probs.goal);

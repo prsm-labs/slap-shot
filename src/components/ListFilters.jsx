@@ -23,6 +23,10 @@ const LOCKED_IN = [
   // 2026-12-03 (user review): 📈 Moving up and 🧤 Soft goalie buttons retired (live this season they hit what the % says and their top 3 trailed
   // the plain top 3; both stay as Tested lists in the panel); new buttons for points / assists:
   { key: "softspot", label: "🥅 Soft spot", set: { find: ["softspot"] }, title: "Soft defense AND a weak starting goalie tonight. Best for assists / points: the top 3 a night by assist chance got an assist 68.6% this season vs 63.9% for the plain top 3. A shortcut: it ran above our % this season but not in 2022-26." },
+  // 2026-12-31 trim: ⭐ Favorites / 🅰️ Playmakers / 🎯 Shooters buttons hidden (on the % this season); 🍎 Rising + 📈 Moving up added
+  { key: "rising", label: "🍎 Rising", set: { tags: ["pointDue"] }, title: "Point chances rising: no point in 2+ games while his on-ice chances ran hot. This season it beat our % (assists +3.6, points +2.3 pts)." },
+  { key: "moving", label: "📈 Moving up", set: { find: ["moving"] }, title: "Ice time up 10%+ over his last 3 games. Assists beat our % every month this season (+1.6 pts)." }];
+const HIDDEN_PRESETS = [
   { key: "fav", label: "⭐ Favorites", set: { find: ["fav"] }, title: "His team is 60%+ to win tonight. Since 12/3 the team win chance is part of every point / assist % (tested: favorites were getting more points and assists than we said). Top 3 a night this season: 81.8% got a point, 68.9% an assist." },
   // 2026-11-17 (user): style buttons -- assist share of his points vs his position
   { key: "playmaker", label: "🅰️ Playmakers", set: { style: ["playmaker"] }, title: "Assists are a big share of his points (top third of his position). Above a 30% assist chance his assist % is nudged up (tested every season)." },
