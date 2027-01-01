@@ -1,0 +1,61 @@
+{
+ "_meta": {
+  "slateDate": "2027-01-01",
+  "lockedAt": "2027-01-01T22:34:49.891Z",
+  "poolGenerated": "2027-01-01 17:32",
+  "eligible": 36,
+  "confirmed": 36,
+  "lineupsLoaded": true,
+  "note": "Locked Top 3 (src/lib/top3.js). Never recomputed after this file is written."
+ },
+ "picks": [
+  {
+   "tier": "chalk",
+   "fallback": false,
+   "why": "Top 1% of tonight's slate by the grade model (50.6% to score), facing PIT (#1 softest defense of 2 tonight, 3.3 expected goals allowed a game). Matchup-adjusted chance 39.1%.",
+   "playerId": 8481557,
+   "name": "Matt Boldy",
+   "team": "MIN",
+   "opp": "PIT",
+   "position": "L",
+   "isHome": false,
+   "opponentGoalie": "Sergei Murashov",
+   "opponentGoalieId": 8483703,
+   "goalieGrade": "B",
+   "grade": "A+",
+   "lineupStatus": "dressed",
+   "modelGoalPct": 50.6,
+   "adjGoalPct": 39.1,
+   "oppXga": 3.3,
+   "softRank": 1,
+   "sogL5": 3.8,
+   "sogPg": 3.5
+  },
+  {
+   "tier": "mid",
+   "fallback": true,
+   "why": "No mid-tier skater cleared tonight's bar (soft matchup + shots trending up), so this is the best remaining mid-tier chance: 19.1% vs MIN (#2 softest defense of 2 tonight, 2.8 expected goals allowed a game).",
+   "playerId": 8485414,
+   "name": "Ben Kindel",
+   "team": "PIT",
+   "opp": "MIN",
+   "position": "C",
+   "isHome": true,
+   "opponentGoalie": "Jesper Wallstedt",
+   "opponentGoalieId": 8482661,
+   "goalieGrade": "A+",
+   "grade": "C",
+   "lineupStatus": "dressed",
+   "modelGoalPct": 21.1,
+   "adjGoalPct": 19.1,
+   "oppXga": 2.8,
+   "softRank": 2,
+   "sogL5": 2.4,
+   "sogPg": 2
+  },
+  {
+   "tier": "breakout",
+   "player": null
+  }
+ ]
+}
